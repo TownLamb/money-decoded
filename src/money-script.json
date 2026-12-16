@@ -1,0 +1,30 @@
+[
+ {
+  "id": "m1",
+  "text": "Costco's hot dog combo has cost $1.50 since 1985. With inflation, it should be $4.50. So how does Costco make money?",
+  "say": "Costco's hot dog combo has cost a dollar fifty since nineteen eighty-five. With inflation, it should be four fifty. So how does Costco make money?"
+ },
+ {
+  "id": "m2",
+  "text": "The hot dog isn't the business. It's bait. They sold 245 million last year.",
+  "say": "The hot dog isn't the business. It's bait. They sold two hundred forty-five million last year."
+ },
+ {
+  "id": "m3",
+  "text": "The real business is your membership card. $5.9 billion in fees last year.",
+  "say": "The real business is your membership card. Five point nine billion dollars in fees last year."
+ },
+ {
+  "id": "m4",
+  "text": "That's about half of Costco's operating profit. For a plastic card."
+ },
+ {
+  "id": "m5",
+  "text": "And over 92% of members renew.",
+  "say": "And over ninety-two percent of members renew."
+ },
+ {
+  "id": "m6",
+  "text": "So Costco sells everything near cost. The hot dog keeps you loyal. Your fee keeps them rich. Follow for more."
+ }
+]

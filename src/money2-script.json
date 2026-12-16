@@ -1,0 +1,12 @@
+[
+ {"id":"n1","text":"$1.50. Costco hasn't raised this price since 1985. With inflation, it should be $4.50. So how does Costco make money?",
+  "say":"A dollar fifty. Costco hasn't raised this price since nineteen eighty-five. With inflation, it should be four fifty. So how does Costco make money?"},
+ {"id":"n2","text":"Not from the hot dog. It's bait. Costco sold 245 million of them last year.",
+  "say":"Not from the hot dog. It's bait. Costco sold two hundred forty-five million of them last year."},
+ {"id":"n3","text":"The real money is your membership card. $5.9 billion in fees last year.",
+  "say":"The real money is your membership card. Five point nine billion dollars in fees last year."},
+ {"id":"n4","text":"That's about half of Costco's operating profit."},
+ {"id":"n5","text":"And over 92% of members renew.","say":"And over ninety-two percent of members renew."},
+ {"id":"n6","text":"So Costco sells everything near cost. Your membership pays for the hot dog."},
+ {"id":"n7","text":"That's why it still costs...","say":"That's why it still costs"}
+]
