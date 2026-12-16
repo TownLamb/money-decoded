@@ -54,7 +54,7 @@ function render(){
 }
 document.getElementById('prev').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);render();};
 document.getElementById('next').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);render();};
-fetch('content.json?t='+Date.now()).then(r=>r.json()).then(d=>{items=d.items;items.forEach(it=>(byDate[it.date]=byDate[it.date]||[]).push(it));render();}).catch(()=>{document.getElementById('detail').textContent='Could not load the calendar.';});
+fetch(RAW+'docs/content.json?t='+Date.now()).then(r=>r.json()).then(d=>{items=d.items;items.forEach(it=>(byDate[it.date]=byDate[it.date]||[]).push(it));render();}).catch(()=>{document.getElementById('detail').textContent='Could not load the calendar.';});
 render();
 </script>
 </main></body></html>
