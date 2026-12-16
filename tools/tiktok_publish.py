@@ -133,22 +133,37 @@ def upload(token, video_path):
 
 
 def check_posted(token):
+    """Refresh the status of every sent video and write tiktok/status.json for the dashboard."""
     auth = {"Authorization": f"Bearer {token}"}
     status, out = http("GET", f"{API}/v2/user/info/?fields=open_id,display_name,avatar_url", headers=auth)
-    print(f"ACCOUNT: http {status} -> {out.get('data', {}).get('user', {}).get('display_name')} / {out.get('error')}")
+    user = out.get("data", {}).get("user", {})
+    print(f"ACCOUNT: {user.get('display_name')}")
+    videos = []
     for item in sorted(POSTED.glob("*.json")):
         job = json.loads(item.read_text())
         if "publish_id" not in job:
             continue
-        status, out = http("POST", f"{API}/v2/post/publish/status/fetch/", headers=auth, data={"publish_id": job["publish_id"]})
-        print(f"STATUS {item.name}: http {status} -> {json.dumps(out)}")
+        _, out = http("POST", f"{API}/v2/post/publish/status/fetch/", headers=auth, data={"publish_id": job["publish_id"]})
+        if out.get("data"):
+            job["result"] = out["data"]
+            item.write_text(json.dumps(job, indent=2) + "\n")
+        print(f"STATUS {item.name}: {json.dumps(out)}")
+        videos.append({k: job.get(k) for k in ("video", "caption", "uploaded_at", "result")})
+    for item in sorted(QUEUE.glob("*.json")):
+        job = json.loads(item.read_text())
+        videos.append({"video": job.get("video"), "caption": job.get("caption"), "result": {"status": "QUEUED"}})
+    (ROOT / "tiktok" / "status.json").write_text(json.dumps({
+        "account": {"display_name": user.get("display_name"), "avatar_url": user.get("avatar_url")},
+        "checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "videos": videos,
+    }, indent=2) + "\n")
 
 
 def main():
     token = get_access_token()
     if os.environ.get("CHECK_ONLY") or (ROOT / "tiktok" / "check.txt").exists():
-        check_posted(token)
         (ROOT / "tiktok" / "check.txt").unlink(missing_ok=True)
+        check_posted(token)
         return
     items = sorted(p for p in QUEUE.glob("*.json"))
     if not items:
@@ -174,6 +189,7 @@ def main():
             print(f"  TikTok reported FAILED: {result}")
         else:
             print("  Sent to TikTok drafts. Caption to paste:\n" + job.get("caption", ""))
+    check_posted(token)
     if failed:
         sys.exit(1)
 

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard – Money Decoded</title><style>body{margin:0;background:#07142B;color:#e8eefc;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}main{max-width:760px;margin:0 auto;padding:48px 24px}a{color:#2EE59D}h1,h2{color:#fff}h1 span{color:#2EE59D}.logo{width:96px;height:96px;border-radius:20px}code{background:#0f2246;padding:2px 6px;border-radius:6px}footer{margin-top:48px;font-size:14px;opacity:.7}.btn{display:inline-block;margin:8px 8px 0 0;font-size:18px;padding:14px 26px;border:0;border-radius:12px;background:#2EE59D;color:#07142B;font-weight:800;text-decoration:none;cursor:pointer}.btn.ghost{background:transparent;color:#2EE59D;border:2px solid #2EE59D}.card{background:#0f2246;border-radius:14px;padding:18px;margin:14px 0}nav{display:flex;gap:18px;margin-bottom:28px;font-weight:700}
+.acct{display:flex;align-items:center;gap:14px}.acct img{width:56px;height:56px;border-radius:50%}.vid{display:flex;gap:16px;align-items:flex-start}.vid video{width:120px;border-radius:10px;background:#000}.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:800;background:#FFD166;color:#07142B}.pill.ok{background:#2EE59D}.pill.bad{background:#FF5A5F;color:#fff}small{opacity:.7}</style><script src="app.js"></script></head><body><main>
+<nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a></nav>
+<h1>Publisher <span>dashboard</span></h1>
+<div class="card acct" id="acct">Loading…</div>
+<h2>Videos sent to TikTok</h2>
+<div id="list"></div>
+<p><small id="checked"></small></p>
+<button class="btn ghost" onclick="connectTikTok()">Reconnect TikTok</button>
+<script>
+const LABEL={QUEUED:["Queued","",""],PROCESSING_UPLOAD:["Uploading","",""],SEND_TO_USER_INBOX:["Sent to TikTok drafts – open TikTok to post","ok"],PUBLISH_COMPLETE:["Posted on TikTok","ok"],FAILED:["Failed","bad"]};
+fetch(STATUS_URL+"?t="+Date.now()).then(r=>r.json()).then(d=>{
+  const a=d.account||{};
+  document.getElementById('acct').innerHTML=a.display_name?('<img src="'+(a.avatar_url||'logo.png')+'" alt=""><div><strong>Connected TikTok account</strong><br>'+a.display_name+'</div>'):'No TikTok account connected yet.';
+  const list=document.getElementById('list');
+  (d.videos||[]).slice().reverse().forEach(v=>{
+    const st=(v.result&&v.result.status)||'QUEUED';const l=LABEL[st]||[st,""];
+    const el=document.createElement('div');el.className='card vid';
+    const src='https://raw.githubusercontent.com/TownLamb/money-decoded/main/'+v.video;
+    el.innerHTML='<video src="'+src+'" muted playsinline preload="metadata" controls></video><div><span class="pill '+l[1]+'"></span><p class="cap"></p><small></small></div>';
+    el.querySelector('.pill').textContent=l[0];el.querySelector('.cap').textContent=v.caption||'';el.querySelector('small').textContent=v.uploaded_at?('Uploaded '+new Date(v.uploaded_at).toLocaleString()):'';
+    list.appendChild(el);});
+  if(!(d.videos||[]).length)list.textContent='No videos yet.';
+  document.getElementById('checked').textContent='Status checked with TikTok: '+new Date(d.checked_at).toLocaleString();
+}).catch(()=>{document.getElementById('acct').textContent='Could not load status.';});
+</script>
+</main></body></html>
