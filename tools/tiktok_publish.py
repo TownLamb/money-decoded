@@ -27,8 +27,11 @@ AUTH = ROOT / "tiktok" / "auth"
 QUEUE = ROOT / "tiktok" / "queue"
 POSTED = ROOT / "tiktok" / "posted"
 
-KEY = os.environ["TIKTOK_CLIENT_KEY"]
-SECRET = os.environ["TIKTOK_CLIENT_SECRET"]
+KEY = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
+SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
+if not KEY or not SECRET:
+    sys.exit("Missing GitHub secrets TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET "
+             "(Settings > Secrets and variables > Actions > Repository secrets).")
 
 
 def http(method, url, data=None, headers=None, raw=None):
