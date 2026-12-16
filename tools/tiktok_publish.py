@@ -132,8 +132,22 @@ def upload(token, video_path):
     return publish_id, final.get("data", {})
 
 
+def check_posted(token):
+    auth = {"Authorization": f"Bearer {token}"}
+    for item in sorted(POSTED.glob("*.json")):
+        job = json.loads(item.read_text())
+        if "publish_id" not in job:
+            continue
+        status, out = http("POST", f"{API}/v2/post/publish/status/fetch/", headers=auth, data={"publish_id": job["publish_id"]})
+        print(f"STATUS {item.name}: http {status} -> {json.dumps(out)}")
+
+
 def main():
     token = get_access_token()
+    if os.environ.get("CHECK_ONLY") or (ROOT / "tiktok" / "check.txt").exists():
+        check_posted(token)
+        (ROOT / "tiktok" / "check.txt").unlink(missing_ok=True)
+        return
     items = sorted(p for p in QUEUE.glob("*.json"))
     if not items:
         print("Queue empty.")

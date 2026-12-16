@@ -6,6 +6,7 @@ on:
     paths:
       - "tiktok/queue/**"
       - "tiktok/auth/code.txt"
+      - "tiktok/check.txt"
   workflow_dispatch:
   schedule:
     # Weekly token refresh so the 180-day sign-in never lapses.
