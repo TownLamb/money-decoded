@@ -18,7 +18,7 @@ main{max-width:900px;padding:28px 16px}
 <div class="legend"><span><span class="dot planned"></span>Planned</span><span><span class="dot ready"></span>Ready to post</span><span><span class="dot posted"></span>Posted</span></div>
 <div class="grid" id="grid"></div>
 <div id="detail"></div>
-<p class="small">Money Decoded content calendar · TikTok: tap Save video → share ⬆️ → Save Video, Copy caption, then TikTok + → Upload, turn on "AI-generated content", Post, and tap "Mark TikTok as posted" here.</p>
+<p class="small">Money Decoded content calendar · TikTok: tap Save to Photos → Save Video, Copy caption, then TikTok + → Upload, turn on "AI-generated content", Post, and tap "Mark TikTok as posted" here.</p>
 <script>
 const RAW='https://raw.githubusercontent.com/TownLamb/money-decoded/main/';
 const pad=n=>String(n).padStart(2,'0');const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -42,7 +42,15 @@ function render(){
     c.innerHTML='<span class="pill '+s+'">'+LBL[s]+'</span><h3 style="margin:8px 0 0;font-size:20px"></h3>';c.querySelector('h3').textContent=it.title;
     if(it.tiktok){const t=it.tiktok,url=RAW+t.video,done=t.status==='posted'||mine(it.id);const p=document.createElement('div');p.className='plat';
       p.innerHTML='<h3>TikTok · '+(t.time||'')+' <span class="pill '+(done?'posted':'ready')+'">'+(done?'Posted':'Post manually')+'</span></h3><video controls playsinline preload="metadata"></video><a class="btn" target="_blank">Save video</a><button class="btn ghost cp">Copy caption</button><div class="cap"></div><button class="btn ghost mk"></button>';
-      p.querySelector('video').src=url;p.querySelector('a').href=url;p.querySelector('.cap').textContent=t.caption;
+      p.querySelector('video').src=url;p.querySelector('a').href=url;
+      const a=p.querySelector('a');a.textContent='Save to Photos';let blob=null;
+      fetch(url).then(r=>r.blob()).then(b=>{blob=b;}).catch(()=>{});
+      a.onclick=async(ev)=>{
+        const file=blob&&new File([blob],(it.id||'video')+'.mp4',{type:'video/mp4'});
+        if(file&&navigator.canShare&&navigator.canShare({files:[file]})){ev.preventDefault();
+          try{await navigator.share({files:[file]});}catch(e){} return;}
+        if(!blob&&navigator.canShare){ev.preventDefault();a.textContent='Loading video… tap again';}
+      };p.querySelector('.cap').textContent=t.caption;
       p.querySelector('.cp').onclick=function(){navigator.clipboard.writeText(t.caption).then(()=>{this.textContent='Copied ✓';setTimeout(()=>this.textContent='Copy caption',2000)})};
       const mk=p.querySelector('.mk');mk.textContent=done?'Posted ✓ (tap to undo)':'Mark TikTok as posted';mk.onclick=()=>{localStorage.setItem('posted_tiktok_'+it.id,done?'0':'1');render();};
       c.appendChild(p);}
