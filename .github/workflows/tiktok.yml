@@ -1,0 +1,41 @@
+name: TikTok drafts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tiktok/queue/**"
+      - "tiktok/auth/code.txt"
+  workflow_dispatch:
+  schedule:
+    # Weekly token refresh so the 180-day sign-in never lapses.
+    - cron: "17 9 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload queued videos to TikTok drafts
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+        run: python3 tools/tiktok_publish.py
+      - name: Save token and queue changes
+        if: always()
+        run: |
+          git config user.name "money-decoded-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tiktok
+          if ! git diff --cached --quiet; then
+            git commit -m "TikTok: update queue and sign-in [skip ci]"
+            git pull --rebase
+            git push
+          fi

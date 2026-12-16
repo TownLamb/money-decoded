@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Upload queued Money Decoded videos to the TikTok account's drafts (inbox).
+
+Runs in GitHub Actions. Needs the repo secrets TIKTOK_CLIENT_KEY and
+TIKTOK_CLIENT_SECRET.
+
+Files:
+  tiktok/auth/code.txt     one-time sign-in code (deleted after use)
+  tiktok/auth/refresh.enc  refresh token, encrypted with the client secret
+  tiktok/queue/*.json      {"video": "videos/x.mp4", "caption": "..."}
+  tiktok/posted/*.json     queue files after upload, with the result added
+"""
+import json
+import os
+import pathlib
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+API = "https://open.tiktokapis.com"
+REDIRECT_URI = "https://townlamb.github.io/money-decoded/callback.html"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+AUTH = ROOT / "tiktok" / "auth"
+QUEUE = ROOT / "tiktok" / "queue"
+POSTED = ROOT / "tiktok" / "posted"
+
+KEY = os.environ["TIKTOK_CLIENT_KEY"]
+SECRET = os.environ["TIKTOK_CLIENT_SECRET"]
+
+
+def http(method, url, data=None, headers=None, raw=None):
+    headers = dict(headers or {})
+    body = raw
+    if data is not None:
+        if headers.get("Content-Type") == "application/x-www-form-urlencoded":
+            body = urllib.parse.urlencode(data).encode()
+        else:
+            headers["Content-Type"] = "application/json; charset=UTF-8"
+            body = json.dumps(data).encode()
+    req = urllib.request.Request(url, data=body, method=method, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            text = r.read().decode() or "{}"
+            status = r.status
+    except urllib.error.HTTPError as e:
+        text = e.read().decode() or "{}"
+        status = e.code
+    try:
+        out = json.loads(text)
+    except json.JSONDecodeError:
+        out = {"raw": text}
+    return status, out
+
+
+def crypt(args, data):
+    return subprocess.run(
+        ["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-a", "-A", *args, "-pass", "env:TIKTOK_CLIENT_SECRET"],
+        input=data, capture_output=True, check=True,
+    ).stdout
+
+
+def token_request(params):
+    params = {"client_key": KEY, "client_secret": SECRET, **params}
+    status, out = http(
+        "POST", f"{API}/v2/oauth/token/", data=params,
+        headers={"Content-Type": "application/x-www-form-urlencoded", "Cache-Control": "no-cache"},
+    )
+    if "access_token" not in out:
+        safe = {k: v for k, v in out.items() if "token" not in k}
+        sys.exit(f"Token request failed ({status}): {safe}")
+    return out
+
+
+def get_access_token():
+    code_file = AUTH / "code.txt"
+    enc_file = AUTH / "refresh.enc"
+    if code_file.exists() and code_file.read_text().strip():
+        code = urllib.parse.unquote(code_file.read_text().strip())
+        tok = token_request({"code": code, "grant_type": "authorization_code", "redirect_uri": REDIRECT_URI})
+        code_file.unlink()
+        print("Signed in with the new code.")
+    elif enc_file.exists():
+        refresh = crypt(["-d"], enc_file.read_bytes()).decode().strip()
+        tok = token_request({"grant_type": "refresh_token", "refresh_token": refresh})
+    else:
+        sys.exit("Not signed in yet: add tiktok/auth/code.txt with a sign-in code.")
+    # TikTok can hand back a new refresh token; always store the latest one.
+    enc_file.write_bytes(crypt(["-e", "-salt"], tok["refresh_token"].encode()))
+    days = int(tok.get("refresh_expires_in", 0)) // 86400
+    print(f"Access token ok. Scopes: {tok.get('scope')}. Refresh token valid ~{days} days.")
+    return tok["access_token"]
+
+
+def upload(token, video_path):
+    data = video_path.read_bytes()
+    size = len(data)
+    # TikTok: one chunk up to 64 MB; otherwise 5-64 MB chunks, last one takes the remainder.
+    chunk = size if size <= 64_000_000 else 20_000_000
+    count = size // chunk
+    auth = {"Authorization": f"Bearer {token}"}
+    status, out = http("POST", f"{API}/v2/post/publish/inbox/video/init/", headers=auth, data={
+        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": count},
+    })
+    if out.get("error", {}).get("code") not in ("ok", None) or "data" not in out:
+        raise RuntimeError(f"init failed ({status}): {out}")
+    publish_id = out["data"]["publish_id"]
+    upload_url = out["data"]["upload_url"]
+    for i in range(count):
+        start = i * chunk
+        end = size if i == count - 1 else start + chunk
+        status, resp = http("PUT", upload_url, raw=data[start:end], headers={
+            "Content-Type": "video/mp4",
+            "Content-Length": str(end - start),
+            "Content-Range": f"bytes {start}-{end - 1}/{size}",
+        })
+        if status not in (200, 201, 206):
+            raise RuntimeError(f"upload chunk {i + 1}/{count} failed ({status}): {resp}")
+    final = {}
+    for _ in range(30):
+        time.sleep(10)
+        _, final = http("POST", f"{API}/v2/post/publish/status/fetch/", headers=auth, data={"publish_id": publish_id})
+        st = final.get("data", {}).get("status")
+        print(f"  status: {st}")
+        if st in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE", "FAILED"):
+            break
+    return publish_id, final.get("data", {})
+
+
+def main():
+    token = get_access_token()
+    items = sorted(p for p in QUEUE.glob("*.json"))
+    if not items:
+        print("Queue empty.")
+    failed = False
+    for item in items:
+        job = json.loads(item.read_text())
+        video = ROOT / job["video"]
+        print(f"Uploading {job['video']} ...")
+        try:
+            publish_id, result = upload(token, video)
+        except Exception as e:  # keep the item queued so the next run retries
+            print(f"  ERROR: {e}")
+            failed = True
+            continue
+        job["publish_id"] = publish_id
+        job["result"] = result
+        job["uploaded_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        (POSTED / item.name).write_text(json.dumps(job, indent=2) + "\n")
+        item.unlink()
+        if result.get("status") == "FAILED":
+            failed = True
+            print(f"  TikTok reported FAILED: {result}")
+        else:
+            print("  Sent to TikTok drafts. Caption to paste:\n" + job.get("caption", ""))
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
