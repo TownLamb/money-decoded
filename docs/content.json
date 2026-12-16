@@ -1,0 +1,32 @@
+{
+  "timezone": "America/New_York",
+  "items": [
+    {
+      "id": "001-costco",
+      "date": "2026-12-16",
+      "title": "How Costco makes money on a $1.50 hot dog",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/video-01-costco-tiktok.mp4",
+        "caption": "How does Costco make money on a $1.50 hot dog? 🌭 It's not the hot dog, it's your membership. #costco #costcohotdog #howcostcomakesmoney #moneytok #business",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Posted",
+        "url": "https://www.youtube.com/watch?v=3gogzsIv_8M",
+        "status": "posted"
+      },
+      "sources": [
+        "Costco FY2026 annual report (membership fees $5.9B, renewal rate)",
+        "Costco CEO Ron Vachris, March 2026 (hot dog price unchanged since 1985)"
+      ]
+    },
+    {"id": "002", "date": "2026-12-17", "title": "Why movie theater popcorn costs so much", "status": "planned"},
+    {"id": "003", "date": "2026-12-18", "title": "How Dollar Tree makes money at $1.25", "status": "planned"},
+    {"id": "004", "date": "2026-12-19", "title": "Why airlines sell more seats than they have", "status": "planned"},
+    {"id": "005", "date": "2026-12-20", "title": "How Google pays Apple billions", "status": "planned"},
+    {"id": "006", "date": "2026-12-21", "title": "Why gift cards are free money for stores", "status": "planned"},
+    {"id": "007", "date": "2026-12-22", "title": "How Spotify pays artists", "status": "planned"}
+  ]
+}
