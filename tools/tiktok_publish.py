@@ -134,6 +134,8 @@ def upload(token, video_path):
 
 def check_posted(token):
     auth = {"Authorization": f"Bearer {token}"}
+    status, out = http("GET", f"{API}/v2/user/info/?fields=open_id,display_name,avatar_url", headers=auth)
+    print(f"ACCOUNT: http {status} -> {out.get('data', {}).get('user', {}).get('display_name')} / {out.get('error')}")
     for item in sorted(POSTED.glob("*.json")):
         job = json.loads(item.read_text())
         if "publish_id" not in job:
