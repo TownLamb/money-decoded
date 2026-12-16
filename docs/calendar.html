@@ -39,7 +39,7 @@ function render(){
   const day=new Date(sel+'T12:00:00');const h=document.createElement('h2');h.textContent=day.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});det.appendChild(h);
   const list=byDate[sel]||[];if(!list.length){const p=document.createElement('p');p.className='small';p.textContent='Nothing scheduled for this day.';det.appendChild(p);}
   list.forEach(it=>{const s=st(it);const c=document.createElement('div');c.className='card';
-    c.innerHTML='<span class="pill '+s+'">'+LBL[s]+'</span><h3 style="margin:8px 0 0;font-size:20px"></h3>';c.querySelector('h3').textContent=it.title;
+    c.innerHTML='<span class="pill '+s+'">'+LBL[s]+'</span>'+(it.kind?' <span class="pill" style="background:#fff">'+(it.kind==='company'?'🏢 Company of the week':'💵 Personal money')+'</span>':'')+'<h3 style="margin:8px 0 0;font-size:20px"></h3>';c.querySelector('h3').textContent=it.title;
     if(it.tiktok){const t=it.tiktok,url=RAW+t.video,done=t.status==='posted'||mine(it.id);const p=document.createElement('div');p.className='plat';
       p.innerHTML='<h3>TikTok · '+(t.time||'')+' <span class="pill '+(done?'posted':'ready')+'">'+(done?'Posted':'Post manually')+'</span></h3><video controls playsinline preload="metadata"></video><a class="btn" target="_blank">Save video</a><button class="btn ghost cp">Copy caption</button><div class="cap"></div><button class="btn ghost mk"></button>';
       p.querySelector('video').src=url;p.querySelector('a').href=url;

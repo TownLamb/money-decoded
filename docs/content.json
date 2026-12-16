@@ -20,13 +20,127 @@
       "sources": [
         "Costco FY2026 annual report (membership fees $5.9B, renewal rate)",
         "Costco CEO Ron Vachris, March 2026 (hot dog price unchanged since 1985)"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "003-compound-interest",
+      "date": "2026-12-17",
+      "title": "How compound interest actually works",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/003-compound-interest-tiktok.mp4",
+        "caption": "Same $10,000, same 5%... so why does one end up $18,000 bigger? 📈 Compound interest explained. #compoundinterest #personalfinance #moneytips #financetok #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 17, morning",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Math: $10,000 × 1.05^30 = $43,219 (compounded yearly); simple interest $10,000 + 30 × $500 = $25,000. Hypothetical 5% rate, before taxes and fees."
       ]
     },
-    {"id": "002", "date": "2026-12-17", "title": "Why movie theater popcorn costs so much", "status": "planned"},
-    {"id": "003", "date": "2026-12-18", "title": "How Dollar Tree makes money at $1.25", "status": "planned"},
-    {"id": "004", "date": "2026-12-19", "title": "Why airlines sell more seats than they have", "status": "planned"},
-    {"id": "005", "date": "2026-12-20", "title": "How Google pays Apple billions", "status": "planned"},
-    {"id": "006", "date": "2026-12-21", "title": "Why gift cards are free money for stores", "status": "planned"},
-    {"id": "007", "date": "2026-12-22", "title": "How Spotify pays artists", "status": "planned"}
-  ]
+    {
+      "id": "plan-2026-12-18",
+      "date": "2026-12-18",
+      "title": "How a 401(k) match works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-19",
+      "date": "2026-12-19",
+      "title": "How credit card interest really works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-20",
+      "date": "2026-12-20",
+      "title": "What actually makes up your credit score",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-21",
+      "date": "2026-12-21",
+      "title": "The Rule of 72: how fast money doubles",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-22",
+      "date": "2026-12-22",
+      "title": "How tax brackets really work",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "002-popcorn",
+      "date": "2026-12-23",
+      "title": "Why movie theater snacks cost so much",
+      "kind": "company",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/002-popcorn-tiktok.mp4",
+        "caption": "Why is movie theater popcorn so expensive? 🍿 It's not greed, it's math: the studios take most of your ticket. #moviepopcorn #movietheater #amc #cinemark #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 23",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Cinemark FY2025 10-K, U.S. segment: film rentals & advertising 58.0% of admissions; concession supplies 18.9% of concession revenue",
+        "AMC FY2025 results: food & beverage revenue per patron $7.62"
+      ]
+    },
+    {
+      "id": "plan-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Roth vs traditional: what's the difference?",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-25",
+      "date": "2026-12-25",
+      "title": "How a high-yield savings account works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-26",
+      "date": "2026-12-26",
+      "title": "Where your paycheck goes before you get it",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-27",
+      "date": "2026-12-27",
+      "title": "How an emergency fund works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-28",
+      "date": "2026-12-28",
+      "title": "What inflation does to your savings",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-29",
+      "date": "2026-12-29",
+      "title": "How a car loan's interest adds up",
+      "kind": "money",
+      "status": "planned"
+    }
+  ],
+  "mix": "6 personal-money videos + 1 company video (Wednesdays) per week"
 }

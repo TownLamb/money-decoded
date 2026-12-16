@@ -1,0 +1,60 @@
+# Money Decoded – daily playbook
+
+This is the routine a scheduled Claude session runs every morning. Goal: one fact-checked,
+engaging 25–35 second vertical video per day, posted to YouTube Shorts automatically and
+handed to the owner for TikTok through the content calendar.
+
+## Hard rules
+- **Accounts:** post only to the Money Decoded YouTube channel (Windsor youtube account `209567`).
+  Never post to any other account Windsor shows (e.g. Splash & Dash). Never post to TikTok via Windsor.
+- **Facts:** every number must trace to a primary or authoritative source (IRS, SSA, Federal Reserve, BLS,
+  CFPB, FDIC, myFICO, company 10-K/annual reports, official press releases) or be plain arithmetic shown
+  in the description. Use the latest figures for the current year. If a fact can't be verified, change
+  the angle or the topic. No guessing.
+- **No advice:** explain how money works. No "buy/sell this", no specific products, no promises of
+  returns. Example rates are labeled as examples. Descriptions end with
+  "Educational content, not financial advice. Voice is AI-generated."
+- **Variety:** different layouts/visual types from the previous days; YouTube penalises repetitive content.
+- Never commit secrets. Never touch `tiktok/auth/`.
+
+## Topic mix
+- **Wednesday:** company of the week (how a company/industry makes money).
+- **All other days:** personal money (interest, 401(k), IRAs, credit scores, taxes, paychecks,
+  inflation, budgeting math, loans, insurance basics, savings accounts...).
+- Take today's topic from `docs/content.json` (the item dated today, timezone America/New_York).
+  If today's item already has a finished video (e.g. made in advance), just post it.
+- Keep the calendar planned at least 7 days ahead, following the mix and never repeating a topic
+  (check `episodes/`).
+
+## Steps
+1. `git pull`. Setup if needed: `npm ci`; `pip install kokoro-onnx soundfile scipy numpy`
+   (the voice model downloads itself on first run).
+2. Research today's topic (WebSearch, read the primary source). Note each number and its source.
+3. Write `episodes/<NNN>-<slug>/episode.json` (NNN = next number; see `episodes/003-compound-interest`
+   for the format). Script rules (from the social-media-skills WATCH framework):
+   - 75–90 words total, 6–7 scenes; scene 1 is the hook: a striking number or contrast,
+     fully visible on the first frame (`price` visual works well).
+   - The last scene is `{"type": "loop"}` with a short line that runs back into scene 1's first words.
+   - Captions in `text`; anything the voice must read differently goes in `say`
+     (numbers spelled out: "nineteen eighty-five", "US" never "U.S.", "%" as "percent").
+   - Visual types: price, stamp, split, counter, donut, grid, compare, list (`numbered: false` for bullets), rows (payoff + follow CTA), loop.
+     Keep on-screen labels short (they must not wrap).
+   - Title: 4–7 words with one `*highlighted*` word. Add `caption`, `youtube` (title with #shorts,
+     description with sources, tags) and `sources`.
+4. `python3 tools/make_episode.py <id>` → `videos/<id>-tiktok.mp4`, `videos/<id>-youtube.mp4`
+   and frames in `out/<id>/still-*.jpg`. Look at every frame; fix overlaps, wrapping or
+   unreadable text and render again. Check the video is under 100 MB.
+5. Update `docs/content.json`: today's item → `status: "ready"`, `kind`, `tiktok`
+   (time "7:00 PM", video path, caption, status "ready"), `youtube`, `sources`. Extend the plan.
+6. Commit (`videos/`, `episodes/`, `docs/content.json`) and push to `main`.
+7. Upload to YouTube with Windsor `youtube_upload_video` (account `209567`), video URL
+   `https://raw.githubusercontent.com/TownLamb/money-decoded/main/videos/<id>-youtube.mp4`,
+   privacy public, not made for kids, category 27 (Education), title/description/tags from the episode.
+   Then set `youtube.status: "posted"` and `youtube.url` in `docs/content.json`, commit and push.
+8. Tell the owner (push notification): "Today's Money Decoded video is ready: <title>.
+   Post it on TikTok from ownurwhy.com/moneydecoded".
+
+## Where things are
+- Calendar: https://ownurwhy.com/moneydecoded (copy of `docs/calendar.html`, reads `docs/content.json`
+  from this repo) and https://townlamb.github.io/money-decoded/calendar.html
+- Template: `src/Explainer.tsx`; pipeline: `tools/make_episode.py`; music: `audio-gen/music.py`.

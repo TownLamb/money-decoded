@@ -1,0 +1,132 @@
+{
+  "id": "003-compound-interest",
+  "kind": "money",
+  "title": "How *compound interest* actually works",
+  "scenes": [
+    {
+      "id": "c1",
+      "text": "$10,000. Same 5% a year. One grows to $25,000. The other grows to $43,000. What's the difference?",
+      "say": "Ten thousand dollars. Same five percent a year. One grows to twenty-five thousand. The other grows to forty-three thousand. What's the difference?",
+      "visual": {
+        "type": "price",
+        "emoji": "💵",
+        "value": "$10,000",
+        "label": "at 5% a year for 30 years",
+        "value2": "$25K or $43K?",
+        "label2": "same money, same rate",
+        "color2": "gold",
+        "secondAt": 0.35
+      }
+    },
+    {
+      "id": "c2",
+      "text": "Simple interest only pays you on your original $10,000. $500 a year, every year.",
+      "say": "Simple interest only pays you on your original ten thousand. Five hundred dollars a year, every year.",
+      "visual": {
+        "type": "list",
+        "title": "Simple interest",
+        "items": [
+          "Year 1: +$500",
+          "Year 2: +$500",
+          "Year 30: +$500"
+        ],
+        "numbered": false
+      }
+    },
+    {
+      "id": "c3",
+      "text": "Compound interest pays you on your interest too. Year one, $500. Year two, $525.",
+      "say": "Compound interest pays you on your interest too. Year one, five hundred. Year two, five twenty-five.",
+      "visual": {
+        "type": "list",
+        "title": "Compound interest",
+        "items": [
+          "Year 1: +$500",
+          "Year 2: +$525",
+          "Year 3: +$551"
+        ],
+        "numbered": false
+      }
+    },
+    {
+      "id": "c4",
+      "text": "By year 30, you're earning over $2,000 a year in interest alone.",
+      "say": "By year thirty, you're earning over two thousand dollars a year in interest alone.",
+      "visual": {
+        "type": "counter",
+        "emoji": "📈",
+        "value": 2058,
+        "prefix": "$",
+        "label": "interest in year 30 alone",
+        "note": "vs $500 with simple interest"
+      }
+    },
+    {
+      "id": "c5",
+      "text": "Same money. Same 5%. About $18,000 more, just from time.",
+      "say": "Same money. Same five percent. About eighteen thousand dollars more, just from time.",
+      "visual": {
+        "type": "compare",
+        "title": "After 30 years",
+        "items": [
+          {
+            "label": "Simple",
+            "value": 25000,
+            "display": "$25,000",
+            "color": "red"
+          },
+          {
+            "label": "Compound",
+            "value": 43219,
+            "display": "$43,219",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c6",
+      "text": "Interest that earns interest. That's the whole trick.",
+      "visual": {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "Simple",
+            "right": "$25,000",
+            "color": "white"
+          },
+          {
+            "left": "Compound",
+            "right": "$43,219",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c7",
+      "text": "And it all starts with...",
+      "say": "And it all starts with",
+      "visual": {
+        "type": "loop"
+      }
+    }
+  ],
+  "caption": "Same $10,000, same 5%... so why does one end up $18,000 bigger? 📈 Compound interest explained. #compoundinterest #personalfinance #moneytips #financetok #moneytok",
+  "youtube": {
+    "title": "Compound Interest Explained in 30 Seconds #shorts",
+    "description": "Same $10,000, same 5% a year for 30 years: simple interest ends at $25,000, compound interest at $43,219. The difference is interest earning interest.\n\nMath (hypothetical, compounded once a year, before taxes and fees):\n- Simple: $10,000 + 30 x $500 = $25,000\n- Compound: $10,000 x 1.05^30 = $43,219\n- Year 2 interest: $10,500 x 5% = $525; year 30 interest: about $2,058\n\nThe 5% rate is an example, not a prediction or recommendation. Educational content, not financial advice. Voice is AI-generated.\n\n#shorts #compoundinterest #personalfinance",
+    "tags": [
+      "compound interest",
+      "compound interest explained",
+      "simple vs compound interest",
+      "personal finance",
+      "how interest works",
+      "money explained",
+      "shorts"
+    ]
+  },
+  "sources": [
+    "Math: $10,000 × 1.05^30 = $43,219 (compounded yearly); simple interest $10,000 + 30 × $500 = $25,000. Hypothetical 5% rate, before taxes and fees."
+  ]
+}
