@@ -36,8 +36,9 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "Dec 17, morning",
-        "status": "scheduled"
+        "time": "Posted",
+        "status": "posted",
+        "url": "https://www.youtube.com/watch?v=iJ3noZ3QEHY"
       },
       "sources": [
         "Math: $10,000 × 1.05^30 = $43,219 (compounded yearly); simple interest $10,000 + 30 × $500 = $25,000. Hypothetical 5% rate, before taxes and fees."
