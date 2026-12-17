@@ -17,7 +17,7 @@ const AUTHORED: Record<string, number> = { n1: 12.48, n2: 9.69, n3: 7.32, n4: 6.
 const Speed = React.createContext(1);
 type PlatformName = "tiktok" | "youtube";
 const Platform = React.createContext<PlatformName>("tiktok");
-const HANDLE = "@moneydecoded";
+const HANDLE = "@moneydecoded305";
 const useF = () => useCurrentFrame() * React.useContext(Speed);
 const GREEN = "#2EE59D";
 const RED = "#FF5A5F";

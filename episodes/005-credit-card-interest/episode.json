@@ -1,0 +1,41 @@
+{
+  "id": "005-credit-card-interest",
+  "kind": "money",
+  "theme": "neon",
+  "title": "How *credit card interest* really works",
+  "scenes": [
+    {"id": "i1", "text": "You owe $5,000 on a credit card and pay $100 a month. How long until it's paid off?",
+     "say": "You owe five thousand dollars on a credit card and pay a hundred a month. How long until it's paid off?",
+     "visual": {"type": "quiz", "kicker": "$5,000 card · $100/month", "question": "How long to pay it off?", "options": ["4 years", "7 years", "12 years"], "answer": 2, "revealAt": 0.92}},
+    {"id": "i2", "text": "About 12 years. And around $9,500 in interest.",
+     "say": "About twelve years. And around ninety-five hundred dollars in interest.",
+     "visual": {"type": "stamp", "emoji": "😳", "lines": ["12 YEARS", "$9,535 INTEREST"]}},
+    {"id": "i3", "text": "Cards that charge interest averaged 22.36% APR, says the Federal Reserve.",
+     "say": "Cards that charge interest averaged twenty-two point three six percent A P R, says the Federal Reserve.",
+     "visual": {"type": "counter", "emoji": "💳", "value": 22.36, "decimals": 2, "suffix": "%", "label": "average card APR", "note": "Federal Reserve, Q3 2026"}},
+    {"id": "i4", "text": "On $5,000, that's about $93 of interest every single month.",
+     "say": "On five thousand dollars, that's about ninety-three dollars of interest every single month.",
+     "visual": {"type": "receipt", "title": "STATEMENT", "subtitle": "month 1", "lines": [
+       {"label": "Balance", "amount": "$5,000.00"},
+       {"label": "Interest", "amount": "+$93.17", "color": "red"},
+       {"label": "Your payment", "amount": "-$100.00"}],
+       "total": {"label": "Debt paid down", "amount": "$6.83"}}},
+    {"id": "i5", "text": "So your $100 payment only knocks off about $7.",
+     "say": "So your hundred dollar payment only knocks off about seven bucks.",
+     "visual": {"type": "split", "emoji": "💸", "title": "Your first $100 payment", "parts": [
+       {"label": "to interest", "value": 93, "display": "$93", "color": "red"},
+       {"label": "to your debt", "value": 7, "display": "$7", "color": "green"}]}},
+    {"id": "i6", "text": "Interest gets paid first. Your debt gets the leftovers.",
+     "visual": {"type": "rows", "rows": [
+       {"left": "Interest", "right": "PAID FIRST", "color": "red"},
+       {"left": "Your debt", "right": "LEFTOVERS", "color": "green"}]}},
+    {"id": "i7", "text": "So picture this...", "say": "So picture this", "visual": {"type": "loop"}}
+  ],
+  "caption": "$5,000 on a credit card, $100 a month... it takes 12 YEARS 😳 Here's why. #creditcard #creditcarddebt #personalfinance #moneytok #debtfree",
+  "youtube": {
+    "title": "Why $100/Month Barely Touches Credit Card Debt #shorts",
+    "description": "Example: $5,000 balance at 22.36% APR, paying $100 a month, no new charges.\n\n- Monthly interest ~= $5,000 x 22.36% / 12 = $93.17, so only ~$6.83 of the first payment reduces the balance\n- Payoff takes ~146 months (about 12 years) with ~$9,535 total interest\n\n22.36% = Federal Reserve G.19 (Dec 7, 2026 release), average APR on credit card accounts assessed interest, Q3 2026. Simplified with monthly interest (APR/12); real cards usually compute interest daily, and your APR may differ.\n\nEducational content, not financial advice. Voice is AI-generated.\n\n#shorts #creditcard #personalfinance",
+    "tags": ["credit card interest", "credit card debt", "how credit card interest works", "APR explained", "personal finance", "debt payoff", "shorts"]
+  },
+  "sources": ["Federal Reserve G.19 (Dec 7, 2026): credit card plans, accounts assessed interest, 22.36% APR in 2026 Q3", "Math: $5,000 at 22.36%/12 per month with $100 payments = 146 months, $9,535 interest"]
+}

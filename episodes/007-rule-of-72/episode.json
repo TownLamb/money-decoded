@@ -1,0 +1,41 @@
+{
+  "id": "007-rule-of-72",
+  "kind": "money",
+  "theme": "grid",
+  "title": "The *Rule of 72*",
+  "scenes": [
+    {"id": "r1", "text": "Want to know how fast money doubles? Divide 72 by the interest rate.",
+     "say": "Want to know how fast money doubles? Divide seventy-two by the interest rate.",
+     "visual": {"type": "bigtext", "emoji": "⏱️", "lines": ["72 ÷ rate", "= *years* to", "*double*"]}},
+    {"id": "r2", "text": "At 6% a year, how long until it doubles? 72 divided by 6. 12 years.",
+     "say": "At six percent a year, how long until it doubles? Seventy-two divided by six. Twelve years.",
+     "visual": {"type": "quiz", "kicker": "Money growing at 6% a year", "question": "How long to double?", "options": ["6 years", "12 years", "20 years"], "answer": 1, "revealAt": 0.75}},
+    {"id": "r3", "text": "So $1,000 becomes about $2,000 in 12 years, $4,000 in 24, and $8,000 in 36.",
+     "say": "So a thousand dollars becomes about two thousand in twelve years, four thousand in twenty-four, and eight thousand in thirty-six.",
+     "visual": {"type": "steps", "title": "$1,000 at 6% a year", "steps": [
+       {"tag": "12", "text": "years: about $2,000"},
+       {"tag": "24", "text": "years: about $4,000"},
+       {"tag": "36", "text": "years: about $8,000"}]}},
+    {"id": "r4", "text": "Higher rate, faster double. 8% takes about 9 years. 10%, about 7.",
+     "say": "Higher rate, faster double. Eight percent takes about nine years. Ten percent, about seven.",
+     "visual": {"type": "compare", "title": "Years to double", "items": [
+       {"label": "at 6%", "value": 12, "display": "12", "color": "gold"},
+       {"label": "at 8%", "value": 9, "display": "9", "color": "white"},
+       {"label": "at 10%", "value": 7.2, "display": "7.2", "color": "green"}]}},
+    {"id": "r5", "text": "It works against you too. At 3% inflation, prices double in about 24 years.",
+     "say": "It works against you too. At three percent inflation, prices double in about twenty-four years.",
+     "visual": {"type": "counter", "emoji": "🛒", "value": 24, "suffix": " yrs", "label": "for prices to double", "note": "at 3% inflation", "color": "red"}},
+    {"id": "r6", "text": "One number, two directions. Your savings, and your prices.",
+     "visual": {"type": "rows", "rows": [
+       {"left": "72 ÷ 6%", "right": "12 YEARS", "color": "green"},
+       {"left": "72 ÷ 3%", "right": "24 YEARS", "color": "red"}]}},
+    {"id": "r7", "text": "So remember...", "say": "So remember", "visual": {"type": "loop"}}
+  ],
+  "caption": "The fastest money math trick: divide 72 by the rate ⏱️ #ruleof72 #compoundinterest #personalfinance #moneytips #financetok",
+  "youtube": {
+    "title": "The Rule of 72: How Fast Your Money Doubles #shorts",
+    "description": "Rule of 72: years to double = 72 / annual rate (a quick estimate).\n\n- 6%: 72/6 = 12 years (exact: 11.9). $1,000 -> ~$2,012 (12 yrs), ~$4,049 (24 yrs), ~$8,147 (36 yrs)\n- 8%: ~9 years; 10%: ~7.2 years\n- Inflation at 3%: prices double in ~24 years (exact: 23.4)\n\nRates are examples, not predictions or recommendations. Educational content, not financial advice. Voice is AI-generated.\n\n#shorts #ruleof72 #personalfinance",
+    "tags": ["rule of 72", "how fast money doubles", "compound interest", "money math", "inflation", "personal finance", "shorts"]
+  },
+  "sources": ["Math: 72/rate approximation vs exact ln(2)/ln(1+r): 6% -> 11.9 yrs, 8% -> 9.0, 10% -> 7.3, 3% -> 23.4. Example rates."]
+}

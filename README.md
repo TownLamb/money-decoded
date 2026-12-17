@@ -1,6 +1,6 @@
 # money-decoded
 
-The video setup for **Money Decoded** (@moneydecoded): short faceless videos about how money works, made entirely in code.
+The video setup for **Money Decoded** (@moneydecoded305): short faceless videos about how money works, made entirely in code.
 
 - **Video:** [Remotion](https://www.remotion.dev) (React → MP4), 1080×1920 vertical
 - **Voice:** Kokoro, a free text-to-speech model that runs locally

@@ -1,0 +1,44 @@
+{
+  "id": "004-401k-match",
+  "kind": "money",
+  "theme": "paper",
+  "title": "The *401(k) match*, explained",
+  "scenes": [
+    {"id": "k1", "text": "Your job might be offering you free money, and you're turning it down.",
+     "visual": {"type": "chat", "name": "Mom", "avatar": "👩", "messages": [
+       {"from": "them", "text": "Does your job match your 401(k)?"},
+       {"from": "me", "text": "idk I'm not even in it"},
+       {"from": "them", "text": "That's FREE money!! 😩"}]}},
+    {"id": "k2", "text": "It's called a 401(k) match. Say you earn $60,000.",
+     "say": "It's called a four oh one k match. Say you earn sixty thousand dollars.",
+     "visual": {"type": "bigtext", "emoji": "💼", "lines": ["Say you earn", "*$60,000*"]}},
+    {"id": "k3", "text": "Your employer matches 50% of what you put in, up to 6% of your pay.",
+     "say": "Your employer matches fifty percent of what you put in, up to six percent of your pay.",
+     "visual": {"type": "steps", "title": "Example match", "steps": [
+       {"tag": "6%", "text": "of pay is the cap"},
+       {"tag": "50%", "text": "they add half of yours"}]}},
+    {"id": "k4", "text": "Put in 6%, that's $3,600. They add $1,800. Free.",
+     "say": "Put in six percent, that's thirty-six hundred. They add eighteen hundred. Free.",
+     "visual": {"type": "receipt", "title": "YOUR 401(K)", "subtitle": "one year, $60,000 salary", "lines": [
+       {"label": "You put in (6%)", "amount": "$3,600"},
+       {"label": "Employer match", "amount": "+$1,800", "color": "green"}],
+       "total": {"label": "Saved", "amount": "$5,400"}}},
+    {"id": "k5", "text": "Put in only 3%, and the match is $900. You just left $900 on the table.",
+     "say": "Put in only three percent, and the match is nine hundred. You just left nine hundred dollars on the table.",
+     "visual": {"type": "compare", "title": "Match per year", "items": [
+       {"label": "You put in 3%", "value": 900, "display": "$900", "color": "red"},
+       {"label": "You put in 6%", "value": 1800, "display": "$1,800", "color": "green"}]}},
+    {"id": "k6", "text": "Every plan is different, so check your match and your vesting rules.",
+     "visual": {"type": "rows", "rows": [
+       {"left": "Your match", "right": "CHECK IT", "color": "fg"},
+       {"left": "Vesting", "right": "CHECK IT TOO", "color": "green"}]}},
+    {"id": "k7", "text": "Because remember...", "say": "Because remember", "visual": {"type": "loop"}}
+  ],
+  "caption": "Your job might be offering free money you're not taking 👀 The 401(k) match, explained in 30 seconds. #401k #personalfinance #moneytips #financetok #retirement",
+  "youtube": {
+    "title": "The 401(k) Match Is Free Money (Here's How It Works) #shorts",
+    "description": "How an employer 401(k) match works, with an example: $60,000 salary, employer matches 50% of your contributions up to 6% of pay.\n\n- You put in 6% = $3,600 -> employer adds $1,800 (total $5,400)\n- You put in 3% = $1,800 -> employer adds $900, so $900 of the match goes unused\n\nThis match formula is an example; plans differ. Check your plan's match formula and vesting schedule (employer money can require time on the job before it's fully yours).\n\nEducational content, not financial advice. Voice is AI-generated.\n\n#shorts #401k #personalfinance",
+    "tags": ["401k match", "401k explained", "employer match", "free money 401k", "personal finance", "retirement savings", "shorts"]
+  },
+  "sources": ["Math example: 50% match up to 6% of a $60,000 salary = $1,800/yr (example formula, plans differ); Vanguard research uses 50% up to 6% as its baseline match design"]
+}

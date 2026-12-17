@@ -5,6 +5,7 @@ engaging 25–35 second vertical video per day, posted to YouTube Shorts automat
 handed to the owner for TikTok through the content calendar.
 
 ## Hard rules
+- **Handle:** the channel handle is `@moneydecoded305` (set in `src/Explainer.tsx` as `HANDLE`).
 - **Accounts:** post only to the Money Decoded YouTube channel (Windsor youtube account `209567`).
   Never post to any other account Windsor shows (e.g. Splash & Dash). Never post to TikTok via Windsor.
 - **Facts:** every number must trace to a primary or authoritative source (IRS, SSA, Federal Reserve, BLS,
@@ -14,7 +15,15 @@ handed to the owner for TikTok through the content calendar.
 - **No advice:** explain how money works. No "buy/sell this", no specific products, no promises of
   returns. Example rates are labeled as examples. Descriptions end with
   "Educational content, not financial advice. Voice is AI-generated."
-- **Variety:** different layouts/visual types from the previous days; YouTube penalises repetitive content.
+- **Variety (the algorithms punish look-alike videos):**
+  - Set `"theme"` on every episode: `grid` (navy graph paper, bold), `paper` (cream notebook, marker font,
+    sticky-note title), `neon` (black, glowing words, one big word at a time), `chalk` (green chalkboard,
+    handwriting). Never use the same theme two days in a row; use each at least once a week.
+    Look at the last 3 calendar items' themes before choosing.
+  - Vary the hook type: chat (text conversation), quiz (guess the answer), mythfact (myth busted),
+    bigtext (bold statement), price/counter (shocking number). No hook type two days in a row.
+  - Each video mixes at least 4 different visual types; don't reuse the exact scene sequence of any of
+    the last 7 videos.
 - Never commit secrets. Never touch `tiktok/auth/`.
 
 ## Topic mix
@@ -29,7 +38,8 @@ handed to the owner for TikTok through the content calendar.
 ## Steps
 1. `git pull`. Setup if needed: `npm ci`; `pip install kokoro-onnx soundfile scipy numpy`
    (the voice model downloads itself on first run).
-2. Research today's topic (WebSearch, read the primary source). Note each number and its source.
+2. Research today's topic (WebSearch, then read the primary source with `curl`; the official
+   sites like irs.gov, federalreserve.gov, myfico.com, sec.gov, consumerfinance.gov, bls.gov, ssa.gov are allowed). Note each number and its source.
 3. Write `episodes/<NNN>-<slug>/episode.json` (NNN = next number; see `episodes/003-compound-interest`
    for the format). Script rules (from the social-media-skills WATCH framework):
    - 75–90 words total, 6–7 scenes; scene 1 is the hook: a striking number or contrast,
@@ -37,7 +47,13 @@ handed to the owner for TikTok through the content calendar.
    - The last scene is `{"type": "loop"}` with a short line that runs back into scene 1's first words.
    - Captions in `text`; anything the voice must read differently goes in `say`
      (numbers spelled out: "nineteen eighty-five", "US" never "U.S.", "%" as "percent").
-   - Visual types: price, stamp, split, counter, donut, grid, compare, list (`numbered: false` for bullets), rows (payoff + follow CTA), loop.
+   - Visual types: price, stamp, split, counter, donut, grid, compare, list (`numbered: false` for bullets),
+     rows (payoff + follow CTA), loop, plus chat (`name`, `avatar`, `messages: [{from: me|them, text}]`),
+     quiz (`kicker`, `question`, `options`, `answer`, `revealAt`), receipt (`title`, `subtitle`,
+     `lines: [{label, amount, color}]`, `total`), mythfact (`myth`, `fact`, `factAt`),
+     bigtext (`lines`, `*word*` highlighted), steps (`title`, `steps: [{tag, text}]`).
+     Examples of each: `episodes/004`–`008`. `node tools/preview.mjs <id>` renders quick stills
+     (`out/<id>/preview-*.jpg`) before spending time on voice and render.
      Keep on-screen labels short (they must not wrap).
    - Title: 4–7 words with one `*highlighted*` word. Add `caption`, `youtube` (title with #shorts,
      description with sources, tags) and `sources`.
