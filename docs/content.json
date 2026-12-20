@@ -1,215 +1,215 @@
 {
- "timezone": "America/New_York",
- "items": [
-  {
-   "id": "001-costco",
-   "date": "2026-12-16",
-   "title": "How Costco makes money on a $1.50 hot dog",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/video-01-costco-tiktok.mp4",
-    "caption": "How does Costco make money on a $1.50 hot dog? 🌭 It's not the hot dog, it's your membership. #costco #costcohotdog #howcostcomakesmoney #moneytok #business",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Posted",
-    "url": "https://www.youtube.com/watch?v=3gogzsIv_8M",
-    "status": "posted"
-   },
-   "sources": [
-    "Costco FY2026 annual report (membership fees $5.9B, renewal rate)",
-    "Costco CEO Ron Vachris, March 2026 (hot dog price unchanged since 1985)"
-   ],
-   "kind": "company"
-  },
-  {
-   "id": "003-compound-interest",
-   "date": "2026-12-17",
-   "title": "How compound interest actually works",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/003-compound-interest-tiktok.mp4",
-    "caption": "Same $10,000, same 5%... so why does one end up $18,000 bigger? 📈 Compound interest explained. #compoundinterest #personalfinance #moneytips #financetok #moneytok",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Posted",
-    "status": "posted",
-    "url": "https://www.youtube.com/watch?v=iJ3noZ3QEHY"
-   },
-   "sources": [
-    "Math: $10,000 × 1.05^30 = $43,219 (compounded yearly); simple interest $10,000 + 30 × $500 = $25,000. Hypothetical 5% rate, before taxes and fees."
-   ]
-  },
-  {
-   "id": "004-401k-match",
-   "date": "2026-12-18",
-   "title": "The 401(k) match, explained",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/004-401k-match-tiktok.mp4",
-    "caption": "Your job might be offering free money you're not taking 👀 The 401(k) match, explained in 30 seconds. #401k #personalfinance #moneytips #financetok #retirement",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 18",
-    "status": "scheduled"
-   },
-   "sources": [
-    "Math example: 50% match up to 6% of a $60,000 salary = $1,800/yr (example formula, plans differ); Vanguard research uses 50% up to 6% as its baseline match design"
-   ]
-  },
-  {
-   "id": "005-credit-card-interest",
-   "date": "2026-12-19",
-   "title": "How credit card interest really works",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/005-credit-card-interest-tiktok.mp4",
-    "caption": "$5,000 on a credit card, $100 a month... it takes 12 YEARS 😳 Here's why. #creditcard #creditcarddebt #personalfinance #moneytok #debtfree",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 19",
-    "status": "scheduled"
-   },
-   "sources": [
-    "Federal Reserve G.19 (Dec 7, 2026): credit card plans, accounts assessed interest, 22.36% APR in 2026 Q3",
-    "Math: $5,000 at 22.36%/12 per month with $100 payments = 146 months, $9,535 interest"
-   ]
-  },
-  {
-   "id": "006-credit-score",
-   "date": "2026-12-20",
-   "title": "What actually makes up your credit score",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/006-credit-score-tiktok.mp4",
-    "caption": "Does checking your credit score lower it? 🤔 Plus the 5 things that actually move your FICO score. #creditscore #fico #personalfinance #moneytips #financetok",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 20",
-    "status": "scheduled"
-   },
-   "sources": [
-    "myFICO: What's in your FICO Score (35/30/15/10/10)",
-    "myFICO credit checks FAQ: checking your own score is a soft inquiry and does not lower it; FICO Scores do not consider income"
-   ]
-  },
-  {
-   "id": "007-rule-of-72",
-   "date": "2026-12-21",
-   "title": "The Rule of 72",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/007-rule-of-72-tiktok.mp4",
-    "caption": "The fastest money math trick: divide 72 by the rate ⏱️ #ruleof72 #compoundinterest #personalfinance #moneytips #financetok",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 21",
-    "status": "scheduled"
-   },
-   "sources": [
-    "Math: 72/rate approximation vs exact ln(2)/ln(1+r): 6% -> 11.9 yrs, 8% -> 9.0, 10% -> 7.3, 3% -> 23.4. Example rates."
-   ]
-  },
-  {
-   "id": "008-tax-brackets",
-   "date": "2026-12-22",
-   "title": "How tax brackets really work",
-   "kind": "money",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/008-tax-brackets-tiktok.mp4",
-    "caption": "No, a raise can't make you take home less because of your tax bracket 🧾 Here's how brackets really work (2026 numbers). #taxes #taxbrackets #personalfinance #moneytok #financetok",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 22",
-    "status": "scheduled"
-   },
-   "sources": [
-    "IRS newsroom: tax year 2026 inflation adjustments (single: 10% <= $12,400; 12% > $12,400; 22% > $50,400; 24% > $105,700)",
-    "Math: $60,000 taxable -> $7,912 (13.2%)"
-   ]
-  },
-  {
-   "id": "002-popcorn",
-   "date": "2026-12-23",
-   "title": "Why movie theater snacks cost so much",
-   "kind": "company",
-   "status": "ready",
-   "tiktok": {
-    "time": "7:00 PM",
-    "video": "videos/002-popcorn-tiktok.mp4",
-    "caption": "Why is movie theater popcorn so expensive? 🍿 It's not greed, it's math: the studios take most of your ticket. #moviepopcorn #movietheater #amc #cinemark #moneytok",
-    "status": "ready"
-   },
-   "youtube": {
-    "time": "Dec 23",
-    "status": "scheduled"
-   },
-   "sources": [
-    "Cinemark FY2025 10-K, U.S. segment: film rentals & advertising 58.0% of admissions; concession supplies 18.9% of concession revenue",
-    "AMC FY2025 results: food & beverage revenue per patron $7.62"
-   ]
-  },
-  {
-   "id": "plan-2026-12-24",
-   "date": "2026-12-24",
-   "title": "Roth vs traditional: what's the difference?",
-   "kind": "money",
-   "status": "planned"
-  },
-  {
-   "id": "plan-2026-12-25",
-   "date": "2026-12-25",
-   "title": "How a high-yield savings account works",
-   "kind": "money",
-   "status": "planned"
-  },
-  {
-   "id": "plan-2026-12-26",
-   "date": "2026-12-26",
-   "title": "Where your paycheck goes before you get it",
-   "kind": "money",
-   "status": "planned"
-  },
-  {
-   "id": "plan-2026-12-27",
-   "date": "2026-12-27",
-   "title": "How an emergency fund works",
-   "kind": "money",
-   "status": "planned"
-  },
-  {
-   "id": "plan-2026-12-28",
-   "date": "2026-12-28",
-   "title": "What inflation does to your savings",
-   "kind": "money",
-   "status": "planned"
-  },
-  {
-   "id": "plan-2026-12-29",
-   "date": "2026-12-29",
-   "title": "How a car loan's interest adds up",
-   "kind": "money",
-   "status": "planned"
-  }
- ],
- "mix": "6 personal-money videos + 1 company video (Wednesdays) per week"
+  "timezone": "America/New_York",
+  "items": [
+    {
+      "id": "001-costco",
+      "date": "2026-12-16",
+      "title": "How Costco makes money on a $1.50 hot dog",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/video-01-costco-tiktok.mp4",
+        "caption": "How does Costco make money on a $1.50 hot dog? 🌭 It's not the hot dog, it's your membership. #costco #costcohotdog #howcostcomakesmoney #moneytok #business",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Posted",
+        "url": "https://www.youtube.com/watch?v=3gogzsIv_8M",
+        "status": "posted"
+      },
+      "sources": [
+        "Costco FY2026 annual report (membership fees $5.9B, renewal rate)",
+        "Costco CEO Ron Vachris, March 2026 (hot dog price unchanged since 1985)"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "003-compound-interest",
+      "date": "2026-12-17",
+      "title": "How compound interest actually works",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/003-compound-interest-tiktok.mp4",
+        "caption": "Same $10,000, same 5%... so why does one end up $18,000 bigger? 📈 Compound interest explained. #compoundinterest #personalfinance #moneytips #financetok #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Posted",
+        "status": "posted",
+        "url": "https://www.youtube.com/watch?v=iJ3noZ3QEHY"
+      },
+      "sources": [
+        "Math: $10,000 × 1.05^30 = $43,219 (compounded yearly); simple interest $10,000 + 30 × $500 = $25,000. Hypothetical 5% rate, before taxes and fees."
+      ]
+    },
+    {
+      "id": "004-401k-match",
+      "date": "2026-12-18",
+      "title": "The 401(k) match, explained",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/004-401k-match-tiktok.mp4",
+        "caption": "Your job might be offering free money you're not taking 👀 The 401(k) match, explained in 30 seconds. #401k #personalfinance #moneytips #financetok #retirement",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 18",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Math example: 50% match up to 6% of a $60,000 salary = $1,800/yr (example formula, plans differ); Vanguard research uses 50% up to 6% as its baseline match design"
+      ]
+    },
+    {
+      "id": "005-credit-card-interest",
+      "date": "2026-12-19",
+      "title": "How credit card interest really works",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/005-credit-card-interest-tiktok.mp4",
+        "caption": "$5,000 on a credit card, $100 a month... it takes 12 YEARS 😳 Here's why. #creditcard #creditcarddebt #personalfinance #moneytok #debtfree",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 19",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Federal Reserve G.19 (Dec 7, 2026): credit card plans, accounts assessed interest, 22.36% APR in 2026 Q3",
+        "Math: $5,000 at 22.36%/12 per month with $100 payments = 146 months, $9,535 interest"
+      ]
+    },
+    {
+      "id": "006-credit-score",
+      "date": "2026-12-20",
+      "title": "What actually makes up your credit score",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/006-credit-score-tiktok.mp4",
+        "caption": "35% of your credit score is ONE habit, and it's not your income 📊 Which part surprised you? 👇 #creditscore #fico #personalfinance #moneytips #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 20",
+        "status": "scheduled"
+      },
+      "sources": [
+        "myFICO: What's in your FICO Score (35/30/15/10/10)",
+        "myFICO credit checks FAQ: checking your own score is a soft inquiry and does not lower it; FICO Scores do not consider income"
+      ]
+    },
+    {
+      "id": "007-rule-of-72",
+      "date": "2026-12-21",
+      "title": "The Rule of 72",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/007-rule-of-72-tiktok.mp4",
+        "caption": "72 ÷ your rate = years for your money to double ⏱️ What rate is your savings getting? Do the math below 👇 #ruleof72 #compoundinterest #personalfinance #moneytips #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 21",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Math: 72/rate approximation vs exact ln(2)/ln(1+r): 6% -> 11.9 yrs, 8% -> 9.0, 10% -> 7.3, 3% -> 23.4. Example rates."
+      ]
+    },
+    {
+      "id": "008-tax-brackets",
+      "date": "2026-12-22",
+      "title": "How tax brackets really work",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/008-tax-brackets-tiktok.mp4",
+        "caption": "$60,000 income in the 22% bracket ≠ $13,200 in tax 🧾 You owe about $7,912. Did you believe the raise myth? 👇 #taxes #taxbrackets #personalfinance #moneytok #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 22",
+        "status": "scheduled"
+      },
+      "sources": [
+        "IRS newsroom: tax year 2026 inflation adjustments (single: 10% <= $12,400; 12% > $12,400; 22% > $50,400; 24% > $105,700)",
+        "Math: $60,000 taxable -> $7,912 (13.2%)"
+      ]
+    },
+    {
+      "id": "002-popcorn",
+      "date": "2026-12-23",
+      "title": "Why movie theater snacks cost so much",
+      "kind": "company",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/002-popcorn-tiktok.mp4",
+        "caption": "Why is movie theater popcorn so expensive? 🍿 It's not greed, it's math. What's the most you've paid for snacks? 👇 #moviepopcorn #movietheater #amc #cinemark #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "Dec 23",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Cinemark FY2025 10-K, U.S. segment: film rentals & advertising 58.0% of admissions; concession supplies 18.9% of concession revenue",
+        "AMC FY2025 results: food & beverage revenue per patron $7.62"
+      ]
+    },
+    {
+      "id": "plan-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Roth vs traditional: what's the difference?",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-25",
+      "date": "2026-12-25",
+      "title": "How a high-yield savings account works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-26",
+      "date": "2026-12-26",
+      "title": "Where your paycheck goes before you get it",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-27",
+      "date": "2026-12-27",
+      "title": "How an emergency fund works",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-28",
+      "date": "2026-12-28",
+      "title": "What inflation does to your savings",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-29",
+      "date": "2026-12-29",
+      "title": "How a car loan's interest adds up",
+      "kind": "money",
+      "status": "planned"
+    }
+  ],
+  "mix": "6 personal-money videos + 1 company video (Wednesdays) per week"
 }

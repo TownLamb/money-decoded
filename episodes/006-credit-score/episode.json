@@ -4,30 +4,111 @@
   "theme": "chalk",
   "title": "What actually makes up your *credit score*",
   "scenes": [
-    {"id": "s1", "text": "Checking your credit score lowers it, right? Nope. Checking your own score is a soft inquiry. It doesn't hurt it.",
-     "visual": {"type": "mythfact", "myth": "Checking your own score lowers it", "fact": "It's a soft inquiry. No effect.", "factAt": 0.4}},
-    {"id": "s2", "text": "So what actually moves your FICO score?",
-     "say": "So what actually moves your FICO score?",
-     "visual": {"type": "bigtext", "emoji": "📊", "lines": ["What moves", "your *FICO*", "score?"]}},
-    {"id": "s3", "text": "The biggest piece is payment history, at 35%.",
-     "say": "The biggest piece is payment history, at thirty-five percent.",
-     "visual": {"type": "donut", "percent": 35, "title": "Payment history", "label": "paying on time"}},
-    {"id": "s4", "text": "Then amounts owed, 30%. Length of history, 15%. New credit and credit mix, 10% each.",
-     "say": "Then amounts owed, thirty percent. Length of history, fifteen. New credit and credit mix, ten percent each.",
-     "visual": {"type": "list", "title": "The other 65%", "items": ["Amounts owed: 30%", "History length: 15%", "New credit: 10%", "Credit mix: 10%"]}},
-    {"id": "s5", "text": "And notice what's not on the list. Your income.",
-     "visual": {"type": "stamp", "emoji": "💼", "lines": ["NOT ON THE LIST:", "YOUR INCOME"]}},
-    {"id": "s6", "text": "On-time payments matter most. Your paycheck doesn't count at all.",
-     "visual": {"type": "rows", "rows": [
-       {"left": "Biggest factor", "right": "ON-TIME PAYMENTS", "color": "green"},
-       {"left": "Your income", "right": "NOT COUNTED", "color": "red"}]}},
-    {"id": "s7", "text": "Now, about that rumor...", "say": "Now, about that rumor", "visual": {"type": "loop"}}
+    {
+      "id": "s1",
+      "text": "35% of your credit score comes down to one habit. And it's not how much you earn.",
+      "say": "Thirty-five percent of your credit score comes down to one habit. And it's not how much you earn.",
+      "visual": {
+        "type": "counter",
+        "emoji": "📊",
+        "value": 35,
+        "suffix": "%",
+        "label": "of your FICO score",
+        "note": "is one habit"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "It's paying on time. Payment history is 35% of your FICO score.",
+      "say": "It's paying on time. Payment history is thirty-five percent of your FICO score.",
+      "visual": {
+        "type": "donut",
+        "percent": 35,
+        "title": "Payment history",
+        "label": "paying on time"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "Then amounts owed, 30%. Length of history, 15%. New credit and credit mix, 10% each.",
+      "say": "Then amounts owed, thirty percent. Length of history, fifteen. New credit and credit mix, ten percent each.",
+      "visual": {
+        "type": "list",
+        "title": "The other 65%",
+        "items": [
+          "Amounts owed: 30%",
+          "History length: 15%",
+          "New credit: 10%",
+          "Credit mix: 10%"
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "text": "And notice what's not on the list. Your income.",
+      "visual": {
+        "type": "stamp",
+        "emoji": "💼",
+        "lines": [
+          "NOT ON THE LIST:",
+          "YOUR INCOME"
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "text": "And checking your own score? That doesn't hurt it. It's a soft inquiry.",
+      "visual": {
+        "type": "mythfact",
+        "myth": "Checking your own score lowers it",
+        "fact": "It's a soft inquiry. No effect.",
+        "factAt": 0.45
+      }
+    },
+    {
+      "id": "s6",
+      "text": "Pay on time, check your score freely. Which one surprised you? Tell me in the comments.",
+      "visual": {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "Biggest factor",
+            "right": "ON-TIME PAYMENTS",
+            "color": "green"
+          },
+          {
+            "left": "Your income",
+            "right": "NOT COUNTED",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "text": "So remember...",
+      "say": "So remember",
+      "visual": {
+        "type": "loop"
+      }
+    }
   ],
-  "caption": "Does checking your credit score lower it? 🤔 Plus the 5 things that actually move your FICO score. #creditscore #fico #personalfinance #moneytips #financetok",
+  "caption": "35% of your credit score is ONE habit, and it's not your income 📊 Which part surprised you? 👇 #creditscore #fico #personalfinance #moneytips #financetok",
   "youtube": {
     "title": "What Actually Makes Up Your Credit Score #shorts",
     "description": "FICO Score factors (myFICO): payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10%, credit mix 10%.\n\nChecking your own credit score is a soft inquiry and does not lower it (myFICO). FICO Scores don't consider your income.\n\nOther scoring models (like VantageScore) weigh things differently; percentages are general guidelines from FICO.\n\nEducational content, not financial advice. Voice is AI-generated.\n\n#shorts #creditscore #personalfinance",
-    "tags": ["credit score", "FICO score", "what affects credit score", "credit score myths", "soft inquiry", "personal finance", "shorts"]
+    "tags": [
+      "credit score",
+      "FICO score",
+      "what affects credit score",
+      "credit score myths",
+      "soft inquiry",
+      "personal finance",
+      "shorts"
+    ]
   },
-  "sources": ["myFICO: What's in your FICO Score (35/30/15/10/10)", "myFICO credit checks FAQ: checking your own score is a soft inquiry and does not lower it; FICO Scores do not consider income"]
+  "sources": [
+    "myFICO: What's in your FICO Score (35/30/15/10/10)",
+    "myFICO credit checks FAQ: checking your own score is a soft inquiry and does not lower it; FICO Scores do not consider income"
+  ]
 }

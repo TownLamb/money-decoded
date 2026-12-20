@@ -44,6 +44,11 @@ handed to the owner for TikTok through the content calendar.
    for the format). Script rules (from the social-media-skills WATCH framework):
    - 75–90 words total, 6–7 scenes; scene 1 is the hook: a striking number or contrast,
      fully visible on the first frame (`price` visual works well).
+   - **Lessons from the first 4 videos (Dec 19 stats):** the hook must show a big dollar amount or
+     percentage on the very first frame and say it in the first words (videos that opened on a joke or
+     chat with no number got 8-19 views; number-first ones got 85-113). Quiz hooks did best on YouTube.
+   - The second-to-last scene (`rows`) must ask viewers to comment with a specific question
+     (e.g. "Which one surprised you? Tell me in the comments."), and the caption ends with that question + 👇.
    - The last scene is `{"type": "loop"}` with a short line that runs back into scene 1's first words.
    - Captions in `text`; anything the voice must read differently goes in `say`
      (numbers spelled out: "nineteen eighty-five", "US" never "U.S.", "%" as "percent").

@@ -6,60 +6,138 @@
       "id": "p1",
       "text": "$10 on movie snacks. The food inside costs the theater about $1.89. So why so expensive?",
       "say": "Ten dollars on movie snacks. The food inside costs the theater about a dollar eighty-nine. So why so expensive?",
-      "visual": {"type": "price", "emoji": "🍿", "value": "$10", "label": "you pay", "value2": "$1.89", "label2": "food cost to the theater", "color2": "red", "secondAt": 0.3}
+      "visual": {
+        "type": "price",
+        "emoji": "🍿",
+        "value": "$10",
+        "label": "you pay",
+        "value2": "$1.89",
+        "label2": "food cost to the theater",
+        "color2": "red",
+        "secondAt": 0.3
+      }
     },
     {
       "id": "p2",
       "text": "Because most of your ticket money goes to someone else.",
-      "visual": {"type": "stamp", "emoji": "🎟️", "lines": ["THE TICKET", "ISN'T THE MONEY"]}
+      "visual": {
+        "type": "stamp",
+        "emoji": "🎟️",
+        "lines": [
+          "THE TICKET",
+          "ISN'T THE MONEY"
+        ]
+      }
     },
     {
       "id": "p3",
       "text": "At Cinemark, 58 cents of every ticket dollar goes to movie studios and advertising.",
       "say": "At Cinemark, fifty-eight cents of every ticket dollar goes to movie studios and advertising.",
-      "visual": {"type": "split", "emoji": "🎟️", "title": "Every $1 of ticket sales", "parts": [
-        {"label": "studios & ads", "value": 58, "display": "58¢", "color": "red"},
-        {"label": "theater", "value": 42, "display": "42¢", "color": "green"}
-      ]}
+      "visual": {
+        "type": "split",
+        "emoji": "🎟️",
+        "title": "Every $1 of ticket sales",
+        "parts": [
+          {
+            "label": "studios & ads",
+            "value": 58,
+            "display": "58¢",
+            "color": "red"
+          },
+          {
+            "label": "theater",
+            "value": 42,
+            "display": "42¢",
+            "color": "green"
+          }
+        ]
+      }
     },
     {
       "id": "p4",
       "text": "But on snacks, the theater keeps about 81 cents of every dollar after supplies.",
       "say": "But on snacks, the theater keeps about eighty-one cents of every dollar after supplies.",
-      "visual": {"type": "split", "emoji": "🍿", "title": "Every $1 of snack sales", "parts": [
-        {"label": "supplies", "value": 19, "display": "19¢", "color": "red"},
-        {"label": "theater keeps", "value": 81, "display": "81¢", "color": "green"}
-      ]}
+      "visual": {
+        "type": "split",
+        "emoji": "🍿",
+        "title": "Every $1 of snack sales",
+        "parts": [
+          {
+            "label": "supplies",
+            "value": 19,
+            "display": "19¢",
+            "color": "red"
+          },
+          {
+            "label": "theater keeps",
+            "value": 81,
+            "display": "81¢",
+            "color": "green"
+          }
+        ]
+      }
     },
     {
       "id": "p5",
       "text": "At AMC, the average moviegoer spent $7.62 on food and drinks last year.",
       "say": "At AMC, the average moviegoer spent seven sixty-two on food and drinks last year.",
-      "visual": {"type": "counter", "emoji": "🥤", "value": 7.62, "prefix": "$", "decimals": 2, "label": "food & drinks per moviegoer", "note": "AMC, 2025"}
+      "visual": {
+        "type": "counter",
+        "emoji": "🥤",
+        "value": 7.62,
+        "prefix": "$",
+        "decimals": 2,
+        "label": "food & drinks per moviegoer",
+        "note": "AMC, 2025"
+      }
     },
     {
       "id": "p6",
-      "text": "So the ticket gets you in the door. The popcorn pays the bills.",
-      "visual": {"type": "rows", "rows": [
-        {"left": "Your ticket", "right": "GETS YOU IN", "color": "white"},
-        {"left": "Your popcorn", "right": "PAYS THE BILLS", "color": "green"}
-      ]}
+      "text": "The ticket gets you in. The popcorn pays the bills. Most you've paid for snacks? Comment below.",
+      "visual": {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "Your ticket",
+            "right": "GETS YOU IN",
+            "color": "white"
+          },
+          {
+            "left": "Your popcorn",
+            "right": "PAYS THE BILLS",
+            "color": "green"
+          }
+        ]
+      },
+      "say": "The ticket gets you in. The popcorn pays the bills. What's the most you've paid for snacks? Comment below."
     },
     {
       "id": "p7",
       "text": "That's why you pay...",
       "say": "That's why you pay",
-      "visual": {"type": "loop"}
+      "visual": {
+        "type": "loop"
+      }
     }
   ],
-  "caption": "Why is movie theater popcorn so expensive? 🍿 It's not greed, it's math: the studios take most of your ticket. #moviepopcorn #movietheater #amc #cinemark #moneytok",
+  "caption": "Why is movie theater popcorn so expensive? 🍿 It's not greed, it's math. What's the most you've paid for snacks? 👇 #moviepopcorn #movietheater #amc #cinemark #moneytok",
   "youtube": {
     "title": "Why Movie Theater Snacks Cost So Much #shorts",
     "description": "Movie snacks cost the theater very little, so why are they so expensive? Because studios take most of your ticket money.\n\nSources:\n- Cinemark Holdings FY2025 Form 10-K (U.S. segment): film rentals and advertising 58.0% of admissions revenue; concession supplies 18.9% of concession revenue.\n- AMC Entertainment FY2025 results: food and beverage revenue per patron $7.62.\n\n$1.89 = 18.9% of a $10 snack purchase (average for all concessions, not popcorn alone).\n\nEducational content, not financial advice. Voice is AI-generated.\n\n#shorts #moneyexplained #movietheater",
-    "tags": ["movie theater popcorn", "why is popcorn so expensive", "movie theater business", "how movie theaters make money", "AMC", "Cinemark", "money explained", "shorts"]
+    "tags": [
+      "movie theater popcorn",
+      "why is popcorn so expensive",
+      "movie theater business",
+      "how movie theaters make money",
+      "AMC",
+      "Cinemark",
+      "money explained",
+      "shorts"
+    ]
   },
   "sources": [
     "Cinemark FY2025 10-K, U.S. segment: film rentals & advertising 58.0% of admissions; concession supplies 18.9% of concession revenue",
     "AMC FY2025 results: food & beverage revenue per patron $7.62"
-  ]
+  ],
+  "theme": "neon"
 }
