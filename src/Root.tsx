@@ -2,6 +2,7 @@ import { MyComposition } from "./Composition";
 import { MoneyComposition } from "./MoneyShort";
 import { MoneyComposition2 } from "./MoneyShort2";
 import { ExplainerComposition } from "./Explainer";
+import { ToonComposition } from "./Toon";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -10,6 +11,7 @@ export const RemotionRoot: React.FC = () => {
       <MoneyComposition />
       <MoneyComposition2 />
       <ExplainerComposition />
+      <ToonComposition />
     </>
   );
 };

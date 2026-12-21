@@ -1,0 +1,82 @@
+{
+  "id": "009-payday-loan",
+  "kind": "money",
+  "theme": "toon",
+  "title": "The *legal* loan shark",
+  "scenes": [
+    {
+      "id": "p1",
+      "text": "This $15 fee? It's actually almost 400% interest. And it's totally legal.",
+      "say": "This fifteen dollar fee? It's actually almost four hundred percent interest. And it's totally legal.",
+      "visual": {
+        "type": "hook"
+      }
+    },
+    {
+      "id": "p2",
+      "text": "Here's the play. You need $300 before payday.",
+      "say": "Here's the play. You need three hundred dollars before payday.",
+      "visual": {
+        "type": "broke"
+      }
+    },
+    {
+      "id": "p3",
+      "text": "The payday lender says: just $15 per $100. Pay back $345 in two weeks.",
+      "say": "The payday lender says: just fifteen bucks per hundred. Pay back three forty-five in two weeks.",
+      "visual": {
+        "type": "deal"
+      }
+    },
+    {
+      "id": "p4",
+      "text": "Sounds small. But stretched over a year, that's an APR of almost 400%.",
+      "say": "Sounds small. But stretched over a year, that's an A P R of almost four hundred percent.",
+      "visual": {
+        "type": "apr"
+      }
+    },
+    {
+      "id": "p5",
+      "text": "Can't pay? Roll it over. Another $45 fee, and you still owe the full $300.",
+      "say": "Can't pay? Roll it over. Another forty-five dollar fee, and you still owe the full three hundred.",
+      "visual": {
+        "type": "rollover"
+      }
+    },
+    {
+      "id": "p6",
+      "text": "Same $100 on a 30% credit card for two weeks? About $1.25.",
+      "say": "Same hundred dollars on a thirty percent credit card for two weeks? About a dollar twenty-five.",
+      "visual": {
+        "type": "compare"
+      }
+    },
+    {
+      "id": "p7",
+      "text": "Did you know it was this bad? Tell me in the comments, and follow for more.",
+      "visual": {
+        "type": "cta"
+      }
+    }
+  ],
+  "sources": [
+    "CFPB: What are the costs and fees for a payday loan? https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
+    "CFPB: Why is the APR higher than the interest rate for my payday loan? https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-annual-percentage-rate-apr-en-1625/"
+  ],
+  "caption": "A $15 fee that's really almost 400% interest 🦈 Did you know payday loans cost this much? 👇 #paydayloan #apr #personalfinance #moneytips #financetok",
+  "youtube": {
+    "title": "The Legal Loan Shark: A $15 Fee = 400% APR #shorts",
+    "description": "How a payday loan's $15 fee turns into an APR of almost 400%.\n\n- Borrow $300 at $15 per $100: pay back $345 in two weeks (CFPB example)\n- 15% for a two-week loan works out to an APR of almost 400% (15% x 365/14 = about 391%)\n- Roll it over and you pay another $45 fee and still owe the full $300: $90 in fees for four weeks\n- Same $100 on a 30% APR credit card for two weeks: about $1.25 (CFPB)\n\nSources: CFPB, What are the costs and fees for a payday loan? and Why is the APR higher than the interest rate for my payday loan? (consumerfinance.gov)\n\nEducational content, not financial advice. Voice is AI-generated.\n\n#shorts #paydayloan #personalfinance",
+    "tags": [
+      "payday loan",
+      "apr",
+      "payday loan interest",
+      "loan shark",
+      "debt trap",
+      "personal finance",
+      "money tips",
+      "shorts"
+    ]
+  }
+}
