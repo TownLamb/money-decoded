@@ -24,6 +24,10 @@ handed to the owner for TikTok through the content calendar.
     bigtext (bold statement), price/counter (shocking number). No hook type two days in a row.
   - Each video mixes at least 4 different visual types; don't reuse the exact scene sequence of any of
     the last 7 videos.
+- **YouTube is one upload a day** (Windsor's plan limit). Each calendar item's YouTube day is `youtube.date`
+  if set, otherwise its `date`. A run uploads only the item whose YouTube day is today, even if today's
+  TikTok item is a different video. When you finish a new video and another item already holds its
+  YouTube day, set its `youtube.date` (and `youtube.time`) to the first free day after the last one taken.
 - Never commit secrets. Never touch `tiktok/auth/`.
 
 ## Topic mix
@@ -68,7 +72,8 @@ handed to the owner for TikTok through the content calendar.
 5. Update `docs/content.json`: today's item → `status: "ready"`, `kind`, `tiktok`
    (time "7:00 PM", video path, caption, status "ready"), `youtube`, `sources`. Extend the plan.
 6. Commit (`videos/`, `episodes/`, `docs/content.json`) and push to `main`.
-7. Upload to YouTube with Windsor `youtube_upload_video` (account `209567`), video URL
+7. Upload the item whose YouTube day is today (see the hard rules; it may not be today's TikTok item)
+   to YouTube with Windsor `youtube_upload_video` (account `209567`), video URL
    `https://raw.githubusercontent.com/TownLamb/money-decoded/main/videos/<id>-youtube.mp4`,
    privacy public, not made for kids, category 27 (Education), title/description/tags from the episode.
    Then set `youtube.status: "posted"` and `youtube.url` in `docs/content.json`, commit and push.

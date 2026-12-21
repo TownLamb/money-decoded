@@ -139,7 +139,8 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "Dec 21",
+        "date": "2026-12-22",
+        "time": "Dec 22",
         "status": "scheduled"
       },
       "sources": [
@@ -160,7 +161,8 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "Dec 22",
+        "date": "2026-12-23",
+        "time": "Dec 23",
         "status": "scheduled"
       },
       "sources": [
@@ -181,7 +183,8 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "Dec 23",
+        "date": "2026-12-24",
+        "time": "Dec 24",
         "status": "scheduled"
       },
       "sources": [
