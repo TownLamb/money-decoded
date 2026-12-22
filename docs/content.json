@@ -127,28 +127,6 @@
       ]
     },
     {
-      "id": "009-payday-loan",
-      "date": "2026-12-21",
-      "title": "The legal loan shark: payday loans",
-      "kind": "money",
-      "status": "ready",
-      "tiktok": {
-        "time": "9:00 PM",
-        "video": "videos/009-payday-loan-tiktok.mp4",
-        "caption": "A $15 fee that's really almost 400% interest 🦈 Did you know payday loans cost this much? 👇 #paydayloan #apr #personalfinance #moneytips #financetok",
-        "status": "ready"
-      },
-      "youtube": {
-        "date": "2026-12-22",
-        "time": "Dec 22",
-        "status": "scheduled"
-      },
-      "sources": [
-        "CFPB: What are the costs and fees for a payday loan? https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
-        "CFPB: Why is the APR higher than the interest rate for my payday loan? https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-annual-percentage-rate-apr-en-1625/"
-      ]
-    },
-    {
       "id": "008-tax-brackets",
       "date": "2026-12-22",
       "title": "How tax brackets really work",
@@ -168,6 +146,28 @@
       "sources": [
         "IRS newsroom: tax year 2026 inflation adjustments (single: 10% <= $12,400; 12% > $12,400; 22% > $50,400; 24% > $105,700)",
         "Math: $60,000 taxable -> $7,912 (13.2%)"
+      ]
+    },
+    {
+      "id": "009-payday-loan",
+      "date": "2026-12-22",
+      "title": "The legal loan shark: payday loans",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "9:00 PM",
+        "video": "videos/009-payday-loan-tiktok.mp4",
+        "caption": "A $15 fee that's really almost 400% interest 🦈 Did you know payday loans cost this much? 👇 #paydayloan #apr #personalfinance #moneytips #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "date": "2026-12-22",
+        "time": "Dec 22",
+        "status": "scheduled"
+      },
+      "sources": [
+        "CFPB: What are the costs and fees for a payday loan? https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
+        "CFPB: Why is the APR higher than the interest rate for my payday loan? https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-annual-percentage-rate-apr-en-1625/"
       ]
     },
     {
