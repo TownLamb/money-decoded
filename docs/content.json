@@ -162,8 +162,9 @@
       },
       "youtube": {
         "date": "2026-12-22",
-        "time": "Dec 22",
-        "status": "scheduled"
+        "time": "Posted",
+        "status": "posted",
+        "url": "https://www.youtube.com/watch?v=ggBFdxEnROU"
       },
       "sources": [
         "CFPB: What are the costs and fees for a payday loan? https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
