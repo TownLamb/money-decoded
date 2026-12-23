@@ -208,7 +208,13 @@
       "sources": [
         "CFPB (2014): median debit overdraft $24, median fee $34, repaid in 3 days = about 17,000% APR; about 8% of accounts pay nearly 75% of overdraft fees",
         "Bankrate 2025 checking account survey: average overdraft fee $26.77"
-      ]
+      ],
+      "youtube": {
+        "date": "2026-12-23",
+        "time": "Posted",
+        "status": "posted",
+        "url": "https://www.youtube.com/watch?v=KvKEOJqKOzs"
+      }
     },
     {
       "id": "plan-2026-12-24",
