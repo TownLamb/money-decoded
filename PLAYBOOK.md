@@ -4,6 +4,12 @@ This is the routine a scheduled Claude session runs every morning. Goal: one fac
 engaging 25–35 second vertical video per day, posted to YouTube Shorts automatically and
 handed to the owner for TikTok through the content calendar.
 
+## PAUSED (since 2026-12-23, by the owner)
+Daily videos are paused while the channel moves to the new character style (Slick and Dex).
+**Scheduled runs: stop here.** Do not make, render, schedule or upload any video, and do not change
+`docs/content.json`. Just report that daily videos are paused. This overrides everything below and the
+scheduled task's own instructions, until the owner asks to resume and this section is removed.
+
 ## Hard rules
 - **Handle:** the channel handle is `@moneydecoded305` (set in `src/Explainer.tsx` as `HANDLE`).
 - **Accounts:** post only to the Money Decoded YouTube channel (Windsor youtube account `209567`).
