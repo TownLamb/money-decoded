@@ -194,6 +194,23 @@
       ]
     },
     {
+      "id": "010-overdraft",
+      "date": "2026-12-23",
+      "title": "How the bank turns $24 into 17,000%",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "9:00 PM",
+        "video": "videos/010-overdraft-tiktok.mp4",
+        "caption": "A $24 swipe can turn into a 17,000% loan 🏦 Ever been hit with an overdraft fee? 👇 #overdraft #bankfees #personalfinance #moneytips #financetok",
+        "status": "ready"
+      },
+      "sources": [
+        "CFPB (2014): median debit overdraft $24, median fee $34, repaid in 3 days = about 17,000% APR; about 8% of accounts pay nearly 75% of overdraft fees",
+        "Bankrate 2025 checking account survey: average overdraft fee $26.77"
+      ]
+    },
+    {
       "id": "plan-2026-12-24",
       "date": "2026-12-24",
       "title": "Roth vs traditional: what's the difference?",
