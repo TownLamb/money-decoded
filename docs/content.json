@@ -183,9 +183,8 @@
         "status": "ready"
       },
       "youtube": {
-        "date": "2026-12-24",
-        "time": "Dec 24",
-        "status": "scheduled"
+        "time": "On standby",
+        "status": "standby"
       },
       "sources": [
         "Cinemark FY2025 10-K, U.S. segment: film rentals & advertising 58.0% of admissions; concession supplies 18.9% of concession revenue",
