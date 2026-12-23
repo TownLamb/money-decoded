@@ -28,6 +28,8 @@ handed to the owner for TikTok through the content calendar.
   if set, otherwise its `date`. A run uploads only the item whose YouTube day is today, even if today's
   TikTok item is a different video. When you finish a new video and another item already holds its
   YouTube day, set its `youtube.date` (and `youtube.time`) to the first free day after the last one taken.
+- **Standby:** never upload an item whose `youtube.status` is `standby`, and never give it a new date,
+  until the owner says to.
 - Never commit secrets. Never touch `tiktok/auth/`.
 
 ## Topic mix
