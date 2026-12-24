@@ -1,0 +1,96 @@
+{
+  "id": "011-gift-cards",
+  "kind": "money",
+  "theme": "toonpro",
+  "title": "The Christmas gift you *forgot*",
+  "scenes": [
+    {
+      "id": "g1",
+      "who": "slick",
+      "text": "Want to know my favorite Christmas present? It's the $244 you forgot you had.",
+      "say": "Want to know my favorite Christmas present? It's the two hundred and forty four dollars you forgot you had.",
+      "visual": {
+        "type": "xhook"
+      }
+    },
+    {
+      "id": "g2",
+      "who": "slick",
+      "text": "Here's how it works. Grandma gives me $50. You get a little plastic card.",
+      "say": "Here's how it works. Grandma gives me fifty bucks. You get a little plastic card.",
+      "visual": {
+        "type": "xgran"
+      }
+    },
+    {
+      "id": "g3",
+      "who": "slick",
+      "text": "The card goes in a drawer. The cash goes in my sleigh!",
+      "visual": {
+        "type": "xdrawer"
+      }
+    },
+    {
+      "id": "g4",
+      "who": "slick",
+      "text": "About 4 in 10 Americans have one they never used. The average? $244 each.",
+      "say": "About four in ten Americans have one they never used. The average? Two hundred and forty four dollars each.",
+      "visual": {
+        "type": "xstock"
+      }
+    },
+    {
+      "id": "g5",
+      "who": "slick",
+      "text": "Starbucks counted $222 million last year from cards it expects nobody to use.",
+      "say": "Starbucks counted two hundred twenty two million dollars last year, from cards it expects nobody to use.",
+      "visual": {
+        "type": "xcoffee"
+      }
+    },
+    {
+      "id": "g6",
+      "who": "dex",
+      "text": "Hold up! Add your cards to your phone tonight, and spend them first. Most can't expire for at least 5 years.",
+      "say": "Hold up! Add your cards to your phone tonight, and spend them first. Most can't expire for at least five years.",
+      "visual": {
+        "type": "xphone"
+      }
+    },
+    {
+      "id": "g7",
+      "who": "slick",
+      "text": "Hey! Who let this kid read the fine print?",
+      "hold": 0.5,
+      "visual": {
+        "type": "xsnow"
+      }
+    },
+    {
+      "id": "g8",
+      "who": "dex",
+      "text": "Merry Christmas! What gift card is hiding in your drawer? Tell me in the comments, and follow for more.",
+      "visual": {
+        "type": "xcta"
+      }
+    }
+  ],
+  "caption": "Grandma's $50 gift card might end up as free money for the store 🎄🎁 What gift card is hiding in your drawer? 👇 #giftcards #christmas #personalfinance #moneytips #financetok",
+  "sources": [
+    "Bankrate/YouGov survey, published Sept 2024: 43% of U.S. adults have an unused gift card, voucher or store credit; average $244 per person among them",
+    "Starbucks FY2026 Form 10-K (year ended Sept 27, 2026): breakage revenue $198.2M company-operated + $24.0M licensed = $222.2M",
+    "CFPB Regulation E, 12 CFR 1005.20: most gift cards cannot expire for at least 5 years (some exceptions, such as promotional cards)"
+  ],
+  "youtube": {
+    "title": "The $244 Christmas gift you forgot #shorts",
+    "description": "Where does the money go when a gift card is never used?\n\nSources:\n- Bankrate/YouGov survey, published Sept 2024: 43% of U.S. adults have an unused gift card, voucher or store credit; average $244 per person among them\n- Starbucks FY2026 Form 10-K (year ended Sept 27, 2026): breakage revenue $198.2M company-operated + $24.0M licensed = $222.2M\n- CFPB Regulation E, 12 CFR 1005.20: most gift cards cannot expire for at least 5 years (some exceptions, such as promotional cards)\n\nEducational content, not financial advice. Voice is AI-generated.",
+    "tags": [
+      "gift cards",
+      "christmas",
+      "personal finance",
+      "money tips",
+      "breakage",
+      "starbucks"
+    ]
+  }
+}

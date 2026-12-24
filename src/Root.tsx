@@ -3,6 +3,8 @@ import { MoneyComposition } from "./MoneyShort";
 import { MoneyComposition2 } from "./MoneyShort2";
 import { ExplainerComposition } from "./Explainer";
 import { ToonComposition } from "./Toon";
+import { ToonProComposition } from "./ToonPro";
+import "./ToonXmas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -12,6 +14,7 @@ export const RemotionRoot: React.FC = () => {
       <MoneyComposition2 />
       <ExplainerComposition />
       <ToonComposition />
+      <ToonProComposition />
     </>
   );
 };

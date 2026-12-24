@@ -215,11 +215,27 @@
       }
     },
     {
-      "id": "plan-2026-12-24",
+      "id": "011-gift-cards",
       "date": "2026-12-24",
-      "title": "Roth vs traditional: what's the difference?",
+      "title": "The Christmas gift you forgot",
       "kind": "money",
-      "status": "planned"
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/011-gift-cards-tiktok.mp4",
+        "caption": "Grandma's $50 gift card might end up as free money for the store 🎄🎁 What gift card is hiding in your drawer? 👇 #giftcards #christmas #personalfinance #moneytips #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "date": "2026-12-24",
+        "time": "Today",
+        "status": "scheduled"
+      },
+      "sources": [
+        "Bankrate/YouGov survey, published Sept 2024: 43% of U.S. adults have an unused gift card, voucher or store credit; average $244 per person among them",
+        "Starbucks FY2026 Form 10-K (year ended Sept 27, 2026): breakage revenue $198.2M company-operated + $24.0M licensed = $222.2M",
+        "CFPB Regulation E, 12 CFR 1005.20: most gift cards cannot expire for at least 5 years (some exceptions, such as promotional cards)"
+      ]
     },
     {
       "id": "plan-2026-12-25",
@@ -253,6 +269,13 @@
       "id": "plan-2026-12-29",
       "date": "2026-12-29",
       "title": "How a car loan's interest adds up",
+      "kind": "money",
+      "status": "planned"
+    },
+    {
+      "id": "plan-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Roth vs traditional: what's the difference?",
       "kind": "money",
       "status": "planned"
     }
