@@ -228,8 +228,9 @@
       },
       "youtube": {
         "date": "2026-12-24",
-        "time": "Today",
-        "status": "scheduled"
+        "time": "Posted",
+        "status": "posted",
+        "url": "https://www.youtube.com/watch?v=YEvF3Zz7cZw"
       },
       "sources": [
         "Bankrate/YouGov survey, published Sept 2024: 43% of U.S. adults have an unused gift card, voucher or store credit; average $244 per person among them",
