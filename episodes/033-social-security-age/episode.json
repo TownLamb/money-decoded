@@ -2,6 +2,7 @@
  "id": "033-social-security-age",
  "kind": "money",
  "theme": "toonpro",
+ "music": "march",
  "date": "2027-01-15",
  "title": "Grandma vs. *Slick*",
  "scenes": [
@@ -37,7 +38,10 @@
       "y": 960,
       "s": 1.1,
       "m": "AGE",
-      "t": "62"
+      "t": "62",
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [
@@ -53,16 +57,33 @@
       "size": 44
      }
     ],
-    "fx": [],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 820,
+      "at": 0.5,
+      "n": 14
+     }
+    ],
     "note": "On a $1,000 full benefit at 67, born 1960 or later",
-    "sfx": []
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
    "id": "s2",
    "who": "slick",
-   "text": "Psst, Grandma. You're 62. Grab that Social Security now!",
-   "say": "Psst, Grandma. You're sixty-two. Grab that Social Security now!",
+   "text": "Hey, Grandma. You're 62. Grab that Social Security now!",
+   "say": "Hey, Grandma. You're sixty-two. Grab that Social Security now!",
    "visual": {
     "type": "kit",
     "bg": "home",
@@ -81,13 +102,23 @@
        "p": "bill",
        "n": 3,
        "s": 0.6
-      }
+      },
+      "in": "drop"
      },
      {
       "w": "dex",
       "x": 790,
       "m": "neutral",
-      "p": "hips",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.6,
+        "shrug"
+       ]
+      ],
       "s": 0.72,
       "fit": "gran",
       "look": [
@@ -96,7 +127,15 @@
       ]
      }
     ],
-    "items": [],
+    "items": [
+     {
+      "p": "clock",
+      "x": 800,
+      "y": 520,
+      "s": 0.55,
+      "wob": 1
+     }
+    ],
     "tx": [
      {
       "k": "bubble",
@@ -107,8 +146,28 @@
       "tail": -30
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "dust",
+      "x": 300,
+      "at": 0.07
+     }
+    ],
+    "punch": [
+     0.6
+    ],
+    "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -147,15 +206,26 @@
     "tx": [],
     "cx": 380,
     "note": "SSA: up to 30% less at 62 for people born 1960 or later",
+    "style": "tower",
     "sfx": [
      [
-      "pop",
+      "coins",
       0.1,
       0.4
      ],
      [
-      "pop",
+      "thud",
+      0.3,
+      0.4
+     ],
+     [
+      "coins",
       0.6,
+      0.4
+     ],
+     [
+      "thud",
+      0.8,
       0.4
      ]
     ]
@@ -186,8 +256,8 @@
        ]
       ],
       "s": 1.0,
-      "y": 1350,
-      "fit": "gran"
+      "fit": "gran",
+      "cu": 1
      }
     ],
     "items": [],
@@ -195,11 +265,17 @@
      {
       "k": "t",
       "t": "AND AT 70?",
-      "y": 445,
+      "y": 495,
       "size": 100
      }
     ],
     "fx": [],
+    "cu": 1,
+    "z1": 1.1,
+    "cy": 900,
+    "punch": [
+     0.5
+    ],
     "sfx": []
    }
   },
@@ -247,15 +323,21 @@
     "tx": [],
     "cx": 390,
     "note": "Delayed credits: 8% a year after 67, up to age 70",
+    "style": "tower",
     "sfx": [
      [
-      "pop",
+      "coins",
       0,
       0.4
      ],
      [
-      "pop",
+      "coins",
       0.15,
+      0.4
+     ],
+     [
+      "thud",
+      0.35,
       0.4
      ]
     ]
@@ -273,8 +355,26 @@
      {
       "w": "dex",
       "x": 620,
-      "m": "angry",
-      "p": "hips",
+      "m": [
+       [
+        0,
+        "angry"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.5,
+        "upL"
+       ],
+       [
+        0.62,
+        "left"
+       ]
+      ],
       "s": 0.85,
       "fit": "gran",
       "look": [
@@ -285,17 +385,62 @@
      {
       "w": "slick",
       "x": 190,
-      "m": "shock",
-      "p": "cheeks",
+      "m": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        0.66,
+        "shock"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.66,
+        "up"
+       ]
+      ],
       "s": 0.55,
       "look": [
        0.8,
        0
       ],
-      "sweat": true
+      "sweat": true,
+      "to": [
+       120,
+       1240
+      ],
+      "t": [
+       0.68,
+       0.78
+      ]
      }
     ],
-    "items": [],
+    "items": [
+     {
+      "p": "bag",
+      "x": 560,
+      "y": 820,
+      "s": 0.55,
+      "t": "",
+      "c": "#8E61BC",
+      "to": [
+       250,
+       850
+      ],
+      "tw": [
+       0.6,
+       0.68
+      ],
+      "spin": -300,
+      "at": 0.58
+     }
+    ],
     "tx": [
      {
       "k": "t",
@@ -306,8 +451,29 @@
       "c": "#FFC93C"
      }
     ],
-    "fx": [],
+    "fx": [
+     {
+      "k": "impact",
+      "x": 230,
+      "y": 880,
+      "at": 0.68,
+      "s": 1.1
+     }
+    ],
+    "punch": [
+     0.68
+    ],
     "sfx": [
+     [
+      "pop",
+      0.58,
+      0.35
+     ],
+     [
+      "splat",
+      0.68,
+      0.5
+     ],
      [
       "pop",
       0.75,
@@ -320,7 +486,7 @@
    "id": "s7",
    "who": "dex",
    "text": "There's no perfect age. Health, work, and savings all matter. Check your own numbers free at SSA.gov.",
-   "say": "There's no perfect age. Health, work, and savings all matter. Check your own numbers free at S S A dot gov.",
+   "say": "There's no perfect age. Health, work, and savings all matter. Check your own numbers free at SSA dot gov.",
    "visual": {
     "type": "tip",
     "title": "SSA.GOV",
@@ -342,26 +508,33 @@
      ]
     ],
     "shout": "FREE CHECK!",
+    "style": "crates",
+    "bg": "mall",
     "sfx": [
      [
       "scratch",
       0,
+      0.55
+     ],
+     [
+      "thud",
+      0.18,
       0.5
      ],
      [
-      "pop",
-      0.12,
-      0.3
+      "thud",
+      0.347,
+      0.5
      ],
      [
-      "pop",
-      0.27,
-      0.3
+      "thud",
+      0.513,
+      0.5
      ],
      [
-      "pop",
-      0.42,
-      0.3
+      "jingle",
+      0.78,
+      0.5
      ]
     ]
    }
@@ -374,18 +547,19 @@
    "visual": {
     "type": "kcta",
     "q": "62, 67|OR 70?",
-    "bg": "sunset",
-    "gag": "fall",
+    "bg": "home",
+    "gag": "chase",
+    "by": "gran",
     "sfx": [
      [
-      "pop",
-      0.5,
-      0.45
+      "slide",
+      0.33,
+      0.7
      ],
      [
-      "slide",
+      "pop",
       0.55,
-      0.5
+      0.45
      ]
     ]
    }

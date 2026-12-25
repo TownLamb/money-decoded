@@ -6,6 +6,7 @@ import { ToonComposition } from "./Toon";
 import { ToonProComposition } from "./ToonPro";
 import "./ToonXmas";
 import "./ToonKit";
+import "./ToonActs";
 
 export const RemotionRoot: React.FC = () => {
   return (

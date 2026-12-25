@@ -14,7 +14,7 @@ for i in ids:
     if not (pub / "music.wav").exists():
         d = json.loads((ROOT / f"episodes/{i}/durations.json").read_text())
         tmp = out / i / "m"; (tmp / "music").mkdir(parents=True, exist_ok=True); (tmp / "sfx").mkdir(exist_ok=True)
-        run([sys.executable, "audio-gen/music.py", tmp, f"{sum(d.values()) + .45 * len(d) + 3:.2f}", sum(map(ord, i))])
+        run([sys.executable, "audio-gen/toon_music.py", tmp / "music/music.wav", f"{sum(d.values()) + .45 * len(d) + 3:.2f}", json.loads((ROOT / f"episodes/{i}/episode.json").read_text())["music"], sum(map(ord, i))])
         shutil.move(str(tmp / "music/music.wav"), pub / "music.wav")
 run(["npx", "remotion", "bundle", "src/index.ts", "--out-dir", "out/bundle", "--log=error"])
 for i in ids:
@@ -22,7 +22,7 @@ for i in ids:
     props = out / i / "props.json"
     props.write_text(json.dumps(dict(platform="tiktok", episode=json.loads((ep / "episode.json").read_text()), durations=json.loads((ep / "durations.json").read_text()), mouth=json.loads((ep / "mouth.json").read_text()))))
     raw, fin = out / i / "raw.mp4", ROOT / "videos" / f"{i}.mp4"
-    run(["npx", "remotion", "render", "out/bundle", "ToonPro", raw, f"--props={props}", "--crf=27", "--concurrency=2", "--log=error", *BA])
+    run(["npx", "remotion", "render", "out/bundle", "ToonPro", raw, f"--props={props}", "--crf=21", "--concurrency=2", "--log=error", *BA])
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", fin])
     raw.unlink()
     print(i, f"{fin.stat().st_size / 1e6:.1f} MB", flush=True)

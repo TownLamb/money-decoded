@@ -2,6 +2,7 @@
  "id": "040-free-shipping",
  "kind": "money",
  "theme": "toonpro",
+ "music": "heist",
  "date": "2027-01-22",
  "title": "I spent *$12* to save $6",
  "scenes": [
@@ -37,7 +38,10 @@
       "y": 1040,
       "s": 1.05,
       "t": "+$12",
-      "wob": 0.5
+      "wob": 0.5,
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [
@@ -53,8 +57,25 @@
       "size": 44
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 820,
+      "at": 0.5,
+      "n": 14
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
@@ -70,8 +91,26 @@
       "w": "dex",
       "x": 300,
       "m": "worried",
-      "p": "think",
-      "s": 0.74
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.18,
+        "think"
+       ],
+       [
+        0.6,
+        "hips"
+       ],
+       [
+        0.74,
+        "think"
+       ]
+      ],
+      "s": 0.74,
+      "in": "drop"
      }
     ],
     "items": [
@@ -95,12 +134,33 @@
         "Total",
         "$44"
        ]
-      ]
+      ],
+      "in": "right"
      }
     ],
     "tx": [],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "dust",
+      "x": 300,
+      "at": 0.07
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -139,7 +199,16 @@
     "fx": [
      {
       "k": "spark"
+     },
+     {
+      "k": "coins",
+      "x": 540,
+      "y": 900,
+      "at": 0.45
      }
+    ],
+    "punch": [
+     0.45
     ],
     "sfx": [
      [
@@ -163,7 +232,24 @@
       "w": "dex",
       "x": 300,
       "m": "happy",
-      "p": "right",
+      "p": [
+       [
+        0,
+        "give"
+       ],
+       [
+        0.18,
+        "right"
+       ],
+       [
+        0.6,
+        "give"
+       ],
+       [
+        0.74,
+        "right"
+       ]
+      ],
       "s": 0.74,
       "look": [
        0.7,
@@ -177,7 +263,9 @@
       "x": 760,
       "y": 950,
       "s": 1.3,
-      "at": 0.3
+      "at": 0.45,
+      "in": "top",
+      "dy": 110
      }
     ],
     "tx": [
@@ -191,6 +279,9 @@
      }
     ],
     "fx": [],
+    "punch": [
+     0.5
+    ],
     "sfx": [
      [
       "pop",
@@ -198,9 +289,9 @@
       0.35
      ],
      [
-      "pop",
-      0.3,
-      0.35
+      "thud",
+      0.51,
+      0.6
      ]
     ]
    }
@@ -226,9 +317,25 @@
     "total": "+$6",
     "sub": "FOR ME",
     "m": "evil",
+    "style": "receipt",
     "sfx": [
      [
+      "pop",
+      0.05,
+      0.3
+     ],
+     [
+      "pop",
+      0.22,
+      0.3
+     ],
+     [
       "ching",
+      0.62,
+      0.5
+     ],
+     [
+      "thud",
       0.64,
       0.45
      ]
@@ -238,8 +345,8 @@
   {
    "id": "s6",
    "who": "dex",
-   "text": "So I paid $6 for a foot?",
-   "say": "So I paid six dollars for a foot?",
+   "text": "Hold on. I paid $6 for a foot?",
+   "say": "Hold on. I paid six dollars for a foot?",
    "visual": {
     "type": "kit",
     "bg": "home",
@@ -248,9 +355,26 @@
       "w": "dex",
       "x": 420,
       "m": "shock",
-      "p": "hold",
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.18,
+        "hold"
+       ],
+       [
+        0.6,
+        "up"
+       ],
+       [
+        0.74,
+        "hold"
+       ]
+      ],
       "s": 0.9,
-      "y": 1300
+      "y": 1248
      }
     ],
     "items": [
@@ -259,18 +383,30 @@
       "x": 800,
       "y": 930,
       "s": 1,
-      "wob": 1
+      "wob": 1,
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [],
     "fx": [],
-    "sfx": []
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
    "id": "s7",
    "who": "slick",
-   "text": "It's eucalyptus!",
+   "text": "But it's eucalyptus!",
    "visual": {
     "type": "kit",
     "bg": "office",
@@ -279,9 +415,26 @@
       "w": "slick",
       "x": 540,
       "m": "happy",
-      "p": "hold",
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.18,
+        "hold"
+       ],
+       [
+        0.6,
+        "up"
+       ],
+       [
+        0.74,
+        "hold"
+       ]
+      ],
       "s": 1.0,
-      "y": 1370
+      "y": 1248
      }
     ],
     "items": [
@@ -303,6 +456,9 @@
      }
     ],
     "fx": [],
+    "punch": [
+     0.5
+    ],
     "sfx": []
    }
   },
@@ -314,11 +470,18 @@
     "type": "kcta",
     "q": "WHAT DID YOU|ADD TO THE CART?",
     "bg": "sunset",
-    "gag": "sneak",
+    "gag": "squash",
+    "prop": "footcandle",
+    "ps": 1.2,
     "sfx": [
      [
+      "thud",
+      0.33,
+      0.7
+     ],
+     [
       "pop",
-      0.5,
+      0.55,
       0.45
      ]
     ]

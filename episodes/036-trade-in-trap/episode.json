@@ -2,6 +2,7 @@
  "id": "036-trade-in-trap",
  "kind": "money",
  "theme": "toonpro",
+ "music": "surf",
  "date": "2027-01-18",
  "title": "Paying for a car you don't *have*",
  "scenes": [
@@ -18,7 +19,16 @@
       "w": "slick",
       "x": 290,
       "m": "evil",
-      "p": "rub"
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ]
      }
     ],
     "items": [
@@ -28,7 +38,10 @@
       "y": 1130,
       "s": 0.85,
       "c": "#9AA3B8",
-      "t": "GONE"
+      "t": "GONE",
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [
@@ -44,8 +57,25 @@
       "size": 44
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 820,
+      "at": 0.5,
+      "n": 14
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
@@ -62,13 +92,31 @@
       "m": "happy",
       "p": "up",
       "s": 0.76,
-      "act": "laugh"
+      "act": "laugh",
+      "in": "drop"
      },
      {
       "w": "dex",
       "x": 260,
       "m": "neutral",
-      "p": "think",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.18,
+        "think"
+       ],
+       [
+        0.6,
+        "hips"
+       ],
+       [
+        0.74,
+        "think"
+       ]
+      ],
       "s": 0.68
      }
     ],
@@ -83,8 +131,28 @@
       "tail": 40
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "dust",
+      "x": 760,
+      "at": 0.07
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -109,9 +177,25 @@
     "total": "$5,000",
     "sub": "UNDERWATER",
     "note": "Example numbers",
+    "style": "calc",
     "sfx": [
      [
+      "pop",
+      0.05,
+      0.3
+     ],
+     [
+      "pop",
+      0.22,
+      0.3
+     ],
+     [
       "ching",
+      0.62,
+      0.5
+     ],
+     [
+      "thud",
       0.64,
       0.45
      ]
@@ -121,8 +205,8 @@
   {
    "id": "s4",
    "who": "slick",
-   "text": "No problem. I'll just hide the $5,000 inside your new loan. Shhh.",
-   "say": "No problem. I'll just hide the five thousand dollars inside your new loan. Shhh.",
+   "text": "No problem. I'll just hide the $5,000 inside your new loan. Our little secret.",
+   "say": "No problem. I'll just hide the five thousand dollars inside your new loan. Our little secret.",
    "visual": {
     "type": "kit",
     "bg": "office",
@@ -131,7 +215,16 @@
       "w": "slick",
       "x": 300,
       "m": "smirk",
-      "p": "shh",
+      "p": [
+       [
+        0,
+        "right"
+       ],
+       [
+        0.45,
+        "shh"
+       ]
+      ],
       "s": 0.76
      }
     ],
@@ -148,16 +241,26 @@
         "$30,000"
        ],
        [
-        "psst...",
+        "tiny print",
         "+$5,000",
         "r"
        ]
-      ]
+      ],
+      "in": "top"
      }
     ],
     "tx": [],
     "fx": [],
-    "sfx": []
+    "punch": [
+     0.45
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.06,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -176,7 +279,15 @@
       "p": "up",
       "y": 1010,
       "s": 0.55,
-      "sweat": true
+      "sweat": true,
+      "to": [
+       540,
+       1110
+      ],
+      "t": [
+       0.1,
+       0.95
+      ]
      }
     ],
     "items": [
@@ -185,7 +296,15 @@
       "x": 540,
       "y": 1130,
       "s": 1.15,
-      "t": "$35,000"
+      "t": "$35,000",
+      "to": [
+       540,
+       1230
+      ],
+      "tw": [
+       0.1,
+       0.95
+      ]
      },
      {
       "p": "bucket",
@@ -204,13 +323,16 @@
      }
     ],
     "fx": [],
+    "punch": [
+     0.5
+    ],
     "sfx": []
    }
   },
   {
    "id": "s6",
    "who": "dex",
-   "text": "So I'm paying for two cars, and driving one?",
+   "text": "Wait, I'm paying for two cars, and driving one?",
    "visual": {
     "type": "kit",
     "bg": "lot",
@@ -219,7 +341,24 @@
       "w": "dex",
       "x": 540,
       "m": "angry",
-      "p": "shrug",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.18,
+        "shrug"
+       ],
+       [
+        0.6,
+        "hips"
+       ],
+       [
+        0.74,
+        "shrug"
+       ]
+      ],
       "s": 0.82
      }
     ],
@@ -229,13 +368,16 @@
       "x": 200,
       "y": 1150,
       "s": 0.55,
-      "c": "#9AA3B8"
+      "c": "#9AA3B8",
+      "in": "left"
      },
      {
       "p": "car",
       "x": 880,
       "y": 1150,
-      "s": 0.55
+      "s": 0.55,
+      "in": "right",
+      "at": 0.35
      }
     ],
     "tx": [
@@ -247,7 +389,16 @@
      }
     ],
     "fx": [],
-    "sfx": []
+    "punch": [
+     0.39
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.35,
+      0.35
+     ]
+    ]
    }
   },
   {
@@ -275,26 +426,33 @@
      ]
     ],
     "shout": "STOP!",
+    "style": "phone",
+    "bg": "burst",
     "sfx": [
      [
       "scratch",
       0,
+      0.55
+     ],
+     [
+      "pop",
+      0.18,
       0.5
      ],
      [
       "pop",
-      0.12,
-      0.3
+      0.347,
+      0.5
      ],
      [
       "pop",
-      0.27,
-      0.3
+      0.513,
+      0.5
      ],
      [
-      "pop",
-      0.42,
-      0.3
+      "thud",
+      0.78,
+      0.5
      ]
     ]
    }
@@ -307,11 +465,16 @@
     "type": "kcta",
     "q": "EVER BEEN|UNDERWATER?",
     "bg": "miami",
-    "gag": "float",
+    "gag": "sink",
     "sfx": [
      [
       "pop",
-      0.5,
+      0.33,
+      0.7
+     ],
+     [
+      "pop",
+      0.55,
       0.45
      ]
     ]

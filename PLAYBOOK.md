@@ -17,6 +17,15 @@ nothing be posted, so every one has `youtube.status: "standby"`. Do not upload, 
 - Scripts: `tools/write_batch.py` -> `episodes/<id>/episode.json`; readable copy in `scripts/batch-012-041.md`.
 - Voices: `tools/voiceover_cast.py <id>...`; stills: `node tools/preview_toon.mjs <id>...`; render: `tools/make_toon.py <id>...`;
   calendar: `tools/calendar_batch.py`. Scenes and props: `src/ToonKit.tsx`, `src/ToonProps.tsx`.
+- Voice check: `tools/check_voice.py <whisper model dir> <id>...` transcribes every line; fix any line it hears differently.
+
+### Quality bar (owner feedback, Dec 24): match 010-overdraft and 011-gift-cards
+- **Never voice letter sounds** ("Shhh", "Psst", "Hmm", "Zzz", "Ugh"): the voice spells them out. Reword the line
+  ("Quiet!", "Keep this between us"). `voiceover_cast.py` stops on them; do not remove that guard.
+- **Feet:** legs bend at the knee and shoes sit flat on the floor (the `Shoe` rig in `src/ToonPro.tsx`). Look at the feet in every preview.
+- **Every scene needs an action**, not just a pose: something lands, breaks, gets thrown, or happens to Slick.
+- **Do not repeat set pieces:** rotate board styles, tip styles, chart styles, endings (`src/ToonActs.tsx`) and music moods
+  (`audio-gen/toon_music.py`). Render at crf 21 or better.
 - Before posting an older one, re-check figures that change (savings rates, inflation, tax limits).
 
 ## Hard rules

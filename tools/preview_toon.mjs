@@ -18,7 +18,7 @@ for (const id of process.argv.slice(2)) {
   let t = 0;
   for (const [i, s] of episode.scenes.entries()) {
     const n = Math.ceil((3.5 + (i === 0 ? 0.3 : 0) + (i === episode.scenes.length - 1 ? 1.3 : 0.45) + (s.hold ?? 0)) * 30);
-    for (const [k, q] of [["a", 0.33], ["b", 0.86]])
+    for (const [k, q] of [["a", 0.4], ["b", 0.83]])
       await renderStill({ composition, serveUrl, inputProps, frame: t + Math.round(n * q), output: `out/${id}/p-${s.id}-${k}.jpg`, imageFormat: "jpeg", scale: 0.25, puppeteerInstance: browser });
     t += n;
   }

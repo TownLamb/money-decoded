@@ -2,6 +2,7 @@
  "id": "019-gym-membership",
  "kind": "money",
  "theme": "toonpro",
+ "music": "chip",
  "date": "2027-01-01",
  "title": "The gym loves it when you *don't* go",
  "scenes": [
@@ -36,7 +37,10 @@
       "x": 770,
       "y": 1020,
       "s": 0.95,
-      "bob": 0.8
+      "bob": 0.8,
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [
@@ -55,9 +59,25 @@
     "fx": [
      {
       "k": "spark"
+     },
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 820,
+      "at": 0.5,
+      "n": 14
      }
     ],
-    "sfx": []
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
@@ -72,7 +92,16 @@
       "w": "slick",
       "x": 800,
       "m": "happy",
-      "p": "give",
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.3,
+        "give"
+       ]
+      ],
       "s": 0.74,
       "flip": true,
       "look": [
@@ -83,13 +112,27 @@
        "p": "paper",
        "s": 0.5,
        "title": "SIGN UP"
-      }
+      },
+      "in": "drop"
      },
      {
       "w": "dex",
       "x": 300,
       "m": "happy",
-      "p": "up",
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.5,
+        "give"
+       ],
+       [
+        0.7,
+        "up"
+       ]
+      ],
       "s": 0.72,
       "act": "hop"
      }
@@ -107,9 +150,39 @@
     "fx": [
      {
       "k": "spark"
+     },
+     {
+      "k": "coins",
+      "x": 560,
+      "y": 900,
+      "at": 0.55
+     },
+     {
+      "k": "dust",
+      "x": 800,
+      "at": 0.07
      }
     ],
-    "sfx": []
+    "punch": [
+     0.55
+    ],
+    "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ],
+     [
+      "coins",
+      0.55,
+      0.5
+     ]
+    ]
    }
   },
   {
@@ -148,6 +221,10 @@
      }
     ],
     "fx": [],
+    "noamb": 1,
+    "punch": [
+     0.5
+    ],
     "sfx": []
    }
   },
@@ -238,15 +315,27 @@
     "tx": [],
     "cx": 380,
     "note": "Study of 3 U.S. health clubs",
+    "style": "tower",
+    "ride": 0,
     "sfx": [
      [
-      "pop",
+      "coins",
       0.12,
       0.4
      ],
      [
-      "pop",
+      "thud",
+      0.32,
+      0.4
+     ],
+     [
+      "coins",
       0.62,
+      0.4
+     ],
+     [
+      "thud",
+      0.82,
       0.4
      ]
     ]
@@ -302,6 +391,9 @@
       "n": 10
      }
     ],
+    "punch": [
+     0.4
+    ],
     "sfx": [
      [
       "pop",
@@ -336,26 +428,33 @@
      ]
     ],
     "shout": "DO THE MATH!",
+    "style": "phone",
+    "bg": "burst",
     "sfx": [
      [
       "scratch",
       0,
+      0.55
+     ],
+     [
+      "pop",
+      0.18,
       0.5
      ],
      [
       "pop",
-      0.12,
-      0.3
+      0.347,
+      0.5
      ],
      [
       "pop",
-      0.27,
-      0.3
+      0.513,
+      0.5
      ],
      [
-      "pop",
-      0.42,
-      0.3
+      "thud",
+      0.78,
+      0.5
      ]
     ]
    }
@@ -368,11 +467,17 @@
     "type": "kcta",
     "q": "HOW MANY TIMES|LAST MONTH?",
     "bg": "gym",
-    "gag": "hop",
+    "gag": "treadmill",
+    "pt": "JAN 1",
     "sfx": [
      [
       "pop",
-      0.5,
+      0.33,
+      0.7
+     ],
+     [
+      "pop",
+      0.55,
       0.45
      ]
     ]

@@ -2,9 +2,10 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import {
-  Arm, back, Big, Burst, Cam, Char, Chalk, Chalkboard, clamp, CoinBurst, ease, GOLD, GREEN, GROUND, H, HANDLE, INK, Lobby, MINT, MoneyRain, Mood, pop, PURPLE, ramp, RED, rnd,
+  Arm, back, Big, Burst, Cam, Char, clamp, CoinBurst, ease, GOLD, GROUND, H, INK, Lobby, MoneyRain, Mood, pop, PURPLE, ramp, RED, rnd,
   SCENES, Shop, Sparkles, SpeedLines, Spotlight, Sunset, T, useScene, W,
 } from "./ToonPro";
+import { Ambient, Dust, Fore, Impact } from "./ToonLife";
 import { PROPS } from "./ToonProps";
 
 /*
@@ -14,10 +15,12 @@ import { PROPS } from "./ToonProps";
  * Used by episodes 012 and later; written by tools/write_batch.py.
  */
 
-type V = { [k: string]: any };
+export type V = { [k: string]: any };
+/** squash when something lands or hits at frame `at` */
+export const land = (f: number, at: number, amt = 0.14) => { const d = f - at; return d < 0 || d > 22 ? 0 : amt * Math.exp(-d / 5) * Math.cos(d * 0.75); };
 const INTER = "ProInter";
-const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
-const fitBig = (t: string, size: number, w = 900) => Math.min(size, w / (Math.max(2, t.length) * 0.49));
+export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+export const fitBig = (t: string, size: number, w = 900) => Math.min(size, w / (Math.max(2, t.length) * 0.49));
 
 /* ================= places ================= */
 const Floor: React.FC<{ c: string; line?: string; y?: number }> = ({ c, line = "rgba(0,0,0,.18)", y = GROUND }) => (
@@ -29,7 +32,7 @@ const House1: React.FC<{ x: number; y: number; s: number; c: string; r: string }
   <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-120} y={-170} width={240} height={180} fill={c} stroke={INK} strokeWidth={9} /><path d="M-155 -160 L0 -290 L155 -160 Z" fill={r} stroke={INK} strokeWidth={9} strokeLinejoin="round" /><rect x={-84} y={-120} width={60} height={56} fill="#BEE8FF" stroke={INK} strokeWidth={7} /><rect x={20} y={-104} width={58} height={112} fill="#7A4A25" stroke={INK} strokeWidth={7} /></g>
 );
 
-const BG: Record<string, React.FC<{ v: V }>> = {
+export const BG: Record<string, React.FC<{ v: V }>> = {
   lobby: ({ v }) => <g><Lobby tint={v.tint} sign={!(v.tx ?? []).length} /><Spotlight x={v.spot ?? 540} /></g>,
   shop: ({ v }) => <Shop menu={!(v.tx ?? []).length} />,
   sunset: () => <Sunset />,
@@ -62,8 +65,8 @@ const BG: Record<string, React.FC<{ v: V }>> = {
   show: () => { const f = useCurrentFrame(); return (
     <g><Grad id="shw" a="#3A0D5E" b="#A3268F" />{Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M540 300 L${-300 + i * 150} 1300 L${-225 + i * 150} 1300 Z`} fill="#fff" opacity={0.06} />)}<path d="M-60 -60 H220 Q160 700 40 1240 H-60 Z M1140 -60 H860 Q920 700 1040 1240 H1140 Z" fill="#C41F3E" stroke={INK} strokeWidth={10} /><path d="M60 0 Q60 600 0 1100 M140 0 Q130 600 40 1000 M1020 0 Q1020 600 1080 1100 M940 0 Q950 600 1040 1000" stroke="#8E1230" strokeWidth={12} fill="none" />
       {Array.from({ length: 13 }).map((_, i) => <circle key={i} cx={i * 90} cy={1240} r={20} fill={(Math.floor(f / 6) + i) % 2 ? "#FFF1A8" : GOLD} stroke={INK} strokeWidth={6} />)}<Floor c="#6A2A8C" y={1262} /></g>); },
-  tax: () => (
-    <g><Grad id="txw" a="#4B7FC9" b="#D6E8FF" /><path d="M40 640 L540 400 L1040 640 Z" fill="#F6F0E2" stroke={INK} strokeWidth={11} strokeLinejoin="round" /><circle cx={540} cy={560} r={46} fill={GOLD} stroke={INK} strokeWidth={8} /><T x={540} y={582} size={60}>%</T><rect x={60} y={640} width={960} height={60} fill="#EADFC6" stroke={INK} strokeWidth={10} />{[130, 330, 540, 750, 950].map((x) => <g key={x}><rect x={x - 46} y={700} width={92} height={500} fill="#FFFaf0" stroke={INK} strokeWidth={9} /><path d={`M${x - 16} 720 V1190 M${x + 16} 720 V1190`} stroke="#D3C6A4" strokeWidth={9} /></g>)}<rect x={20} y={1196} width={1040} height={44} fill="#EADFC6" stroke={INK} strokeWidth={9} /><Floor c="#A9B7CF" /></g>),
+  tax: ({ v }) => (
+    <g><Grad id="txw" a="#4B7FC9" b="#D6E8FF" /><path d="M40 640 L540 400 L1040 640 Z" fill="#F6F0E2" stroke={INK} strokeWidth={11} strokeLinejoin="round" />{!v?.tx?.some((t: V) => (t.y ?? 460) < 620) && <g><circle cx={540} cy={560} r={46} fill={GOLD} stroke={INK} strokeWidth={8} /><T x={540} y={582} size={60}>%</T></g>}<rect x={60} y={640} width={960} height={60} fill="#EADFC6" stroke={INK} strokeWidth={10} />{[130, 330, 540, 750, 950].map((x) => <g key={x}><rect x={x - 46} y={700} width={92} height={500} fill="#FFFaf0" stroke={INK} strokeWidth={9} /><path d={`M${x - 16} 720 V1190 M${x + 16} 720 V1190`} stroke="#D3C6A4" strokeWidth={9} /></g>)}<rect x={20} y={1196} width={1040} height={44} fill="#EADFC6" stroke={INK} strokeWidth={9} /><Floor c="#A9B7CF" /></g>),
   miami: () => { const f = useCurrentFrame(); return (
     <g><Grad id="miw" a="#18C6C0" b="#FFE3C2" /><circle cx={220} cy={470} r={80} fill="#FFF1A8" /><Cloud x={((700 + f * 0.6) % 1400) - 150} y={480} s={0.8} />{[[120, 300, "#FF8FB1"], [330, 440, "#FFD98A"], [560, 360, "#8FD3FF"], [790, 480, "#C9A7FF"], [990, 320, "#FFB08A"]].map(([x, h, c]: any, i) => <g key={i}><rect x={x - 100} y={1240 - h - 100} width={200} height={h + 100} rx={16} fill={c} stroke={INK} strokeWidth={9} />{Array.from({ length: 9 }).map((_, j) => <rect key={j} x={x - 74 + (j % 3) * 54} y={1180 - h + Math.floor(j / 3) * 74} width={36} height={44} fill="#E9FBFF" stroke={INK} strokeWidth={5} />)}</g>)}
       {[40, 1046].map((x, i) => <g key={x} transform={`translate(${x} 1260)`}><path d="M0 0 Q20 -260 0 -470" stroke={INK} strokeWidth={42} fill="none" /><path d="M0 0 Q20 -260 0 -470" stroke="#A9713D" strokeWidth={26} fill="none" />{[-150, -110, -60, -20, 20].map((a) => <path key={a} d="M0 0 Q90 -50 190 30 Q90 0 0 0 Z" fill="#1E9E5C" stroke={INK} strokeWidth={7} transform={`translate(0 -470) rotate(${a + Math.sin(f / 14 + i) * 4})`} />)}</g>)}<Floor c="#F2D59B" /></g>); },
@@ -82,9 +85,11 @@ const POSE: Record<string, [number, number, number, number]> = {
 };
 const track = <X,>(list: [number, X][], k: number): { cur: X; prev: X; at: number } => { let i = 0; list.forEach(([t], j) => { if (k >= t) i = j; }); return { cur: list[i][1], prev: list[Math.max(0, i - 1)][1], at: list[i][0] }; };
 
-const Actor: React.FC<{ c: V; i: number }> = ({ c, i }) => {
+export const Actor: React.FC<{ c: V; i: number }> = ({ c: c0, i }) => {
+  // cu = true close-up: feet stay out of frame instead of floating under the captions
+  const c: V = c0.cu ? { ...c0, s: c0.w === "slick" ? 1.62 : 1.78, y: 1960 } : c0;
   const f = useCurrentFrame();
-  const { frames, mouth, voiceStart, who } = useScene();
+  const { frames, mouth, voiceStart, who, visual } = useScene();
   const k = f / frames;
   const talk = who === c.w ? mouth[f - voiceStart] ?? 0 : 0;
   const poses: [number, string][] = typeof c.p === "string" ? [[0, c.p]] : c.p ?? [[0, "idle"]];
@@ -99,11 +104,16 @@ const Actor: React.FC<{ c: V; i: number }> = ({ c, i }) => {
   const mood = track(moods, k).cur;
   let x = c.x ?? 540, y = c.y ?? GROUND, s = c.s ?? 0.74;
   let lean = c.lean ?? 0, sq = 0, walk = 0;
-  if (c.to) { const p = interpolate(k, c.t ?? [0, 1], [0, 1], { ...clamp, easing: c.lin ? undefined : ease }); x = lerp(x, c.to[0], p); y = lerp(y, c.to[1] ?? y, p); s = lerp(s, c.to[2] ?? s, p); if (c.stride && p > 0 && p < 1) walk = 0.45; }
+  // every pose change gets a small anticipation and settle; every scene beat gets a bigger one
+  poses.forEach(([t]) => { if (t > 0) sq += land(f, t * frames, 0.09) + (f >= t * frames - 4 && f < t * frames ? 0.05 : 0); });
+  ((visual?.punch as number[]) ?? []).forEach((t) => { sq += land(f, Math.round(t * frames), 0.1); });
+  if (c.to) { const p = interpolate(k, c.t ?? [0, 1], [0, 1], { ...clamp, easing: c.lin ? undefined : ease }); x = lerp(x, c.to[0], p); y = lerp(y, c.to[1] ?? y, p); s = lerp(s, c.to[2] ?? s, p); if (c.stride && p > 0 && p < 1) walk = 0.42; }
   const inn = ramp(f, (c.at ?? 0) * frames, (c.at ?? 0) * frames + 10);
   if (c.in === "left") x -= (1 - inn) * 800; if (c.in === "right") x += (1 - inn) * 800; if (c.in === "up") y += (1 - inn) * 900;
-  if (c.in === "drop") { const d = f - (c.at ?? 0) * frames; const q = interpolate(d, [0, 7], [0, 1], clamp); y -= (1 - q * q) * 1300; if (d >= 7 && d < 26) sq = 0.16 * Math.exp(-(d - 7) / 5) * Math.cos((d - 7) * 0.75); }
-  if (c.act === "run") { walk = 0.62; y -= Math.abs(Math.sin(f * 0.31)) * 18; lean += 6; }
+  if (c.in === "drop") { const d = f - (c.at ?? 0) * frames; const q = interpolate(d, [0, 7], [0, 1], clamp); y -= (1 - q * q) * 1300; if (d >= 7 && d < 26) sq = 0.24 * Math.exp(-(d - 7) / 5) * Math.cos((d - 7) * 0.75); }
+  if (c.act === "run") { walk = 0.55; y -= Math.abs(Math.sin(f * 0.55)) * 14; lean += 7; }
+  if (c.act === "walk") { walk = 0.36; y -= Math.abs(Math.sin(f * 0.36)) * 7; }
+  if (c.act === "dangle") { lean += Math.sin(f / 7) * 16; }
   if (c.act === "hop") { const h = Math.abs(Math.sin(f / 5)); y -= h * 46; sq = h < 0.15 ? 0.07 : 0; }
   if (c.act === "shake") x += Math.sin(f * 1.7) * 6;
   if (c.act === "float") { y += Math.sin(f / 10) * 22; lean += Math.sin(f / 13) * 5; }
@@ -112,11 +122,15 @@ const Actor: React.FC<{ c: V; i: number }> = ({ c, i }) => {
   if (c.act === "fall") { const d = Math.max(0, k - (c.fall ?? 0.55)) * frames; y += d * d * 1.7; lean += d * 1.5; if (d > 0 && d < 1) sq = 0.1; }
   const Hold = c.hold ? PROPS[c.hold.p] : null;
   const hold = Hold ? (hx: number, hy: number) => <g transform={`translate(${hx + (c.hold.dx ?? 0)} ${hy + (c.hold.dy ?? -20)}) scale(${(c.flip ? -1 : 1) * (c.hold.s ?? 0.5)} ${c.hold.s ?? 0.5}) rotate(${(c.hold.r ?? 0) + Math.sin(f / 9) * 3})`}><Hold {...c.hold} f={f} k={k} /></g> : undefined;
+  sq = Math.max(-0.08, Math.min(0.17, sq));
   if (k < (c.at ?? 0)) return null;
-  return <Char id={`${c.w}${i}`} who={c.w} x={x} y={y} s={s} mood={mood} look={c.look ?? [0, 0]} armL={armL} armR={armR} flip={c.flip} lean={lean} sq={sq} walk={walk} sweat={c.sweat} outfit={c.fit} tilt={c.tilt} holdR={c.hand === "L" ? undefined : hold} holdL={c.hand === "L" ? hold : undefined} />;
+  const flip = c.flip ?? (!!c.stride && c.to && c.to[0] < (c.x ?? 540));
+  const lk = track(Array.isArray(c.look?.[0]) ? c.look : [[0, c.look ?? [0, 0]]], k).cur as [number, number];
+  const dart = Math.sin(f / 23 + i * 2) > 0.86 ? 0.35 : 0;
+  return <Char id={`${c.w}${i}`} who={c.w} x={x} y={y} s={s} mood={mood} look={[lk[0] + dart, lk[1]]} armL={armL} armR={armR} flip={flip} lean={lean} sq={sq} walk={walk} sweat={c.sweat} outfit={c.fit} tilt={(c.tilt ?? 0) + Math.sin(f / 19 + i) * 2.2} holdR={c.hand === "L" ? undefined : hold} holdL={c.hand === "L" ? hold : undefined} />;
 };
 
-const Item: React.FC<{ v: V; i: number }> = ({ v, i }) => {
+export const Item: React.FC<{ v: V; i: number }> = ({ v, i }) => {
   const f = useCurrentFrame();
   const { frames } = useScene();
   const k = f / frames, at = v.at ?? 0;
@@ -124,24 +138,29 @@ const Item: React.FC<{ v: V; i: number }> = ({ v, i }) => {
   if (!P || k < at || (v.out && k > v.out)) return null;
   let x = v.x, y = v.y, s = v.s ?? 1, r = v.r ?? 0;
   const e = at === 0 && !v.in ? 1 : pop(f, at * frames, 12), q = ramp(f, at * frames, at * frames + 11);
-  let sc = 1;
-  if (v.in === "left") x -= (1 - q) * 1000; else if (v.in === "right") x += (1 - q) * 1000; else if (v.in === "top") y -= (1 - interpolate(f, [at * frames, at * frames + 8], [0, 1], clamp) ** 2) * 1300; else sc = e;
+  let sc = 1, sq = 0;
+  const a0 = Math.round(at * frames);
+  if (v.in === "left") x -= (1 - q) * 1000; else if (v.in === "right") x += (1 - q) * 1000; else if (v.in === "top") { y -= (1 - interpolate(f, [a0, a0 + 8], [0, 1], clamp) ** 2) * 1300; sq = land(f, a0 + 8, 0.26); }
+  else if (v.in === "slam") { sc = interpolate(f, [a0, a0 + 6], [2.8, 1], clamp); r += land(f, a0 + 6, 9); }
+  else if (v.throw) { const p = interpolate(f, [a0, a0 + 13], [0, 1], clamp); x = lerp(v.throw[0], x, p); y = lerp(v.throw[1], y, p) - Math.sin(p * Math.PI) * 220; r += (1 - p) * -360; sc = lerp(0.35, 1, p); sq = land(f, a0 + 13, 0.22); }
+  else sc = e;
+  ((v.hit as number[]) ?? []).forEach((t) => { sq += land(f, Math.round(t * frames), 0.24); });
   if (v.to) { const p = interpolate(k, Array.isArray(v.t) ? v.t : v.tw ?? [0, 1], [0, 1], { ...clamp, easing: v.lin ? undefined : ease }); x = lerp(x, v.to[0], p); y = lerp(y, v.to[1] ?? y, p) - Math.sin(p * Math.PI) * (v.arc ?? 0); s = lerp(s, v.to[2] ?? s, p); r += (v.spin ?? 0) * p; }
-  if (v.bob) y += Math.sin(f / 9 + i) * 10 * v.bob;
+  y += Math.sin(f / 9 + i) * 10 * (v.bob ?? (v.in === "top" || v.still ? 0 : 0.35));
   if (v.wob) r += Math.sin(f / 7 + i) * 4 * v.wob;
   if (v.shake) x += Math.sin(f * 1.9) * 5;
-  return <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s * sc * (v.flip ? -1 : 1)} ${s * sc})`}><P {...v} t={Array.isArray(v.t) ? undefined : v.t} i={i} f={f} k={interpolate(k, [at, 1], [0, 1], clamp)} pct={interpolate(k, [at + 0.05, Math.min(1, at + 0.65)], [0, 1], clamp)} open={v.open ? ramp(f, v.open * frames, v.open * frames + 12) : 0} /></g>;
+  return <g>{v.in === "top" && <Dust x={x} y={v.y + (v.dy ?? 100) * s} at={a0 + 8} />}{v.in === "slam" && <Impact x={x} y={y} at={a0 + 5} s={s * 1.1} />}<g transform={`translate(${x} ${y}) rotate(${r}) scale(${s * sc * (v.flip ? -1 : 1) * (1 + sq * 0.6)} ${s * sc * (1 - sq)})`}><P {...v} t={Array.isArray(v.t) ? undefined : v.t} i={i} f={f} k={interpolate(k, [at, 1], [0, 1], clamp)} pct={interpolate(k, [at + 0.05, Math.min(1, at + 0.65)], [0, 1], clamp)} open={v.open ? ramp(f, v.open * frames, v.open * frames + 12) : 0} /></g></g>;
 };
 
-const countText = (t: string, p: number) => { if (p >= 1) return t; const m = t.match(/[\d,.]+/); if (!m) return t; const n = parseFloat(m[0].replace(/,/g, "")), dec = (m[0].split(".")[1] ?? "").length; return t.replace(m[0], (n * p).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec })); };
-const Txt: React.FC<{ v: V }> = ({ v }) => {
+export const countText = (t: string, p: number) => { if (p >= 1 || !/^[-+]?\$?[\d,.]+(%|\+| MILLION| BILLION|B)?$/.test(t)) return t; const m = t.match(/[\d,.]+/); if (!m) return t; const n = parseFloat(m[0].replace(/,/g, "")), dec = (m[0].split(".")[1] ?? "").length; return t.replace(m[0], (n * p).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec })); };
+export const Txt: React.FC<{ v: V }> = ({ v }) => {
   const f = useCurrentFrame();
-  const { frames } = useScene();
+  const { frames, visual } = useScene();
   const at = (v.at ?? 0) * frames, p = v.at ? pop(f, at, 10) : 1;
   if (f < at || (v.out && f > v.out * frames)) return null;
   const x = v.x ?? 540, y = v.y ?? 480, c = v.c ?? "#fff", w = v.w ?? 940;
   const t = v.count ? countText(v.t, interpolate(f, [at, at + v.count * frames], [0, 1], { ...clamp, easing: ease })) : v.t;
-  if (v.k === "big") return <Big x={x} y={y} size={fitBig(v.t, v.size ?? 205, w)} text={t} rot={(v.r ?? -3) + Math.sin(f / 9) * 1.4} s={p} fill={v.fill ?? "url(#gold)"} side={v.side ?? "#7A3E00"} />;
+  if (v.k === "big") return <Big x={x} y={y} size={fitBig(v.t, v.size ?? 205, w)} text={t} rot={(v.r ?? -3) + Math.sin(f / 9) * 1.4} s={p * (1 + 0.16 * Math.max(0, land(f, Math.round((visual?.punch?.[0] ?? 9) * frames), 1)))} fill={v.fill ?? "url(#gold)"} side={v.side ?? "#7A3E00"} />;
   if (v.k === "pill") { const sz = Math.min(v.size ?? 50, (w - 80) / (v.t.length * 0.5)); const pw = v.t.length * sz * 0.47 + 80; return <g transform={`translate(${x} ${y}) scale(${p}) rotate(${v.r ?? 0})`}><rect x={-pw / 2} y={-sz * 0.85} width={pw} height={sz * 1.7} rx={sz * 0.8} fill={v.bg ?? RED} stroke={INK} strokeWidth={8} /><T x={0} y={sz * 0.37} size={sz} color={c}>{t}</T></g>; }
   if (v.k === "bubble") { const lines: string[] = v.t.split("|"); const sz = v.size ?? 60; const bw = Math.max(...lines.map((l) => l.length)) * sz * 0.47 + 90, bh = lines.length * sz * 1.12 + 56; const d = v.tail ?? 0; return <g transform={`translate(${x} ${y}) scale(${p}) rotate(${v.r ?? 0})`}><path d={`M${-bw / 2 + 30} ${-bh / 2} H${bw / 2 - 30} q30 0 30 30 V${bh / 2 - 30} q0 30 -30 30 H${d + 40} L${d * 1.5} ${bh / 2 + 62} L${d - 16} ${bh / 2} H${-bw / 2 + 30} q-30 0 -30 -30 V${-bh / 2 + 30} q0 -30 30 -30 Z`} fill="#fff" stroke={INK} strokeWidth={9} strokeLinejoin="round" />{lines.map((l, i) => <T key={i} x={0} y={-bh / 2 + 28 + sz * 0.93 + i * sz * 1.12} size={sz} color={v.c ?? INK}>{l}</T>)}</g>; }
   return <g transform={`translate(${x} ${y}) scale(${p})`}><T x={0} y={0} size={Math.min(v.size ?? 60, w / (v.t.length * (v.k === "sub" ? 0.62 : 0.48)))} color={c} stroke={INK} sw={v.k === "sub" ? 11 : 15} font={v.k === "sub" ? INTER : "ProAnton"} weight={v.k === "sub" ? 900 : undefined}>{t}</T></g>;
@@ -156,18 +175,22 @@ const Fx: React.FC<{ v: V }> = ({ v }) => {
   if (v.k === "spark") return <Sparkles pts={[[150, 440], [930, 430], [890, 690], [190, 700], [540, 380]]} color={v.c ?? GOLD} />;
   if (v.k === "suck") { if (f < at) return null; return <g>{Array.from({ length: 12 }).map((_, i) => { const t = ((f - at + i * 5) % 50) / 50; const x = lerp(v.a[0], v.b[0], t * t), y = lerp(v.a[1], v.b[1], t) - Math.sin(t * Math.PI) * 120 + Math.sin(i * 9) * 50 * (1 - t); const B = PROPS.bill; return <g key={i} transform={`translate(${x} ${y}) rotate(${f * 6 + i * 40}) scale(${0.7 - t * 0.35})`}><B f={f} k={0} /></g>; })}</g>; }
   if (v.k === "dark") return <rect x={-60} y={-60} width={W + 120} height={H + 120} fill="#000" opacity={v.o ?? 0.4} />;
+  if (v.k === "dust") return <Dust x={v.x} y={v.y ?? GROUND} at={at} />;
+  if (v.k === "impact") return <Impact x={v.x} y={v.y} at={at} s={v.s ?? 1} c={v.c} />;
   if (v.k === "hole") return <g><ellipse cx={v.x} cy={GROUND + 4} rx={170 * pop(f, at, 8)} ry={34 * pop(f, at, 8)} fill="#0A0018" stroke={INK} strokeWidth={8} /></g>;
   return null;
 };
 
-const Note: React.FC<{ t?: string }> = ({ t }) => t ? <T x={540} y={1296} size={Math.min(27, 1000 / (t.length * 0.6))} color="#fff" stroke={INK} sw={8} font={INTER} weight={800}>{t.toUpperCase()}</T> : null;
-const Stage: React.FC<{ v: V; children?: React.ReactNode }> = ({ v, children }) => {
+export const Note: React.FC<{ t?: string }> = ({ t }) => t ? <T x={540} y={1296} size={Math.min(27, 1000 / (t.length * 0.6))} color="#fff" stroke={INK} sw={8} font={INTER} weight={800}>{t.toUpperCase()}</T> : null;
+export const Stage: React.FC<{ v: V; children?: React.ReactNode }> = ({ v, children }) => {
   const { frames } = useScene();
   const B = BG[v.bg] ?? BG.lobby;
   const back2 = (v.items ?? []).filter((i: V) => !i.front), front = (v.items ?? []).filter((i: V) => i.front);
   return (
     <><Cam z0={v.z0 ?? 1} z1={v.z1 ?? 1.06} cy={v.cy ?? 800} punch={(v.punch ?? []).map((p: number) => Math.round(p * frames))}>
-      <B v={v} />
+      <g transform={v.cu ? "translate(540 760) scale(1.28) translate(-540 -760)" : undefined}><B v={v} />{!v.noamb && <Ambient bg={v.bg} />}</g>
+      {v.cu && <rect x={-60} y={-60} width={W + 120} height={H + 120} fill={v.cu === 1 ? "#0A0018" : v.cu} opacity={0.22} />}
+      {v.speed && <SpeedLines cx={540} cy={860} color="#fff" />}
       {(v.fx ?? []).filter((x: V) => !x.front).map((x: V, i: number) => <Fx key={i} v={x} />)}
       {children}
       {back2.map((x: V, i: number) => <Item key={i} v={x} i={i} />)}
@@ -175,85 +198,11 @@ const Stage: React.FC<{ v: V; children?: React.ReactNode }> = ({ v, children }) 
       {front.map((x: V, i: number) => <Item key={i} v={x} i={i} />)}
       {(v.tx ?? []).map((x: V, i: number) => <Txt key={i} v={x} />)}
       {(v.fx ?? []).filter((x: V) => x.front).map((x: V, i: number) => <Fx key={i} v={x} />)}
+      {!v.cu && !v.nofore && <Fore bg={v.bg} />}
     </Cam><Note t={v.note} /></>
   );
 };
-const useV = () => (useScene().visual ?? {}) as V;
+export const useV = () => (useScene().visual ?? {}) as V;
 const Kit: React.FC = () => <Stage v={useV()} />;
 
-/* ================= ready layouts ================= */
-const Board: React.FC = () => {
-  const v = useV(), f = useCurrentFrame(), { frames } = useScene();
-  const lines: string[][] = v.lines ?? [];
-  const fin = Math.round(frames * (v.fin ?? 0.64));
-  return (
-    <><Cam z0={1} z1={1.05} cy={760} punch={[fin + 6]}>
-      <Chalkboard>
-        {lines.map((l, i) => { const at = Math.round(frames * (0.02 + (i * ((v.fin ?? 0.64) - 0.1)) / lines.length)); const sz = Math.min(66, 520 / (l[0].length * 0.46)); return <g key={i}><Chalk x={120} y={462 + i * 96} size={sz} text={l[0]} at={at} color={l[2] === "r" ? "#FFB3B3" : l[2] === "g" ? "#B6FFD6" : undefined} />{f > at + l[0].length * 1.4 && <T x={960} y={462 + i * 96} size={Math.min(72, 330 / (l[1].length * 0.46))} anchor="end" color={l[2] === "r" ? "#FF8A8A" : l[2] === "g" ? MINT : "#F4F1E6"}>{l[1]}</T>}</g>; })}
-        <path d={`M110 ${492 + (lines.length - 1) * 96} L${110 + 860 * ramp(f, fin - 8, fin)} ${492 + (lines.length - 1) * 96}`} stroke="#F4F1E6" strokeWidth={8} strokeLinecap="round" opacity={f > fin - 8 ? 1 : 0} />
-        {f >= fin && <Big x={v.tx0 ?? 440} y={v.ty ?? 930} size={fitBig(v.total, 190, 620)} text={v.total} s={pop(f, fin, 10)} rot={-3} fill={v.good ? "url(#greeng)" : "url(#gold)"} side={v.good ? "#0A4A2C" : "#7A3E00"} />}
-        {f >= fin && v.sub && <T x={v.tx0 ?? 440} y={(v.ty ?? 930) + 74} size={Math.min(44, 620 / (v.sub.length * 0.5))} color="#F4F1E6">{v.sub}</T>}
-      </Chalkboard>
-      <Actor c={{ w: "slick", x: 890, y: GROUND + 20, s: 0.6, m: v.m ?? "smirk", look: [-0.8, -0.3], p: [[0, "left"], [v.fin ?? 0.64, "upL"]], ...v.char }} i={0} />
-    </Cam><Note t={v.note} /></>
-  );
-};
-
-const People: React.FC = () => {
-  const v = useV(), f = useCurrentFrame(), { frames } = useScene();
-  const n = v.n ?? 10, hot = v.hot ?? 1, cols = v.cols ?? 5, gap = 720 / cols;
-  const lit = ramp(f, frames * 0.2, frames * 0.45);
-  return (
-    <Stage v={{ ...v, fx: [{ k: "dark", o: v.o ?? 0.25 }, ...(v.fx ?? [])] }}>
-      {Array.from({ length: n }).map((_, i) => { const on = i < hot, c = on ? interpolate(lit, [i / Math.max(hot, 1) * 0.7, i / Math.max(hot, 1) * 0.7 + 0.3], [0, 1], clamp) : 0; return (
-        <g key={i} transform={`translate(${(v.gx ?? 540) - 360 + gap / 2 + (i % cols) * gap} ${(v.gy ?? 700) + Math.floor(i / cols) * (v.rg ?? 150) - Math.abs(Math.sin(f / 5 + i)) * 12 * c}) scale(${v.gs ?? 1.15})`}>
-          {on && <circle r={62} fill={GOLD} opacity={0.4 * c} />}<circle cy={-24} r={22} fill={c > 0.5 ? "#F4C6A0" : "#8E88A6"} stroke={INK} strokeWidth={6} /><path d="M-34 44 Q-34 2 0 2 Q34 2 34 44 Z" fill={c > 0.5 ? (v.hc ?? RED) : "#6A6482"} stroke={INK} strokeWidth={6} /></g>); })}
-    </Stage>
-  );
-};
-
-const Bars: React.FC = () => {
-  const v = useV(), f = useCurrentFrame(), { frames } = useScene();
-  const bs: V[] = v.bars, w = Math.min(230, 570 / bs.length), base = v.base ?? 1130, cx = v.cx ?? 420;
-  return (
-    <Stage v={v}>
-      <rect x={cx - (bs.length * (w + 40)) / 2 - 20} y={base} width={bs.length * (w + 40) + 40} height={22} rx={10} fill={INK} />
-      {bs.map((b, i) => { const s = (b.at ?? i * 0.35) * frames, p = interpolate(f, [s, s + frames * 0.22], [0, 1], { ...clamp, easing: back }); const x = cx + (i - (bs.length - 1) / 2) * (w + 40), h = Math.max(0, b.h * p); return (
-        <g key={i} opacity={f >= s ? 1 : 0}><rect x={x - w / 2} y={base - h} width={w} height={h} rx={16} fill={b.c ?? GREEN} stroke={INK} strokeWidth={10} /><rect x={x - w / 2 + 16} y={base - h + 16} width={20} height={Math.max(0, h - 32)} rx={10} fill="#fff" opacity={0.35} /><T x={x} y={base - h - 26} size={Math.min(84, (w + 30) / (b.t.length * 0.46))} color="#fff" stroke={INK} sw={16}>{countText(b.t, Math.min(1, p))}</T><T x={x} y={base + 66} size={Math.min(40, (w + 30) / (b.l.length * 0.5))} color="#fff" stroke={INK} sw={12}>{b.l}</T></g>); })}
-    </Stage>
-  );
-};
-
-/** Dex breaks in with the fix: big shout + phone or paper with the steps */
-const Tip: React.FC = () => {
-  const v = useV();
-  const right = !v.swap;
-  return (
-    <Stage v={{ bg: "burst", z0: 1.07, z1: 1.01, punch: [0.02], ...v,
-      items: [{ p: "phone", x: right ? 770 : 310, y: 800, s: 1.02, r: right ? 5 : -5, in: right ? "right" : "left", title: v.title, rows: v.rows ?? [] }, ...(v.items ?? [])],
-      chars: [{ w: "dex", x: right ? 290 : 790, y: GROUND + 30, s: 0.78, m: [[0, "angry"], [0.35, "happy"]], p: [[0, "up"], [0.3, right ? "right" : "left"]], look: [right ? 0.7 : -0.7, 0], in: right ? "left" : "right" }, { w: "slick", x: right ? 50 : 1030, y: GROUND + 130, s: 0.46, m: "shock", p: "cheeks", look: [right ? 1 : -1, 0], sweat: true }, ...(v.chars ?? [])],
-      tx: [{ k: "bubble", t: v.shout ?? "HOLD UP!", x: right ? 290 : 790, y: 445, size: Math.min(84, 430 / ((v.shout ?? "HOLD UP!").length * 0.47)), c: RED, r: right ? -5 : 5, at: 0.03 }, ...(v.tx ?? [])] }} />
-  );
-};
-
-const Cta: React.FC = () => {
-  const v = useV(), f = useCurrentFrame(), { frames } = useScene();
-  const q: string[] = (v.q ?? "").split("|"), sz = Math.min(76, 760 / (Math.max(...q.map((l) => l.length)) * 0.47));
-  const gag = v.gag ?? "peek";
-  const slick: V = gag === "peek" ? { w: "slick", x: 1130, to: [960], t: [0.3, 0.5], y: GROUND + 30, s: 0.55, m: "angry", look: [-1, 0], lean: -8, p: "hips" }
-    : gag === "fall" ? { w: "slick", x: 850, s: 0.6, m: [[0, "smirk"], [0.5, "shock"]], p: [[0, "hips"], [0.5, "up"]], act: "fall", fall: 0.55 }
-    : gag === "cry" ? { w: "slick", x: 860, s: 0.6, m: "worried", p: "cheeks", sweat: true, act: "shake" }
-    : gag === "sneak" ? { w: "slick", x: 1300, to: [-260], t: [0.15, 0.95], lin: true, stride: true, y: GROUND + 60, s: 0.5, m: "smirk", p: "rub", look: [-0.8, 0], flip: false }
-    : gag === "float" ? { w: "slick", x: 870, y: 1160, to: [900, 300], t: [0.35, 1], lin: true, s: 0.52, m: "shock", p: "up", act: "float" }
-    : { w: "slick", x: 860, s: 0.6, m: "angry", p: "hips", act: "hop" };
-  return (
-    <Stage v={{ z0: 1.04, z1: 1, bg: "sunset", ...v, fx: [{ k: "rain", n: 7, sp: 0.6 }, ...(gag === "fall" ? [{ k: "hole", x: 850, at: 0.5 }] : []), ...(v.fx ?? [])],
-      chars: [slick, { w: "dex", x: gag === "peek" ? 460 : 340, s: 0.8, m: "happy", p: [[0, "up"], [0.3, "right"], [0.6, "up"]], look: [0, 0.1], act: "sway" }],
-      items: gag === "float" ? [{ p: "balloon", x: 880, y: 640, to: [910, -240], t: [0.35, 1], lin: true, s: 0.8, t0: "" }, ...(v.items ?? [])] : v.items }}>
-      <g transform={`translate(540 ${430}) scale(${pop(f, 2)})`}><path d={`M-420 ${-50 - q.length * 36} H420 a36 36 0 0 1 36 36 V${q.length * 36 + 34} a36 36 0 0 1 -36 36 H-120 L-190 ${q.length * 36 + 136} L-190 ${q.length * 36 + 70} H-420 a36 36 0 0 1 -36 -36 V${-14 - q.length * 36} a36 36 0 0 1 36 -36 Z`} fill="#fff" stroke={INK} strokeWidth={9} strokeLinejoin="round" />{q.map((l, i) => <T key={i} x={0} y={-q.length * 36 + 44 + i * 82} size={sz}>{l}</T>)}<T x={0} y={q.length * 36 + 46} size={34} color="#5B5670" font={INTER} weight={900}>TELL ME IN THE COMMENTS</T></g>
-      <g transform={`translate(540 ${650 + (q.length - 1) * 20}) scale(${pop(f, frames * 0.5) * (1 + 0.03 * Math.sin(f / 4))})`}><rect x={-300} y={-60} width={600} height={120} rx={60} fill={RED} stroke={INK} strokeWidth={9} /><T x={0} y={0} size={56} color="#fff">FOLLOW FOR MORE</T><T x={0} y={40} size={30} color="#fff" font={INTER} weight={900}>{HANDLE}</T></g>
-    </Stage>
-  );
-};
-
-Object.assign(SCENES, { kit: Kit, board: Board, grid: People, bars: Bars, tip: Tip, kcta: Cta });
+Object.assign(SCENES, { kit: Kit });

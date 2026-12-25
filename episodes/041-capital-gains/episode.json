@@ -2,6 +2,7 @@
  "id": "041-capital-gains",
  "kind": "money",
  "theme": "toonpro",
+ "music": "march",
  "date": "2027-01-23",
  "title": "One day costs you *$350*",
  "scenes": [
@@ -37,7 +38,10 @@
       "y": 960,
       "s": 1.1,
       "t": "365",
-      "m": "DAY"
+      "m": "DAY",
+      "hit": [
+       0.5
+      ]
      }
     ],
     "tx": [
@@ -53,15 +57,32 @@
       "size": 44
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 820,
+      "at": 0.5,
+      "n": 14
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.5,
+      0.3
+     ]
+    ]
    }
   },
   {
    "id": "s2",
    "who": "slick",
-   "text": "Your stock is up $5,000! Sell! Sell now! Don't look at the date!",
-   "say": "Your stock is up five thousand dollars! Sell! Sell now! Don't look at the date!",
+   "text": "Your stock is up $5,000! Sell it right now! And don't look at the date!",
+   "say": "Your stock is up five thousand dollars! Sell it right now! And don't look at the date!",
    "visual": {
     "type": "kit",
     "bg": "office",
@@ -72,13 +93,31 @@
       "m": "happy",
       "p": "up",
       "s": 0.76,
-      "act": "laugh"
+      "act": "laugh",
+      "in": "drop"
      },
      {
       "w": "dex",
       "x": 260,
       "m": "happy",
-      "p": "hold",
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.18,
+        "hold"
+       ],
+       [
+        0.6,
+        "up"
+       ],
+       [
+        0.74,
+        "hold"
+       ]
+      ],
       "s": 0.68
      }
     ],
@@ -98,8 +137,32 @@
       "at": 0.4
      }
     ],
-    "fx": [],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 9,
+      "at": 0.35
+     },
+     {
+      "k": "dust",
+      "x": 780,
+      "at": 0.07
+     }
+    ],
+    "punch": [
+     0.4
+    ],
     "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ],
      [
       "pop",
       0.4,
@@ -120,7 +183,24 @@
       "w": "slick",
       "x": 300,
       "m": "smirk",
-      "p": "right",
+      "p": [
+       [
+        0,
+        "give"
+       ],
+       [
+        0.18,
+        "right"
+       ],
+       [
+        0.6,
+        "give"
+       ],
+       [
+        0.74,
+        "right"
+       ]
+      ],
       "s": 0.74,
       "look": [
        0.7,
@@ -145,12 +225,22 @@
         "wages",
         "r"
        ]
-      ]
+      ],
+      "in": "top"
      }
     ],
     "tx": [],
     "fx": [],
-    "sfx": []
+    "punch": [
+     0.5
+    ],
+    "sfx": [
+     [
+      "thud",
+      0.06,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -189,15 +279,26 @@
     "tx": [],
     "cx": 380,
     "note": "Federal tax on a $5,000 gain. IRS Topic 409",
+    "style": "tube",
     "sfx": [
      [
-      "pop",
+      "coins",
       0.08,
       0.4
      ],
      [
-      "pop",
+      "thud",
+      0.28,
+      0.4
+     ],
+     [
+      "coins",
       0.6,
+      0.4
+     ],
+     [
+      "thud",
+      0.8,
       0.4
      ]
     ]
@@ -216,12 +317,30 @@
       "w": "dex",
       "x": 330,
       "m": "happy",
-      "p": "right",
+      "p": [
+       [
+        0,
+        "give"
+       ],
+       [
+        0.18,
+        "right"
+       ],
+       [
+        0.6,
+        "give"
+       ],
+       [
+        0.74,
+        "right"
+       ]
+      ],
       "s": 0.78,
       "look": [
        0.7,
        0
-      ]
+      ],
+      "in": "drop"
      }
     ],
     "items": [
@@ -230,9 +349,21 @@
       "x": 780,
       "y": 860,
       "s": 1.25,
+      "t": "365",
+      "m": "DAY",
+      "wob": 0.6,
+      "out": 0.42
+     },
+     {
+      "p": "calendar",
+      "x": 780,
+      "y": 860,
+      "s": 1.35,
       "t": "366",
       "m": "DAY",
-      "wob": 0.6
+      "wob": 0.6,
+      "at": 0.42,
+      "in": "slam"
      }
     ],
     "tx": [
@@ -244,8 +375,39 @@
       "c": "#8CFFC1"
      }
     ],
-    "fx": [],
-    "sfx": []
+    "fx": [
+     {
+      "k": "coins",
+      "x": 780,
+      "y": 700,
+      "at": 0.46
+     },
+     {
+      "k": "dust",
+      "x": 330,
+      "at": 0.07
+     }
+    ],
+    "punch": [
+     0.46
+    ],
+    "sfx": [
+     [
+      "slide",
+      0,
+      0.25
+     ],
+     [
+      "thud",
+      0.07,
+      0.6
+     ],
+     [
+      "coins",
+      0.46,
+      0.5
+     ]
+    ]
    }
   },
   {
@@ -271,14 +433,20 @@
        ]
       ],
       "s": 1.05,
-      "y": 1410,
-      "act": "shake"
+      "act": "shake",
+      "cu": 1
      }
     ],
     "items": [],
     "tx": [],
     "fx": [],
     "z1": 1.12,
+    "cu": 1,
+    "cy": 900,
+    "speed": 1,
+    "punch": [
+     0.5
+    ],
     "sfx": []
    }
   },
@@ -307,26 +475,33 @@
      ]
     ],
     "shout": "CHECK IT!",
+    "style": "list",
+    "bg": "office",
     "sfx": [
      [
       "scratch",
       0,
+      0.55
+     ],
+     [
+      "pop",
+      0.18,
       0.5
      ],
      [
       "pop",
-      0.12,
-      0.3
+      0.347,
+      0.5
      ],
      [
       "pop",
-      0.27,
-      0.3
+      0.513,
+      0.5
      ],
      [
-      "pop",
-      0.42,
-      0.3
+      "jingle",
+      0.78,
+      0.5
      ]
     ]
    }
@@ -339,11 +514,20 @@
     "type": "kcta",
     "q": "DID YOU KNOW THE|1-YEAR LINE?",
     "bg": "sunset",
-    "gag": "peek",
+    "gag": "squash",
+    "prop": "calendar",
+    "pt": "366",
+    "pm": "DAY",
+    "ps": 1.1,
     "sfx": [
      [
+      "thud",
+      0.33,
+      0.7
+     ],
+     [
       "pop",
-      0.5,
+      0.55,
       0.45
      ]
     ]

@@ -131,6 +131,19 @@ const Mouth: React.FC<{ mood: Mood; talk: number; slick: boolean }> = ({ mood, t
   return <>{shapes[mood]}</>;
 };
 
+/** 3/4-view shoe. Origin is the ankle; the sole sits at y = 24; the toe points to +x. */
+const Shoe: React.FC<{ kind: "dress" | "sneaker" | "boot" | "slipper" }> = ({ kind }) => {
+  const up = "M-29 -30 L27 -30 Q31 -16 49 -9 Q79 0 80 17 L-35 17 Q-39 -8 -29 -30 Z";
+  const sole = (h: number) => `M-38 ${17 - h / 2} L82 ${17 - h / 2} Q86 ${17 + h / 2} 74 ${17 + h / 2} L-30 ${17 + h / 2} Q-41 ${17 + h / 2} -38 ${17 - h / 2} Z`;
+  const o = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
+  if (kind === "sneaker") return (
+    <g><path d={up} fill="#fff" {...o} /><path d="M50 -8 Q80 1 80 17 L52 17 Q43 4 50 -8 Z" fill="#DDE6F2" stroke={INK} strokeWidth={5} /><path d="M-14 12 Q2 -10 22 -6" stroke={GREEN} strokeWidth={11} fill="none" strokeLinecap="round" /><path d="M20 -24 L36 -15 M12 -14 L30 -5" stroke={INK} strokeWidth={5} strokeLinecap="round" /><path d={sole(15)} fill="#C9D3E2" {...o} /></g>
+  );
+  if (kind === "boot") return <g><path d="M-31 -54 L29 -54 L29 -20 Q34 -10 52 -6 Q80 0 80 17 L-35 17 Z" fill="#2A2433" {...o} /><path d="M-20 -40 V4" stroke="#fff" strokeWidth={7} opacity={0.25} strokeLinecap="round" /><path d={sole(15)} fill="#4A4258" {...o} /></g>;
+  if (kind === "slipper") return <g><path d={up} fill="#E58BC0" {...o} /><circle cx={42} cy={-10} r={13} fill="#fff" {...o} strokeWidth={5} /><path d={sole(12)} fill="#8E61BC" {...o} /></g>;
+  return <g><path d={up} fill="#3A2A52" {...o} /><path d="M-29 -30 L27 -30 Q30 -20 40 -13 Q16 -2 -34 0 Q-35 -16 -29 -30 Z" fill="#F7F2FF" stroke={INK} strokeWidth={5} /><path d="M50 0 Q66 4 69 10" stroke="#fff" strokeWidth={6} opacity={0.75} strokeLinecap="round" fill="none" /><path d={sole(13)} fill={GOLD2} {...o} /></g>;
+};
+
 export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood, look = [0, 0], armL = { sh: 10, el: 6 }, armR = { sh: 10, el: 6 }, flip, lean = 0, bob = 1, sweat, holdL, holdR, lid = 0, outfit, sq = 0, tilt = 0, hat = true, walk = 0 }) => {
   const f = useCurrentFrame();
   const talk = useTalk(who);
@@ -164,24 +177,25 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
     <g transform={`translate(${x} ${y}) scale(${(flip ? -s : s) * (1 + sq * 0.6)} ${s * (1 - sq)})`}>
       <ellipse cx={0} cy={6} rx={140} ry={20} fill="rgba(10,0,30,0.22)" />
       <g transform={`rotate(${lean} 0 0)`}>
-        {/* legs */}
-        {[-1, 1].map((sd) => (
-          <g key={sd} transform={walk ? `rotate(${Math.sin(f * walk + (sd > 0 ? Math.PI : 0)) * 24} ${sd * 34} ${hip})` : undefined}>
-            <path d={`M${sd * 34} ${hip} L${sd * 42} -16`} stroke={INK} strokeWidth={52} strokeLinecap="round" />
-            <path d={`M${sd * 34} ${hip} L${sd * 42} -16`} stroke={pants} strokeWidth={36} strokeLinecap="round" />
-            {slick ? (
-              <g>
-                <path d={`M${sd * 42 - 26} -22 Q${sd * 42 + sd * 70} -24 ${sd * 42 + sd * 78} -4 Q${sd * 42 + sd * 60} 8 ${sd * 42 - 26} 6 Z`} fill={INK} />
-                <path d={`M${sd * 42 + sd * 20} -16 Q${sd * 42 + sd * 44} -18 ${sd * 42 + sd * 56} -10`} stroke="#fff" strokeWidth={4} opacity={0.5} fill="none" />
-              </g>
-            ) : (
-              <g>
-                <path d={`M${sd * 42 - 30} -26 Q${sd * 42 + sd * 56} -34 ${sd * 42 + sd * 62} -2 L${sd * 42 - 32} 6 Z`} fill="#fff" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
-                <path d={`M${sd * 42 - 30} -4 L${sd * 42 + sd * 60} -4`} stroke={GREEN} strokeWidth={6} />
-              </g>
-            )}
-          </g>
-        ))}
+        {/* legs: two-bone with knees, real shoes, feet planted on the ground */}
+        {[-1, 1].map((sd) => {
+          const ph = f * walk + (sd > 0 ? Math.PI : 0), w = walk ? 1 : 0;
+          const ax = w ? Math.cos(ph) * 70 + sd * 8 : sd * 47, lift = w ? Math.max(0, Math.sin(ph)) * 58 : 0, ay = -44 - lift;
+          const hx = sd * (w ? 24 : 36), hy = hip + 4, half = (legLen - 40) / 2 + (w ? 14 : 1);
+          const dx = ax - hx, dy = ay - hy, dist = Math.min(Math.hypot(dx, dy), half * 2 - 0.5), bend = Math.sqrt(Math.max(0, half * half - (dist / 2) ** 2));
+          const ux = dx / Math.hypot(dx, dy), uy = dy / Math.hypot(dx, dy), dir = w ? 1 : sd;
+          const kx = hx + (ux * dist) / 2 + uy * bend * dir, ky = hy + (uy * dist) / 2 - ux * bend * dir;
+          const d = `M${hx} ${hy} Q${kx} ${ky} ${ax} ${ay + 6}`;
+          return (
+            <g key={sd}>
+              <path d={d} stroke={INK} strokeWidth={62} strokeLinecap="butt" fill="none" />
+              <path d={d} stroke={sd < 0 ? pants : pants} strokeWidth={45} strokeLinecap="butt" fill="none" />
+              <path d={d} stroke="#000" strokeWidth={14} opacity={0.16} strokeLinecap="butt" fill="none" transform="translate(13 0)" />
+              <g transform={`translate(${ax} ${ay + 26}) rotate(${w ? Math.max(-8, Math.sin(ph) * 30) : 0}) scale(${dir} 1)`}><Shoe kind={santa ? "boot" : gran ? "slipper" : slick ? "dress" : "sneaker"} /></g>
+              <g transform={`translate(${ax} ${ay + 2}) rotate(${(Math.atan2(ax - kx, ay - ky) * -180) / Math.PI})`}><rect x={-33} y={-9} width={66} height={20} rx={8} fill={santa ? "#fff" : pants} stroke={INK} strokeWidth={7} /></g>
+            </g>
+          );
+        })}
         <g transform={`translate(0 ${-breathe * 0.4})`}>
           {/* back arm */}
           <path d={armPath(L, -70)} stroke={INK} strokeWidth={52} strokeLinecap="round" strokeLinejoin="round" fill="none" />
@@ -384,7 +398,7 @@ export const SpeedLines: React.FC<{ cx: number; cy: number; color?: string }> = 
   );
 };
 
-const Defs: React.FC = () => (
+export const Defs: React.FC = () => (
   <defs>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#FFF1A8" /><stop offset="0.45" stopColor={GOLD} /><stop offset="1" stopColor={GOLD2} /></linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0.35" stopColor="#fff" stopOpacity={0} /><stop offset="0.45" stopColor="#fff" stopOpacity={0.55} /><stop offset="0.55" stopColor="#fff" stopOpacity={0} /></linearGradient>
