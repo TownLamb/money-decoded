@@ -52,7 +52,7 @@ type CharProps = {
   id: string; who: Who; x: number; y?: number; s?: number; mood: Mood; look?: [number, number];
   armL?: Arm; armR?: Arm; flip?: boolean; lean?: number; bob?: number; sweat?: boolean;
   holdL?: Hold; holdR?: Hold; lid?: number;
-  outfit?: "santa" | "sweater" | "gran"; sq?: number; tilt?: number; hat?: boolean; walk?: number;
+  outfit?: "santa" | "sweater" | "gran"; sq?: number; tilt?: number; hat?: boolean; walk?: number; air?: number; loose?: boolean;
 };
 export const DEG = Math.PI / 180;
 const limb = (side: -1 | 1, a: Arm, sx: number, sy: number, l1: number, l2: number) => {
@@ -144,7 +144,7 @@ const Shoe: React.FC<{ kind: "dress" | "sneaker" | "boot" | "slipper" }> = ({ ki
   return <g><path d={up} fill="#3A2A52" {...o} /><path d="M-29 -30 L27 -30 Q30 -20 40 -13 Q16 -2 -34 0 Q-35 -16 -29 -30 Z" fill="#F7F2FF" stroke={INK} strokeWidth={5} /><path d="M50 0 Q66 4 69 10" stroke="#fff" strokeWidth={6} opacity={0.75} strokeLinecap="round" fill="none" /><path d={sole(13)} fill={GOLD2} {...o} /></g>;
 };
 
-export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood, look = [0, 0], armL = { sh: 10, el: 6 }, armR = { sh: 10, el: 6 }, flip, lean = 0, bob = 1, sweat, holdL, holdR, lid = 0, outfit, sq = 0, tilt = 0, hat = true, walk = 0 }) => {
+export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood, look = [0, 0], armL = { sh: 10, el: 6 }, armR = { sh: 10, el: 6 }, flip, lean = 0, bob = 1, sweat, holdL, holdR, lid = 0, outfit, sq = 0, tilt = 0, hat = true, walk = 0, air = 0, loose }) => {
   const f = useCurrentFrame();
   const talk = useTalk(who);
   const slick = who === "slick";
@@ -157,6 +157,7 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
   const sway = Math.sin(f / 7) * 7 + talk * 9 * Math.sin(f / 3);
   const uid = id.replace(/[^a-z0-9]/gi, "");
   const legLen = slick ? 215 : 180;
+  const hopUp = walk ? Math.abs(Math.sin(f * walk)) * 12 : 0; // body bounces, the planted foot does not
   const hip = -legLen, neck = hip - (slick ? 235 : 205), headY = neck - 118;
   const breathe = Math.sin(f / 11) * 4 * bob;
   const nod = talk * 7 * Math.sin(f / 2.3);
@@ -175,13 +176,13 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
   );
   return (
     <g transform={`translate(${x} ${y}) scale(${(flip ? -s : s) * (1 + sq * 0.6)} ${s * (1 - sq)})`}>
-      <ellipse cx={0} cy={6} rx={140} ry={20} fill="rgba(10,0,30,0.22)" />
-      <g transform={`rotate(${lean} 0 0)`}>
+      {air < 460 && <ellipse cx={0} cy={4} rx={150 * (1 - air / 900)} ry={22 * (1 - air / 900)} fill="rgba(10,0,30,0.30)" opacity={1 - air / 480} />}
+      <g transform={`translate(0 ${-air / s})${loose ? ` rotate(${lean} 0 0)` : ""}`}>
         {/* legs: two-bone with knees, real shoes, feet planted on the ground */}
         {[-1, 1].map((sd) => {
           const ph = f * walk + (sd > 0 ? Math.PI : 0), w = walk ? 1 : 0;
           const ax = w ? Math.cos(ph) * 70 + sd * 8 : sd * 47, lift = w ? Math.max(0, Math.sin(ph)) * 58 : 0, ay = -44 - lift;
-          const hx = sd * (w ? 24 : 36), hy = hip + 4, half = (legLen - 40) / 2 + (w ? 14 : 1);
+          const hx = sd * (w ? 24 : 36), hy = hip + 4 - hopUp, half = (legLen - 40) / 2 + (w ? 14 : 1);
           const dx = ax - hx, dy = ay - hy, dist = Math.min(Math.hypot(dx, dy), half * 2 - 0.5), bend = Math.sqrt(Math.max(0, half * half - (dist / 2) ** 2));
           const ux = dx / Math.hypot(dx, dy), uy = dy / Math.hypot(dx, dy), dir = w ? 1 : sd;
           const kx = hx + (ux * dist) / 2 + uy * bend * dir, ky = hy + (uy * dist) / 2 - ux * bend * dir;
@@ -196,10 +197,7 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
             </g>
           );
         })}
-        <g transform={`translate(0 ${-breathe * 0.4})`}>
-          {/* back arm */}
-          <path d={armPath(L, -70)} stroke={INK} strokeWidth={52} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <path d={armPath(L, -70)} stroke={suitSh} strokeWidth={36} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <g transform={`translate(0 ${-breathe * 0.4 - hopUp})${loose ? "" : ` rotate(${lean} 0 ${hip})`}`}>
           {/* torso with shading */}
           <defs><clipPath id={`t${uid}`}><path d={torso} /></clipPath></defs>
           <path d={torso} fill={suit} />
@@ -303,13 +301,15 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
             <Mouth mood={mood} talk={talk} slick={slick} />
             {sweat && [0, 1].map((k) => { const t = ((f + k * 15) % 30) / 30; return <path key={k} d="M0 0 q16 26 0 38 q-16 -12 0 -38 Z" transform={`translate(${108 - k * 210} ${-60 + t * 50})`} fill="#7CC6FF" stroke={INK} strokeWidth={4} opacity={1 - t} />; })}
           </g>
-          {/* front arm */}
-          <path d={armPath(R, 70)} stroke={INK} strokeWidth={52} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <path d={armPath(R, 70)} stroke={suit} strokeWidth={36} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          {hand(L, -1)}
-          {holdL?.(L.hx, L.hy, L.ang)}
-          {hand(R, 1)}
-          {holdR?.(R.hx, R.hy, R.ang)}
+          {/* both arms, whole (sleeve + hand), always in front of the body: never split one arm across layers */}
+          {([[L, -70, -1, holdL], [R, 70, 1, holdR]] as const).map(([p, sx, sd, h]) => (
+            <g key={sd}>
+              <path d={armPath(p, sx)} stroke={INK} strokeWidth={52} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+              <path d={armPath(p, sx)} stroke={suit} strokeWidth={36} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+              {hand(p, sd)}
+              {h?.(p.hx, p.hy, p.ang)}
+            </g>
+          ))}
         </g>
       </g>
     </g>
@@ -477,6 +477,10 @@ export const Shop: React.FC<{ menu?: boolean }> = ({ menu = true }) => (
     <rect x={0} y={1040} width={W} height={H - 1040} fill="#8A4B2A" />
     <rect x={0} y={1040} width={W} height={34} fill="#B8693D" stroke={INK} strokeWidth={8} />
     {Array.from({ length: 8 }).map((_, i) => <line key={i} x1={i * 150} y1={1074} x2={i * 150 + 40} y2={H} stroke="#6E3A1F" strokeWidth={6} />)}
+    {/* tiled floor in front of the counter, so the cast has something to stand on */}
+    <rect x={-60} y={GROUND} width={W + 120} height={H - GROUND + 60} fill="#F4D9B0" />
+    {[0, 1, 2, 3, 4, 5].map((r) => { const ys = [0, 50, 125, 235, 390, 600], y0 = GROUND + ys[r], y1 = GROUND + (ys[r + 1] ?? 760); return Array.from({ length: 14 }).map((_, i) => { const X = (k: number, y: number) => 540 + (k - 7) * (120 + (y - GROUND) * 0.34); return (i + r) % 2 ? null : <path key={`${r}${i}`} d={`M${X(i, y0)} ${y0} L${X(i + 1, y0)} ${y0} L${X(i + 1, y1)} ${y1} L${X(i, y1)} ${y1} Z`} fill="#D9644A" opacity={0.55} />; }); })}
+    <line x1={-60} y1={GROUND} x2={W + 60} y2={GROUND} stroke={INK} strokeWidth={9} />
   </g>
 );
 

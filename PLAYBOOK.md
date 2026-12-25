@@ -23,6 +23,9 @@ nothing be posted, so every one has `youtube.status: "standby"`. Do not upload, 
 - **Never voice letter sounds** ("Shhh", "Psst", "Hmm", "Zzz", "Ugh"): the voice spells them out. Reword the line
   ("Quiet!", "Keep this between us"). `voiceover_cast.py` stops on them; do not remove that guard.
 - **Feet:** legs bend at the knee and shoes sit flat on the floor (the `Shoe` rig in `src/ToonPro.tsx`). Look at the feet in every preview.
+- **Arms:** each arm (sleeve + hand) is drawn whole, in front of the body. Never put part of an arm on another layer.
+- **No floating:** characters stand in the floor, 36 px below the wall line (`Actor` does this). A `y` above 1240 is only for
+  standing on a prop, and must match its top. Jumps use `air`, so the shadow stays on the ground.
 - **Every scene needs an action**, not just a pose: something lands, breaks, gets thrown, or happens to Slick.
 - **Do not repeat set pieces:** rotate board styles, tip styles, chart styles, endings (`src/ToonActs.tsx`) and music moods
   (`audio-gen/toon_music.py`). Render at crf 21 or better.

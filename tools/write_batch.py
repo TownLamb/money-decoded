@@ -98,7 +98,7 @@ ep("inflation", "The thief who never *breaks in*", "money", [
  (s, "My name? Inflation. I don't break in. I just move the price tags.", kit("mall", [S(330, "smirk", [[0, "hat"], [.45, "right"]], look=[.8, 0])], [I("tag", 760, 780, 1, t="$1,000", out=.55), I("tag", 760, 780, 1.12, t="$1,037", c="#FFD0D5", c2=RED, at=.55, wob=.6)], [bub("HI, I'M INFLATION", 420, 440, size=64, tail=-40)])),
  (s, "Prices rose 3.7% in the last year. So a $1,000 shopping list now costs $1,037.", board([["Last year's list", "$1,000"], ["Prices rose", "3.7%", "r"]], "$1,037", "SAME LIST TODAY", note="BLS Consumer Price Index, 12 months to Nov 2026")),
  (s, "And the cash under your mattress? Still says $1,000. It just buys less. Shrink, shrink, shrink!", kit("home", [S(230, "happy", "up", s=.6, act="laugh")], [I("shrinkbill", 660, 720, 1)], [tx("SAME NUMBER, LESS STUFF", 440, size=70)], a="#33407A", b="#7C8BD0")),
- (d, "Wait, my savings has to earn more than prices rise, just to keep up?", kit("gym", [D(480, "worried", "hold", act="run", s=.72, y=1190, look=[.6, 0])], [I("treadmill", 540, 1200, 1.1, t="3.7%")], [tx("RUNNING TO STAND STILL", 440, size=70)])),
+ (d, "Wait, my savings has to earn more than prices rise, just to keep up?", kit("gym", [D(480, "worried", "hold", act="run", s=.72, y=1228, look=[.6, 0])], [I("treadmill", 540, 1200, 1.1, t="3.7%")], [tx("RUNNING TO STAND STILL", 440, size=70)])),
  (s, "Who taught this kid subtraction?", kit("lobby", [S(540, "angry", [[0, "hips"], [.4, "shrug"]], s=1.15, y=G+250)], [], [], tint="#5A0F2E")),
  (d, "Compare your savings rate to inflation. If it's lower, your money buys less every year.", tip("THE CHECK", [["Savings rate", "?%"], ["Inflation", "3.7%", "r"], ["Winner?", "?"]], "TRY THIS!")),
  (d, "What price jump shocked you most? Follow for more!", cta("WHAT PRICE|SHOCKED YOU?", "mall", "float")),
@@ -124,7 +124,7 @@ ep("car-loan", "\"I can lower that *payment*\"", "money", [
 ep("roth-vs-traditional", "Pay me now or pay me *later*", "money", [
  (s, "$7,500 says you can't answer this. Pay me now, or pay me later?", kit("show", [S(540, "smirk", [[0, "hat"], [.4, "shrug"]], s=.7)], [I("door", 190, 1010, .8, t="1", c=BLUE), I("door", 890, 1010, .8, t="2", c=RED)], [big("$7,500"), sub("THE IRA GAME SHOW", 625)], [fx("spark")])),
  (s, "Door one, the traditional IRA. You may get a tax break today!", kit("show", [S(300, "happy", "right", s=.72, look=[.7, 0])], [I("door", 760, 930, 1, t="1", c=BLUE, open=.35, inside="TAX BREAK", in2="MAYBE TODAY")], [tx("TRADITIONAL", 440, size=96)], [fx("coins", x=760, y=800, at=.4)])),
- (s, "But when you retire and take it out? Ta-da! I'm waiting, with a tax bill.", kit("show", [S(700, "evil", "give", s=.72, at=.4, **{"in": "up"}, flip=True, hold=dict(p="paper", s=.5, title="TAX BILL"), look=[-.7, 0]), D(270, [[0, "happy"], [.45, "shock"]], [[0, "hips"], [.45, "up"]], s=.7)], [I("egg", 270, 560, .7, t="IRA", bob=1)], [], punch=[.42])),
+ (s, "But when you retire and take it out? Ta-da! I'm waiting, with a tax bill.", kit("show", [S(700, "evil", "give", s=.72, at=.4, **{"in": "drop"}, flip=True, hold=dict(p="paper", s=.5, title="TAX BILL"), look=[-.7, 0]), D(270, [[0, "happy"], [.45, "shock"]], [[0, "hips"], [.45, "up"]], s=.7)], [I("egg", 270, 560, .7, t="IRA", bob=1)], [], punch=[.42])),
  (s, "Door two, the Roth IRA. You pay the tax first. No break today.", kit("show", [S(290, "smirk", "right", s=.72, look=[.7, 0])], [I("door", 760, 930, 1, t="2", c=RED, open=.35, inside="PAY NOW", in2="NO BREAK TODAY")], [tx("ROTH", 440, size=110)])),
  (d, "And later?", kit("show", [D(540, "neutral", "think", s=1.0, y=G+120, look=[.4, -.3])], [], [tx("AND LATER?", 440, size=100)])),
  (s, "Later, qualified withdrawals are tax-free. I get nothing. I hate door two!", kit("show", [S(400, "angry", "cheeks", s=.8, act="shake", sweat=True)], [I("egg", 820, 960, .95, t="$0 TAX", bob=1)], [tx("TAX-FREE LATER", 450, size=90, c=MINT)])),
@@ -152,7 +152,7 @@ ep("subscriptions", "The *free* trial trap", "money", [
 ep("gym-membership", "The gym loves it when you *don't* go", "money", [
  (s, "$17 a visit. For a gym you could've used for $10.", kit("gym", [S(320, "evil", [[0, "hips"], [.5, "right"]])], [I("dumbbell", 770, 1020, .95, bob=.8)], [big("$17"), sub("PER VISIT · INSTEAD OF $10", 640)], [fx("spark")])),
  (s, "Happy New Year! Sign here. You're coming every day, right?", kit("gym", [S(800, "happy", "give", s=.74, flip=True, look=[-.7, 0], hold=dict(p="paper", s=.5, title="SIGN UP")), D(300, "happy", "up", s=.72, act="hop")], [], [tx("NEW YEAR, NEW YOU!", 440, size=84, c=GOLD)], [fx("spark")])),
- (d, "Every single day!", kit("gym", [D(480, "happy", "hold", act="run", s=.75, y=1190)], [I("treadmill", 540, 1200, 1.1, t="DAY 1")], [tx("EVERY. SINGLE. DAY.", 440, size=84)])),
+ (d, "Every single day!", kit("gym", [D(480, "happy", "hold", act="run", s=.75, y=1228)], [I("treadmill", 540, 1200, 1.1, t="DAY 1")], [tx("EVERY. SINGLE. DAY.", 440, size=84)])),
  (s, "Economists tracked thousands of gym members. The monthly ones showed up about 4 times a month.", grid("gym", 30, 4, [S(900, "smirk", "upL", s=.52, y=G+40)], [tx("4 VISITS A MONTH", 420, size=88), sub("OUT OF 30 DAYS", 495, c=GOLD)], cols=10, gs=.72, gy=640, rg=130, gx=460, hc=GREEN, note="DellaVigna & Malmendier, American Economic Review, 2006")),
  (s, "On a plan over $70 a month, that's more than $17 a visit. The ten-visit pass? $10 each.", bars("gym", [["MONTHLY", "$17+", 470, RED, dict(at=.12)], ["PASS", "$10", 270, GREEN, dict(at=.62)]], [S(890, "worried", "shh", s=.6)], cx=380, note="Study of 3 U.S. health clubs")),
  (s, "My best customer? The one I never see.", kit("roof", [S(540, "evil", [[0, "hat"], [.4, "up"]], s=.8, y=1130)], [I("pile", 540, 1190, 1.1, front=False)], [tx("ZZZ...", 460, size=100, at=.4)], [fx("rain", n=10)])),
@@ -210,9 +210,9 @@ ep("title-loan", "Nice car. *My* car.", "money", [
  (s, "Need $700 fast? Just hand me the title to your car.", kit("lot", [S(800, "smirk", "give", flip=True, s=.74, look=[-.7, 0], hold=dict(p="bill", n=4, s=.6)), D(280, "worried", "give", s=.7, hold=dict(p="paper", s=.45, title="CAR TITLE"), look=[.7, 0])], [], [tx("$700 CASH NOW!", 460, size=100, c=GOLD)])),
  (s, "I charge about 25% a month. Sounds small, doesn't it?", kit("roof", [S(540, "smirk", [[0, "shrug"], [.5, "shh"]], s=1.0, y=G+130)], [], [big("25%", 480)])),
  (s, "That's $175 every month, just to borrow $700. About 300% a year!", board([["You borrow", "$700"], ["Fee, 1 month", "$175", "r"], ["x 12 months", ""]], "300%", "APR", note="CFPB: typical title loan about $700 at about 300% APR")),
- (s, "Can't pay it all back? Roll it over! Most people do.", kit("street", [D(480, "worried", "hold", act="run", s=.72, y=1190, sweat=True)], [I("treadmill", 540, 1200, 1.1, t="+$175")], [tx("AGAIN! AGAIN! AGAIN!", 440, size=84, c=GOLD)], note="CFPB: more than 4 in 5 loans aren't repaid in a single payment")),
+ (s, "Can't pay it all back? Roll it over! Most people do.", kit("street", [D(480, "worried", "hold", act="run", s=.72, y=1228, sweat=True)], [I("treadmill", 540, 1200, 1.1, t="+$175")], [tx("AGAIN! AGAIN! AGAIN!", 440, size=84, c=GOLD)], note="CFPB: more than 4 in 5 loans aren't repaid in a single payment")),
  (d, "And if I miss a payment?", kit("street", [D(540, "worried", "shrug", s=1.0, y=G+130)], [], [tx("AND IF I MISS?", 440, size=96)])),
- (s, "Beep beep! Nice car. I mean, my nice car!", kit("street", [D(180, "shock", "up", s=.62, look=[.8, 0]), S(880, "evil", "up", s=.5, y=1000, to=[1400, 1000], t=[.5, 1], lin=True)], [I("car", 420, 1120, .8, to=[900, 1090], t=[.5, 1], lin=True, c="#EF6A3B"), I("tow", 800, 1130, .85, to=[1290, 1130], t=[.5, 1], lin=True)], [tx("BEEP BEEP!", 460, size=120, c=GOLD)])),
+ (s, "Beep beep! Nice car. I mean, my nice car!", kit("street", [D(180, "shock", "up", s=.62, look=[.8, 0]), S(870, "evil", "up", s=.5, y=1018, to=[1360, 1018], t=[.5, 1], lin=True)], [I("car", 420, 1120, .8, to=[900, 1090], t=[.5, 1], lin=True, c="#EF6A3B"), I("tow", 800, 1130, .85, to=[1290, 1130], t=[.5, 1], lin=True)], [tx("BEEP BEEP!", 460, size=120, c=GOLD)])),
  (d, "Ask a credit union, or ask for a payment plan first. Would you risk your car for $700? Follow for more!", cta("RISK YOUR CAR|FOR $700?", "street", "cry")),
 ], "Borrow $700. Lose the car. 🚗💨 Would you risk it? 👇 #titleloan #debt #carloan #personalfinance #moneytok",
  "Nice car. My car. (title loans) #shorts", "How auto title loans work and what they cost.", ["title loan", "auto title loan", "debt", "APR", "personal finance"],
@@ -248,7 +248,7 @@ ep("401k-cash-out", "Congrats on the new *job!*", "money", [
 
 # 026
 ep("fund-fees", "The *1%* that bought my boat", "money", [
- (s, "$30,000. I took it 1% at a time, and you said thank you.", kit("miami", [S(540, "evil", [[0, "hips"], [.5, "up"]], y=1040, s=.48)], [I("boat", 540, 1130, 1.3)], [big("$30,000"), sub("LOST TO A SMALL FEE", 625)])),
+ (s, "$30,000. I took it 1% at a time, and you said thank you.", kit("miami", [S(420, "evil", [[0, "hips"], [.5, "up"]], y=1085, s=.5)], [I("boat", 540, 1130, 1.3, front=True)], [big("$30,000"), sub("LOST TO A SMALL FEE", 625)])),
  (s, "It's just 1% a year. One tiny percent. Who cares?", kit("office", [S(330, "smirk", "give", hold=dict(p="coin", t="1%", s=.5))], [I("paper", 780, 880, 1, title="FINE PRINT")], [])),
  (s, "Say $100,000 grows 4% a year for 20 years.", kit("office", [D(290, "happy", "right", s=.7, look=[.7, 0])], [I("jar", 760, 920, 1.2, fill=.95, t="$100,000", sub="4% A YEAR · 20 YEARS")], [], note="SEC example. Hypothetical, not a prediction")),
  (s, "With a 0.25% fee, you'd end up with about $208,000. With my 1% fee, about $179,000.", bars("office", [["0.25% FEE", "$208,000", 480, GREEN, dict(at=.12)], ["1% FEE", "$179,000", 413, RED, dict(at=.6)]], [S(900, "smirk", "hips", s=.55)], cx=380, note="SEC Office of Investor Education, investor.gov")),
@@ -392,7 +392,7 @@ ep("trade-in-trap", "Paying for a car you don't *have*", "money", [
  (s, "Trade it in! Who cares what you still owe?", kit("lot", [S(760, "happy", "up", s=.76, act="laugh"), D(260, "neutral", "think", s=.68)], [], [bub("WHO CARES?!", 620, 460, size=96, tail=40)])),
  (s, "You owe $22,000. The car's worth $17,000. You're $5,000 underwater!", board([["You owe", "$22,000", "r"], ["Car's worth", "$17,000", "g"]], "$5,000", "UNDERWATER", note="Example numbers")),
  (s, "No problem. I'll just hide the $5,000 inside your new loan. Our little secret.", kit("office", [S(300, "smirk", "shh", s=.76)], [I("paper", 780, 880, 1.15, title="NEW LOAN", rows=[["New car", "$30,000"], ["tiny print", "+$5,000", "r"]])], [])),
- (s, "Now you owe $35,000, on a $30,000 car. You're sinking before you leave the lot!", kit("miami", [D(540, "shock", "up", y=1010, s=.55, sweat=True)], [I("boat", 540, 1130, 1.15, t="$35,000"), I("bucket", 890, 1080, .7)], [tx("GLUB GLUB...", 460, size=110, c="#BEE8FF")])),
+ (s, "Now you owe $35,000, on a $30,000 car. You're sinking before you leave the lot!", kit("miami", [D(430, "shock", "up", y=1085, s=.58, sweat=True)], [I("boat", 540, 1130, 1.15, t="$35,000", front=True), I("bucket", 890, 1080, .7)], [tx("GLUB GLUB...", 460, size=110, c="#BEE8FF")])),
  (d, "Wait, I'm paying for two cars, and driving one?", kit("lot", [D(540, "angry", "shrug", s=.82)], [I("car", 200, 1150, .55, c="#9AA3B8"), I("car", 880, 1150, .55)], [tx("2 CARS. 1 DRIVEWAY.", 450, size=84)])),
  (d, "Get your loan payoff and the car's value before you trade.", tip("BEFORE YOU GO", [["Payoff amount", "?"], ["Trade value", "?"], ["Gap", "$0", "g"]], "STOP!")),
  (d, "Ever been underwater on a car? Follow for more!", cta("EVER BEEN|UNDERWATER?", "miami", "float")),
@@ -525,13 +525,13 @@ V(30, 4)["items"] = [I("boulder", 620, 1090, .55, t="$2,000", to=[1500, 300], tw
 at_item(30, 6, 0, **{"in": "top"}, dy=70); at_item(30, 6, 1, **{"in": "top"}, dy=70, at=.45); add(30, 6, punch=[.5])
 at_item(31, 5, 0, **{"in": "right"}); at_item(31, 6, 0, hit=[.3, .55]); at_item(31, 6, 1, throw=[330, 900])
 at_item(32, 1, 0, hit=[.5]); add(32, 2, [I("bill", 520, 700, .8, at=.35, throw=[800, 900])], f=[fx("spark")], punch=[.35]); at_item(32, 3, 0, **{"in": "top"})
-at_item(32, 6, 0, throw=[330, 900], at=.35); add(32, 6, f=[fx("coins", x=760, y=840, at=.5)], punch=[.45]); at_char(32, 7, 1, **{"in": "up"}, at=.3)
+at_item(32, 6, 0, throw=[330, 900], at=.35); add(32, 6, f=[fx("coins", x=760, y=840, at=.5)], punch=[.45]); at_char(32, 7, 1, **{"in": "drop"}, at=.3)
 at_char(33, 2, 1, p=[[0, "hips"], [.6, "shrug"]]); add(33, 2, [I("clock", 800, 520, .55, wob=1)])
 at_char(33, 6, 0, m=[[0, "angry"]], p=[[0, "hips"], [.5, "upL"], [.62, "left"]]); add(33, 6, [I("bag", 560, 820, .55, t="", c="#8E61BC", to=[250, 850], tw=[.6, .68], spin=-300, at=.58)], f=[fx("impact", x=230, y=880, at=.68, s=1.1)], punch=[.68]); at_char(33, 6, 1, to=[120, G], t=[.68, .78], m=[[0, "smirk"], [.66, "shock"]], p=[[0, "hips"], [.66, "up"]])
 at_item(34, 4, 0, **{"in": "slam"}, at=.12); at_item(34, 4, 1, **{"in": "slam"}, at=.42); at_item(34, 4, 2, **{"in": "slam"}, at=.68); add(34, 4, punch=[.15, .45, .71]); at_char(34, 4, 0, p=[[0, "call"], [.12, "right"], [.4, "upR"], [.45, "right"], [.66, "upR"], [.71, "right"]])
 add(34, 7, [I("phone", 830, 860, .6, title="CALL ENDED", bad=True, rows=[], at=.05, **{"in": "slam"})], punch=[.1]); at_char(34, 7, 0, x=400)
 add(35, 2, f=[fx("impact", x=560, y=760, at=.5, s=1.5, c="#FFB3BB")]); at_char(35, 2, 1, p=[[0, "rub"], [.42, "upL"], [.5, "left"]])
-at_item(36, 5, 0, to=[540, 1230], t=[.1, .95]); V(36, 5)["items"][0].update(t="$35,000", tw=[.1, .95]); at_char(36, 5, 0, to=[540, 1110], t=[.1, .95])
+at_item(36, 5, 0, to=[540, 1230], t=[.1, .95]); V(36, 5)["items"][0].update(t="$35,000", tw=[.1, .95]); at_char(36, 5, 0, to=[430, 1185], t=[.1, .95])
 at_item(36, 4, 0, **{"in": "top"}); at_char(36, 4, 0, p=[[0, "right"], [.45, "shh"]]); at_item(36, 6, 0, **{"in": "left"}); at_item(36, 6, 1, **{"in": "right"}, at=.35)
 at_item(37, 2, 0, **{"in": "top"}, dy=140); at_item(37, 5, 0, hit=[.4, .6]); add(37, 5, [I("bill", 770, 480, .9, to=[780, 820], t=[.3, .45], at=.28, out=.46), I("bill", 770, 480, .9, to=[780, 820], t=[.5, .65], at=.48, out=.66)])
 at_item(37, 6, 0, **{"in": "slam"}, at=.2); add(37, 6, punch=[.25])

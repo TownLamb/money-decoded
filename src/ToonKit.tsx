@@ -36,7 +36,7 @@ export const BG: Record<string, React.FC<{ v: V }>> = {
   lobby: ({ v }) => <g><Lobby tint={v.tint} sign={!(v.tx ?? []).length} /><Spotlight x={v.spot ?? 540} /></g>,
   shop: ({ v }) => <Shop menu={!(v.tx ?? []).length} />,
   sunset: () => <Sunset />,
-  burst: ({ v }) => <g><Burst c1={v.c1 ?? "#FFD23F"} c2={v.c2 ?? "#FFE680"} /><SpeedLines cx={540} cy={860} /></g>,
+  burst: ({ v }) => <g><Burst c1={v.c1 ?? "#FFD23F"} c2={v.c2 ?? "#FFE680"} /><SpeedLines cx={540} cy={860} /><Floor c={v.c3 ?? "#F5A623"} /></g>,
   office: () => { const f = useCurrentFrame(); return (
     <g><Grad id="ofw" a="#1B2A4A" b="#2F4B7C" /><rect x={90} y={330} width={900} height={560} rx={14} fill="#0B1633" stroke={INK} strokeWidth={14} />
       {Array.from({ length: 9 }).map((_, i) => { const h = 160 + rnd(i) * 300; return <g key={i}><rect x={100 + i * 98} y={880 - h} width={92} height={h} fill={i % 2 ? "#25407A" : "#1B3165"} />{Array.from({ length: 12 }).map((_, j) => <rect key={j} x={114 + i * 98 + (j % 3) * 24} y={900 - h + Math.floor(j / 3) * 40} width={14} height={20} fill="#FFE27A" opacity={rnd(i * 13 + j) > 0.45 && 900 - h + Math.floor(j / 3) * 40 < 850 ? 0.5 + 0.4 * Math.sin(f / 15 + i + j) : 0} />)}</g>; })}
@@ -80,8 +80,8 @@ export const BG: Record<string, React.FC<{ v: V }>> = {
 
 /* ================= acting ================= */
 const POSE: Record<string, [number, number, number, number]> = {
-  idle: [12, 8, 12, 8], hips: [48, -98, 48, -98], shrug: [48, 62, 48, 62], up: [150, 12, 150, 12], upR: [48, -98, 150, 10], upL: [150, 10, 48, -98], right: [48, -98, 92, -4], left: [92, -4, 48, -98],
-  give: [14, 8, 74, 14], giveL: [74, 14, 14, 8], hat: [48, -98, 128, 88], rub: [28, -84, 28, -84], cheeks: [138, 84, 138, 84], hold: [40, 66, 40, 66], holdR: [14, 8, 46, 76], call: [30, 20, 118, 82], reach: [86, 6, 86, 6], think: [30, -70, 52, 104], fly: [96, 0, 96, 0], shh: [12, 8, 60, -170],
+  idle: [12, 8, 12, 8], hips: [48, -98, 48, -98], shrug: [48, 62, 48, 62], up: [138, 14, 138, 14], upR: [48, -98, 138, 12], upL: [138, 12, 48, -98], right: [48, -98, 92, -4], left: [92, -4, 48, -98],
+  give: [14, 8, 74, 14], giveL: [74, 14, 14, 8], hat: [48, -98, 136, 14], rub: [28, -84, 28, -84], cheeks: [115, 109, 115, 109], hold: [40, 66, 40, 66], holdR: [14, 8, 46, 76], call: [30, 20, 118, 82], reach: [86, 6, 86, 6], think: [30, -70, 73, 150], fly: [96, 0, 96, 0], shh: [12, 8, 60, -170],
 };
 const track = <X,>(list: [number, X][], k: number): { cur: X; prev: X; at: number } => { let i = 0; list.forEach(([t], j) => { if (k >= t) i = j; }); return { cur: list[i][1], prev: list[Math.max(0, i - 1)][1], at: list[i][0] }; };
 
@@ -91,10 +91,12 @@ export const Actor: React.FC<{ c: V; i: number }> = ({ c: c0, i }) => {
   const f = useCurrentFrame();
   const { frames, mouth, voiceStart, who, visual } = useScene();
   const k = f / frames;
-  const talk = who === c.w ? mouth[f - voiceStart] ?? 0 : 0;
+  // average the voice level so talking moves the arms smoothly instead of twitching them
+  const talk = who === c.w ? [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5].reduce((a, d) => a + (mouth[f - voiceStart + d] ?? 0), 0) / 11 : 0;
   const poses: [number, string][] = typeof c.p === "string" ? [[0, c.p]] : c.p ?? [[0, "idle"]];
   const { cur, prev, at } = track(poses, k);
-  const pt = at === 0 ? 1 : interpolate(f, [at * frames, at * frames + 9], [0, 1], { ...clamp, easing: back });
+  // small settle only: a big overshoot swings a raised hand across the face
+  const pt = at === 0 ? 1 : Math.min(1.04, interpolate(f, [at * frames, at * frames + 9], [0, 1], { ...clamp, easing: back }));
   const A = POSE[prev] ?? POSE.idle, B = POSE[cur] ?? POSE.idle;
   const g = talk * 9;
   const beat = Math.sin(f / 5 + i) * g;
@@ -102,21 +104,23 @@ export const Actor: React.FC<{ c: V; i: number }> = ({ c: c0, i }) => {
   const armL: Arm = { sh: m[0] + beat, el: m[1] + beat * 0.8 }, armR: Arm = { sh: m[2] - beat, el: m[3] - beat * 0.8 };
   const moods: [number, Mood][] = typeof c.m === "string" ? [[0, c.m as Mood]] : c.m ?? [[0, "neutral"]];
   const mood = track(moods, k).cur;
-  let x = c.x ?? 540, y = c.y ?? GROUND, s = c.s ?? 0.74;
+  // Anyone standing on the floor stands IN it, not on the wall line. A y above GROUND means they stand on a prop (exact).
+  const onFloor = !c.ex && !c.cu && (c.y ?? GROUND) >= GROUND - 1;
+  let x = c.x ?? 540, y = (c.y ?? GROUND) + (onFloor ? 36 : 0), s = c.s ?? 0.74, air = c.air ?? 0;
   let lean = c.lean ?? 0, sq = 0, walk = 0;
   // every pose change gets a small anticipation and settle; every scene beat gets a bigger one
   poses.forEach(([t]) => { if (t > 0) sq += land(f, t * frames, 0.09) + (f >= t * frames - 4 && f < t * frames ? 0.05 : 0); });
   ((visual?.punch as number[]) ?? []).forEach((t) => { sq += land(f, Math.round(t * frames), 0.1); });
-  if (c.to) { const p = interpolate(k, c.t ?? [0, 1], [0, 1], { ...clamp, easing: c.lin ? undefined : ease }); x = lerp(x, c.to[0], p); y = lerp(y, c.to[1] ?? y, p); s = lerp(s, c.to[2] ?? s, p); if (c.stride && p > 0 && p < 1) walk = 0.42; }
+  if (c.to) { const p = interpolate(k, c.t ?? [0, 1], [0, 1], { ...clamp, easing: c.lin ? undefined : ease }); x = lerp(x, c.to[0], p); y = lerp(y, c.to[1] === undefined ? y : c.to[1] + (onFloor ? 36 : 0), p); s = lerp(s, c.to[2] ?? s, p); if (c.stride && p > 0 && p < 1) walk = 0.42; }
   const inn = ramp(f, (c.at ?? 0) * frames, (c.at ?? 0) * frames + 10);
   if (c.in === "left") x -= (1 - inn) * 800; if (c.in === "right") x += (1 - inn) * 800; if (c.in === "up") y += (1 - inn) * 900;
-  if (c.in === "drop") { const d = f - (c.at ?? 0) * frames; const q = interpolate(d, [0, 7], [0, 1], clamp); y -= (1 - q * q) * 1300; if (d >= 7 && d < 26) sq = 0.24 * Math.exp(-(d - 7) / 5) * Math.cos((d - 7) * 0.75); }
-  if (c.act === "run") { walk = 0.55; y -= Math.abs(Math.sin(f * 0.55)) * 14; lean += 7; }
-  if (c.act === "walk") { walk = 0.36; y -= Math.abs(Math.sin(f * 0.36)) * 7; }
+  if (c.in === "drop") { const d = f - (c.at ?? 0) * frames; const q = interpolate(d, [0, 7], [0, 1], clamp); air += (1 - q * q) * 1300; if (d >= 7 && d < 26) sq = 0.24 * Math.exp(-(d - 7) / 5) * Math.cos((d - 7) * 0.75); }
+  if (c.act === "run") { walk = 0.55; lean += 7; }
+  if (c.act === "walk") { walk = 0.36; }
   if (c.act === "dangle") { lean += Math.sin(f / 7) * 16; }
-  if (c.act === "hop") { const h = Math.abs(Math.sin(f / 5)); y -= h * 46; sq = h < 0.15 ? 0.07 : 0; }
+  if (c.act === "hop") { const h = Math.abs(Math.sin(f / 5)); air += h * 46; sq = h < 0.15 ? 0.07 : 0; }
   if (c.act === "shake") x += Math.sin(f * 1.7) * 6;
-  if (c.act === "float") { y += Math.sin(f / 10) * 22; lean += Math.sin(f / 13) * 5; }
+  if (c.act === "float") { air += 22 + Math.sin(f / 10) * 22; lean += Math.sin(f / 13) * 5; }
   if (c.act === "sway") lean += Math.sin(f / 8) * 5;
   if (c.act === "laugh") { sq = Math.sin(f * 1.1) * 0.02; lean += Math.sin(f / 4) * 3; }
   if (c.act === "fall") { const d = Math.max(0, k - (c.fall ?? 0.55)) * frames; y += d * d * 1.7; lean += d * 1.5; if (d > 0 && d < 1) sq = 0.1; }
@@ -127,7 +131,7 @@ export const Actor: React.FC<{ c: V; i: number }> = ({ c: c0, i }) => {
   const flip = c.flip ?? (!!c.stride && c.to && c.to[0] < (c.x ?? 540));
   const lk = track(Array.isArray(c.look?.[0]) ? c.look : [[0, c.look ?? [0, 0]]], k).cur as [number, number];
   const dart = Math.sin(f / 23 + i * 2) > 0.86 ? 0.35 : 0;
-  return <Char id={`${c.w}${i}`} who={c.w} x={x} y={y} s={s} mood={mood} look={[lk[0] + dart, lk[1]]} armL={armL} armR={armR} flip={flip} lean={lean} sq={sq} walk={walk} sweat={c.sweat} outfit={c.fit} tilt={(c.tilt ?? 0) + Math.sin(f / 19 + i) * 2.2} holdR={c.hand === "L" ? undefined : hold} holdL={c.hand === "L" ? hold : undefined} />;
+  return <Char id={`${c.w}${i}`} who={c.w} x={x} y={y} s={s} mood={mood} look={[lk[0] + dart, lk[1]]} armL={armL} armR={armR} flip={flip} lean={lean} sq={sq} walk={walk} air={Math.max(0, air)} loose={air > 60 || c.act === "dangle" || c.act === "fall" || c.loose} sweat={c.sweat} outfit={c.fit} tilt={(c.tilt ?? 0) + Math.sin(f / 19 + i) * 2.2} holdR={c.hand === "L" ? undefined : hold} holdL={c.hand === "L" ? hold : undefined} />;
 };
 
 export const Item: React.FC<{ v: V; i: number }> = ({ v, i }) => {
@@ -181,7 +185,7 @@ const Fx: React.FC<{ v: V }> = ({ v }) => {
   return null;
 };
 
-export const Note: React.FC<{ t?: string }> = ({ t }) => t ? <T x={540} y={1296} size={Math.min(27, 1000 / (t.length * 0.6))} color="#fff" stroke={INK} sw={8} font={INTER} weight={800}>{t.toUpperCase()}</T> : null;
+export const Note: React.FC<{ t?: string }> = ({ t }) => t ? <T x={540} y={1330} size={Math.min(27, 1000 / (t.length * 0.6))} color="#fff" stroke={INK} sw={8} font={INTER} weight={800}>{t.toUpperCase()}</T> : null;
 export const Stage: React.FC<{ v: V; children?: React.ReactNode }> = ({ v, children }) => {
   const { frames } = useScene();
   const B = BG[v.bg] ?? BG.lobby;
