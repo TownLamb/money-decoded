@@ -1,0 +1,444 @@
+{
+ "id": "016-car-loan",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-29",
+ "title": "\"I can lower that *payment*\"",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$3,834. That's my bonus when you ask for a lower car payment.",
+   "say": "three thousand eight hundred thirty-four dollars. That's my bonus when you ask for a lower car payment.",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 740,
+      "y": 1130,
+      "s": 0.95
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$3,834",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "EXTRA INTEREST",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 740,
+      "y": 900,
+      "at": 0.45
+     }
+    ],
+    "sfx": [
+     [
+      "coins",
+      0.45,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "The car is $30,000. You say, that monthly payment's too high.",
+   "say": "The car is thirty thousand dollars. You say, that monthly payment's too high.",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 280,
+      "m": "worried",
+      "p": "shrug",
+      "s": 0.72
+     },
+     {
+      "w": "slick",
+      "x": 860,
+      "m": "smirk",
+      "p": "rub",
+      "s": 0.7,
+      "look": [
+       -0.8,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 560,
+      "y": 640,
+      "s": 1.1,
+      "t": "$30,000"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "No problem! I don't cut the price. I just stretch the loan.",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "happy",
+      "p": "up",
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 740,
+      "y": 800,
+      "s": 1.1,
+      "m": "MONTHS",
+      "t": "48",
+      "out": 0.5
+     },
+     {
+      "p": "calendar",
+      "x": 740,
+      "y": 800,
+      "s": 1.35,
+      "m": "MONTHS",
+      "t": "84",
+      "at": 0.5,
+      "wob": 0.8
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "4 YEARS",
+      "y": 470,
+      "size": 100,
+      "out": 0.5
+     },
+     {
+      "k": "t",
+      "t": "7 YEARS!",
+      "y": 470,
+      "size": 120,
+      "at": 0.5,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Your payment drops from $725 to $460. You hug me. People always hug me.",
+   "say": "Your payment drops from seven hundred twenty-five dollars to four hundred sixty dollars. You hug me. People always hug me.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 620,
+      "m": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        0.55,
+        "evil"
+       ]
+      ],
+      "p": "reach",
+      "s": 0.75,
+      "look": [
+       -0.4,
+       0
+      ]
+     },
+     {
+      "w": "dex",
+      "x": 400,
+      "m": "happy",
+      "p": "reach",
+      "s": 0.7,
+      "lean": 8,
+      "look": [
+       0.5,
+       0
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "$725 A MONTH",
+      "y": 430,
+      "bg": "#6A6482"
+     },
+     {
+      "k": "pill",
+      "t": "$460 A MONTH",
+      "y": 555,
+      "bg": "#1FBF75",
+      "at": 0.35
+     }
+    ],
+    "fx": [],
+    "tint": "#123A5A",
+    "sfx": [
+     [
+      "pop",
+      0.35,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "But now you pay $8,652 in interest, instead of $4,818.",
+   "say": "But now you pay eight thousand six hundred fifty-two dollars in interest, instead of four thousand eight hundred eighteen dollars.",
+   "visual": {
+    "type": "bars",
+    "bg": "office",
+    "bars": [
+     {
+      "l": "4 YEARS",
+      "t": "$4,818",
+      "h": 260,
+      "c": "#1FBF75",
+      "at": 0.3
+     },
+     {
+      "l": "7 YEARS",
+      "t": "$8,652",
+      "h": 470,
+      "c": "#EF3B4A",
+      "at": 0.05
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.6
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "Example: $30,000 at 7.5%, fixed rate",
+    "sfx": [
+     [
+      "pop",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      0.3,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So the lower payment costs me more?",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": [
+       [
+        0,
+        "shock"
+       ],
+       [
+        0.5,
+        "angry"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "cheeks"
+       ],
+       [
+        0.5,
+        "hips"
+       ]
+      ],
+      "s": 0.95,
+      "y": 1330
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "WAIT A MINUTE...",
+      "y": 440,
+      "size": 90
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Ask for the total cost, not just the monthly.",
+   "visual": {
+    "type": "tip",
+    "title": "ASK THESE",
+    "rows": [
+     [
+      "Total price?",
+      "",
+      ""
+     ],
+     [
+      "Rate?",
+      "",
+      ""
+     ],
+     [
+      "How long?",
+      "",
+      ""
+     ],
+     [
+      "Total interest?",
+      "",
+      "g"
+     ]
+    ],
+    "shout": "NOPE!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ],
+     [
+      "pop",
+      0.57,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "How long is your car loan? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "HOW LONG IS|YOUR CAR LOAN?",
+    "bg": "miami",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "\"I can lower that payment\" cost him $3,834 🚗 How long is your car loan? 👇 #carloan #carbuying #personalfinance #moneytips #financetok",
+ "sources": [
+  "Math: $30,000 at 7.5% fixed. 48 months = $725.37/mo, $4,818 interest. 84 months = $460.15/mo, $8,652 interest. Difference $3,834.",
+  "Rate context: Federal Reserve G.19 (Dec 7, 2026): new-car loans at banks 7.54% for 60 months and 7.17% for 72 months in August 2026. https://www.federalreserve.gov/releases/g19/current/",
+  "Real lenders may charge a different rate for a longer loan."
+ ],
+ "youtube": {
+  "title": "\"I can lower that car payment\" #shorts",
+  "description": "How stretching a car loan lowers the payment and raises the total cost.\n\nSources and math:\n- Math: $30,000 at 7.5% fixed. 48 months = $725.37/mo, $4,818 interest. 84 months = $460.15/mo, $8,652 interest. Difference $3,834.\n- Rate context: Federal Reserve G.19 (Dec 7, 2026): new-car loans at banks 7.54% for 60 months and 7.17% for 72 months in August 2026. https://www.federalreserve.gov/releases/g19/current/\n- Real lenders may charge a different rate for a longer loan.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "car loan",
+   "auto loan",
+   "car buying",
+   "personal finance",
+   "interest"
+  ]
+ }
+}

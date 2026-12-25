@@ -1,0 +1,402 @@
+{
+ "id": "030-snowball-vs-avalanche",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-12",
+ "title": "Which debt do you *attack* first?",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$724. That's the price of attacking your debts in the wrong order. Or is it wrong?",
+   "say": "seven hundred twenty-four dollars. That's the price of attacking your debts in the wrong order. Or is it wrong?",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "evil",
+      "p": "rub"
+     }
+    ],
+    "items": [
+     {
+      "p": "boulder",
+      "x": 760,
+      "y": 980,
+      "s": 0.95,
+      "t": "DEBT"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$724",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "SNOWBALL VS AVALANCHE",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Meet my babies. Little debt, $2,000 at 10%. Big debt, $8,000 at 28%.",
+   "say": "Meet my babies. Little debt, two thousand dollars at ten percent. Big debt, eight thousand dollars at twenty-eight percent.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "happy",
+      "p": "reach",
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "boulder",
+      "x": 210,
+      "y": 1080,
+      "s": 0.55,
+      "t": "$2,000"
+     },
+     {
+      "p": "boulder",
+      "x": 860,
+      "y": 1000,
+      "s": 0.95,
+      "t": "$8,000",
+      "at": 0.45
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "10%",
+      "y": 800,
+      "x": 210,
+      "bg": "#1FBF75"
+     },
+     {
+      "k": "pill",
+      "t": "28%",
+      "y": 740,
+      "x": 860,
+      "at": 0.45
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.45,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "dex",
+   "text": "I've got $450 a month. Which one goes first?",
+   "say": "I've got four hundred fifty dollars a month. Which one goes first?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "neutral",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.5,
+        "shrug"
+       ]
+      ],
+      "s": 0.85,
+      "hold": {
+       "p": "bill",
+       "n": 4,
+       "s": 0.6
+      }
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "$450 A MONTH",
+      "y": 460,
+      "size": 100,
+      "c": "#8CFFC1"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Snowball. Smallest debt first. Gone in 9 months. Feels amazing!",
+   "say": "Snowball. Smallest debt first. Gone in nine months. Feels amazing!",
+   "visual": {
+    "type": "kit",
+    "bg": "gym",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 350,
+      "m": "happy",
+      "p": "up",
+      "act": "hop",
+      "s": 0.74
+     },
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "worried",
+      "p": "cheeks",
+      "s": 0.5
+     }
+    ],
+    "items": [
+     {
+      "p": "boulder",
+      "x": 700,
+      "y": 1090,
+      "s": 0.5,
+      "t": "$0",
+      "out": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "SNOWBALL",
+      "y": 455,
+      "size": 110,
+      "c": "#BEE8FF"
+     },
+     {
+      "k": "pill",
+      "t": "FIRST WIN: 9 MONTHS",
+      "y": 570,
+      "bg": "#3D7BE0",
+      "at": 0.35
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 700,
+      "y": 1090,
+      "at": 0.6
+     }
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.35,
+      0.35
+     ],
+     [
+      "coins",
+      0.6,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Avalanche. Highest rate first. Slower win, but it saves you $724.",
+   "say": "Avalanche. Highest rate first. Slower win, but it saves you seven hundred twenty-four dollars.",
+   "visual": {
+    "type": "bars",
+    "bg": "roof",
+    "bars": [
+     {
+      "l": "SNOWBALL",
+      "t": "$3,987",
+      "h": 470,
+      "c": "#3D7BE0",
+      "at": 0.08
+     },
+     {
+      "l": "AVALANCHE",
+      "t": "$3,263",
+      "h": 385,
+      "c": "#1FBF75",
+      "at": 0.4
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "angry",
+      "p": "hips",
+      "s": 0.55
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "TOTAL INTEREST",
+      "y": 440,
+      "size": 80
+     }
+    ],
+    "cx": 390,
+    "note": "Example debts, $450 a month, fixed rates",
+    "sfx": [
+     [
+      "pop",
+      0.08,
+      0.4
+     ],
+     [
+      "pop",
+      0.4,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So one feels better, and one costs less.",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "happy",
+      "p": "reach",
+      "s": 0.8
+     }
+    ],
+    "items": [
+     {
+      "p": "sign",
+      "x": 230,
+      "y": 620,
+      "s": 0.75,
+      "t": "FEELS GOOD",
+      "c": "#3D7BE0"
+     },
+     {
+      "p": "sign",
+      "x": 850,
+      "y": 620,
+      "s": 0.75,
+      "t": "COSTS LESS",
+      "c": "#1FBF75"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Or, hear me out. Keep us both forever. We're family!",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "worried",
+      "p": "reach",
+      "s": 0.8,
+      "act": "shake"
+     }
+    ],
+    "items": [
+     {
+      "p": "boulder",
+      "x": 200,
+      "y": 1080,
+      "s": 0.55,
+      "t": "HUG"
+     },
+     {
+      "p": "boulder",
+      "x": 880,
+      "y": 1030,
+      "s": 0.8,
+      "t": "ME"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Snowball or avalanche? Pick one and tell me why. Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "SNOWBALL OR|AVALANCHE?",
+    "bg": "sunset",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Snowball ❄️ or avalanche 🏔️? One feels better, one costs less. Which team are you? 👇 #debtfree #debtsnowball #debtavalanche #personalfinance #financetok",
+ "sources": [
+  "Math, example debts: $2,000 at 10% (minimum $50) and $8,000 at 28% (minimum $200), paying $450 a month in total, interest compounded monthly.",
+  "Smallest first: first debt gone in month 9, all paid in 32 months, $3,987 interest. Highest rate first: all paid in 30 months, $3,263 interest. Difference $724."
+ ],
+ "youtube": {
+  "title": "Which debt do you attack first? #shorts",
+  "description": "Debt snowball vs debt avalanche with real math.\n\nSources and math:\n- Math, example debts: $2,000 at 10% (minimum $50) and $8,000 at 28% (minimum $200), paying $450 a month in total, interest compounded monthly.\n- Smallest first: first debt gone in month 9, all paid in 32 months, $3,987 interest. Highest rate first: all paid in 30 months, $3,263 interest. Difference $724.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "debt snowball",
+   "debt avalanche",
+   "debt free",
+   "personal finance",
+   "credit card debt"
+  ]
+ }
+}

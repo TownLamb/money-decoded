@@ -1,0 +1,392 @@
+{
+ "id": "014-emergency-fund",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-27",
+ "title": "I own you for *$400*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$400. That's all it takes for me to own your month.",
+   "say": "four hundred dollars. That's all it takes for me to own your month.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tire",
+      "x": 770,
+      "y": 1080,
+      "s": 1,
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$400",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "ONE SURPRISE BILL",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Your tire blows. Your tooth cracks. And I show up with a clipboard.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 800,
+      "m": "smirk",
+      "p": "give",
+      "s": 0.7,
+      "at": 0.55,
+      "in": "right",
+      "look": [
+       -0.8,
+       0
+      ],
+      "flip": true,
+      "hold": {
+       "p": "paper",
+       "s": 0.45,
+       "title": "LOAN"
+      }
+     },
+     {
+      "w": "dex",
+      "x": 320,
+      "m": "shock",
+      "p": "cheeks",
+      "s": 0.74,
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "tire",
+      "x": 230,
+      "y": 560,
+      "s": 0.8,
+      "at": 0.05,
+      "wob": 1
+     },
+     {
+      "p": "tooth",
+      "x": 540,
+      "y": 560,
+      "s": 0.8,
+      "at": 0.3,
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "punch": [
+     0.05,
+     0.3
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.05,
+      0.35
+     ],
+     [
+      "pop",
+      0.3,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "The Fed asked about a $400 surprise. 37% of adults wouldn't cover it with just cash or its equivalent.",
+   "say": "The Fed asked about a four hundred dollars surprise. thirty-seven percent of adults wouldn't cover it with just cash or its equivalent.",
+   "visual": {
+    "type": "grid",
+    "bg": "lobby",
+    "n": 100,
+    "hot": 37,
+    "chars": [
+     {
+      "w": "slick",
+      "x": 930,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.5,
+      "y": 1280
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "37% OF ADULTS",
+      "y": 433,
+      "size": 88
+     },
+     {
+      "k": "sub",
+      "t": "WOULDN'T PAY $400 WITH CASH ALONE",
+      "y": 500,
+      "size": 44,
+      "c": "#FFC93C"
+     }
+    ],
+    "cols": 10,
+    "gs": 0.52,
+    "gy": 590,
+    "rg": 64,
+    "gx": 430,
+    "note": "Federal Reserve SHED, published May 2026 (cash or equivalent)",
+    "tint": "#1E0A3A",
+    "sfx": [
+     [
+      "jingle",
+      0.2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "So they borrow. And borrowed money is my favorite food.",
+   "visual": {
+    "type": "kit",
+    "bg": "kitchen",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "happy",
+      "p": "hold",
+      "s": 0.85,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "burger",
+      "x": 540,
+      "y": 1030,
+      "s": 0.8,
+      "front": true,
+      "bob": 0.4
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "YUM.",
+      "y": 475,
+      "size": 130,
+      "at": 0.55,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 10,
+      "at": 0.5
+     }
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "What if I just save $20 a week?",
+   "say": "What if I just save twenty dollars a week?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "happy",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.4,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "jar",
+      "x": 770,
+      "y": 940,
+      "s": 1.05,
+      "fill": 0.25,
+      "t": "$20",
+      "sub": "A WEEK"
+     },
+     {
+      "p": "bill",
+      "x": 770,
+      "y": 560,
+      "s": 1,
+      "to": [
+       770,
+       860
+      ],
+      "t": [
+       0.45,
+       0.75
+      ],
+      "out": 0.76
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "$20 a week? In 20 weeks you'd have $400. I'd starve!",
+   "say": "twenty dollars a week? In twenty weeks you'd have four hundred dollars. I'd starve!",
+   "visual": {
+    "type": "bars",
+    "bg": "lobby",
+    "bars": [
+     {
+      "l": "WEEK 5",
+      "t": "$100",
+      "h": 130,
+      "c": "#1FBF75",
+      "at": 0.12
+     },
+     {
+      "l": "WEEK 10",
+      "t": "$200",
+      "h": 250,
+      "c": "#1FBF75",
+      "at": 0.28
+     },
+     {
+      "l": "WEEK 20",
+      "t": "$400",
+      "h": 460,
+      "c": "#FFC93C",
+      "at": 0.44
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "worried",
+      "p": "cheeks",
+      "s": 0.6,
+      "sweat": true,
+      "act": "shake"
+     }
+    ],
+    "tx": [],
+    "tint": "#5A0F2E",
+    "cx": 400,
+    "sfx": [
+     [
+      "pop",
+      0.12,
+      0.4
+     ],
+     [
+      "pop",
+      0.28,
+      0.4
+     ],
+     [
+      "pop",
+      0.44,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Start small, then keep building. What was your last surprise bill? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "YOUR LAST|SURPRISE BILL?",
+    "bg": "home",
+    "gag": "cry",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "One $400 surprise and he owns your month 😈 What was your last surprise bill? 👇 #emergencyfund #savingmoney #personalfinance #moneytips #financetok",
+ "sources": [
+  "Federal Reserve, Economic Well-Being of U.S. Households in 2025 (May 2026): 63% would cover a $400 emergency expense using cash or its equivalent, so 37% would not. Some of them could still pay another way. https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm",
+  "Math: $20 x 20 weeks = $400"
+ ],
+ "youtube": {
+  "title": "He owns you for $400 #shorts",
+  "description": "Why a small emergency fund matters, with the Federal Reserve's $400 question.\n\nSources and math:\n- Federal Reserve, Economic Well-Being of U.S. Households in 2025 (May 2026): 63% would cover a $400 emergency expense using cash or its equivalent, so 37% would not. Some of them could still pay another way. https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm\n- Math: $20 x 20 weeks = $400\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "emergency fund",
+   "saving money",
+   "budgeting",
+   "personal finance",
+   "money tips"
+  ]
+ }
+}

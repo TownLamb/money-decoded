@@ -1,0 +1,445 @@
+{
+ "id": "018-subscriptions",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-31",
+ "title": "The *free* trial trap",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$960 a year. From you. And you don't even remember signing up.",
+   "say": "nine hundred sixty dollars a year. From you. And you don't even remember signing up.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 320,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "phone",
+      "x": 790,
+      "y": 900,
+      "s": 0.8,
+      "r": 5,
+      "title": "AUTO-PAY",
+      "rows": [
+       [
+        "Movies",
+        "$16",
+        "r"
+       ],
+       [
+        "Music",
+        "$16",
+        "r"
+       ],
+       [
+        "Fitness",
+        "$16",
+        "r"
+       ],
+       [
+        "Zen Dogs",
+        "$16",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$960",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "A YEAR, ON AUTOPILOT",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "It starts with a free trial. Free! I just need your card.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 780,
+      "m": "happy",
+      "p": "give",
+      "s": 0.74,
+      "flip": true,
+      "look": [
+       -0.7,
+       0
+      ],
+      "hold": {
+       "p": "sign",
+       "s": 0.45,
+       "t": "FREE!",
+       "w": 320,
+       "c": "#1FBF75"
+      }
+     },
+     {
+      "w": "dex",
+      "x": 290,
+      "m": "happy",
+      "p": "give",
+      "s": 0.7,
+      "hold": {
+       "p": "card",
+       "s": 0.45
+      },
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "FREE*",
+      "x": 740,
+      "y": 470,
+      "size": 110,
+      "c": "#1FBF75",
+      "tail": 20
+     },
+     {
+      "k": "sub",
+      "t": "*for 7 days",
+      "y": 620,
+      "size": 36,
+      "x": 740,
+      "at": 0.5
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Day eight? Ka-ching. $16. You won't notice.",
+   "say": "Day eight? Ka-ching. sixteen dollars. You won't notice.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 320,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "shh"
+       ],
+       [
+        0.45,
+        "up"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 760,
+      "y": 860,
+      "s": 1.15,
+      "t": "8",
+      "m": "DAY"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$16",
+      "y": 535,
+      "at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 760,
+      "y": 700,
+      "at": 0.4
+     }
+    ],
+    "punch": [
+     0.4
+    ],
+    "sfx": [
+     [
+      "ching",
+      0.4,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Five of those is $80 a month. That's $960 a year.",
+   "say": "Five of those is eighty dollars a month. That's nine hundred sixty dollars a year.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "1 subscription",
+      "$16"
+     ],
+     [
+      "5 subscriptions",
+      "$80/mo",
+      "r"
+     ],
+     [
+      "x 12 months",
+      ""
+     ]
+    ],
+    "total": "$960",
+    "sub": "A YEAR",
+    "note": "Example prices",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "I haven't opened this one since summer!",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "shock",
+      "p": "right",
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "phone",
+      "x": 760,
+      "y": 850,
+      "s": 1,
+      "r": 5,
+      "title": "ZEN DOGS",
+      "rows": [
+       [
+        "Last used",
+        "JULY",
+        "r"
+       ],
+       [
+        "Still paying",
+        "$16",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "MEDITATION FOR DOGS?!",
+      "y": 420,
+      "size": 74,
+      "at": 0.2
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.2,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Keep it! What if your dog gets stressed?",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "worried",
+      "p": [
+       [
+        0,
+        "reach"
+       ],
+       [
+        0.5,
+        "cheeks"
+       ]
+      ],
+      "s": 1.05,
+      "y": 1410,
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "bill",
+      "x": 170,
+      "y": 700,
+      "s": 1,
+      "bob": 1,
+      "wob": 1
+     },
+     {
+      "p": "bill",
+      "x": 910,
+      "y": 640,
+      "s": 1,
+      "bob": 1,
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Search your card statement for repeat charges, and set a reminder before every trial ends.",
+   "visual": {
+    "type": "tip",
+    "title": "DO THIS",
+    "rows": [
+     [
+      "Find repeats",
+      "1",
+      ""
+     ],
+     [
+      "Cancel extras",
+      "2",
+      "r"
+     ],
+     [
+      "Trial alarm",
+      "3",
+      "g"
+     ]
+    ],
+    "shout": "GOT YOU!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "How many subscriptions are you paying for? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "HOW MANY DO|YOU PAY FOR?",
+    "bg": "sunset",
+    "gag": "cry",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Free trial. Day 8. Ka-ching. 💸 How many subscriptions are you paying for? 👇 #subscriptions #freetrial #budgeting #personalfinance #moneytok",
+ "sources": [
+  "Math with example prices: 5 subscriptions x $16 = $80 a month; $80 x 12 = $960 a year. The apps shown are made up."
+ ],
+ "youtube": {
+  "title": "The free trial trap #shorts",
+  "description": "How small subscriptions add up.\n\nSources and math:\n- Math with example prices: 5 subscriptions x $16 = $80 a month; $80 x 12 = $960 a year. The apps shown are made up.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "subscriptions",
+   "free trial",
+   "budgeting",
+   "personal finance",
+   "save money"
+  ]
+ }
+}

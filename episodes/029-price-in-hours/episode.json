@@ -1,0 +1,367 @@
+{
+ "id": "029-price-in-hours",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-11",
+ "title": "That phone costs *50 hours*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "50 hours. That's what this phone costs you. I just say $1,000.",
+   "say": "fifty hours. That's what this phone costs you. I just say one thousand dollars.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "phone",
+      "x": 780,
+      "y": 900,
+      "s": 0.75,
+      "title": "$1,000",
+      "rows": [
+       [
+        "50 HOURS",
+        "",
+        "r"
+       ],
+       [
+        "OF WORK",
+        "",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "50 HOURS",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "OF YOUR LIFE",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Price tags are my favorite costume. They hide the hours.",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": "hold",
+      "s": 0.8
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 540,
+      "y": 1010,
+      "s": 1.1,
+      "t": "$1,000",
+      "front": true,
+      "out": 0.55
+     },
+     {
+      "p": "clock",
+      "x": 540,
+      "y": 1010,
+      "s": 1,
+      "at": 0.55,
+      "front": true
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Make $20 an hour? A $1,000 phone is 50 hours of work. Before taxes!",
+   "say": "Make twenty dollars an hour? A one thousand dollars phone is fifty hours of work. Before taxes!",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Phone",
+      "$1,000"
+     ],
+     [
+      "Your pay",
+      "÷ $20/hr"
+     ]
+    ],
+    "total": "50 HOURS",
+    "sub": "BEFORE TAXES",
+    "note": "Example pay: $20 an hour",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "A $60 dinner? 3 hours. Those $140 sneakers? 7 hours.",
+   "say": "A sixty dollars dinner? three hours. Those one hundred forty dollars sneakers? seven hours.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 200,
+      "m": "happy",
+      "p": "right",
+      "s": 0.6
+     }
+    ],
+    "items": [
+     {
+      "p": "burger",
+      "x": 620,
+      "y": 700,
+      "s": 0.85
+     },
+     {
+      "p": "shoe",
+      "x": 640,
+      "y": 1030,
+      "s": 0.95,
+      "at": 0.45
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "3 HOURS",
+      "y": 700,
+      "x": 880,
+      "at": 0.22
+     },
+     {
+      "k": "pill",
+      "t": "7 HOURS",
+      "y": 1010,
+      "x": 900,
+      "at": 0.72
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.22,
+      0.35
+     ],
+     [
+      "pop",
+      0.45,
+      0.35
+     ],
+     [
+      "pop",
+      0.72,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "7 hours? For sneakers I already own in blue?",
+   "say": "seven hours? For sneakers I already own in blue?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "shock",
+      "p": "shrug",
+      "s": 0.8
+     }
+    ],
+    "items": [
+     {
+      "p": "shoe",
+      "x": 210,
+      "y": 1130,
+      "s": 0.8,
+      "c": "#3D7BE0"
+     },
+     {
+      "p": "shoe",
+      "x": 880,
+      "y": 1130,
+      "s": 0.8
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "7 HOURS?!",
+      "y": 465,
+      "size": 120
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Don't divide! Dividing is bad for business!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "worried",
+      "p": "up",
+      "s": 1.05,
+      "y": 1400,
+      "act": "shake",
+      "sweat": true
+     }
+    ],
+    "items": [],
+    "tx": [],
+    "fx": [],
+    "z1": 1.12,
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Price, divided by your hourly pay. Then decide if it's worth it. Sometimes it is!",
+   "visual": {
+    "type": "tip",
+    "title": "WORTH IT?",
+    "rows": [
+     [
+      "Price",
+      "$",
+      ""
+     ],
+     [
+      "÷ hourly pay",
+      "$",
+      ""
+     ],
+     [
+      "= hours",
+      "?",
+      "g"
+     ]
+    ],
+    "shout": "TRY IT!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What did you buy that was worth the hours? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WHAT WAS WORTH|THE HOURS?",
+    "bg": "miami",
+    "gag": "cry",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Stop looking at the price. Look at the hours ⏰ What did you buy that was totally worth it? 👇 #spending #mindfulspending #budgeting #personalfinance #moneytok",
+ "sources": [
+  "Math at an example wage of $20 an hour, before taxes: $1,000 / $20 = 50 hours; $60 / $20 = 3; $140 / $20 = 7"
+ ],
+ "youtube": {
+  "title": "That phone costs 50 hours #shorts",
+  "description": "A simple way to see what things really cost you.\n\nSources and math:\n- Math at an example wage of $20 an hour, before taxes: $1,000 / $20 = 50 hours; $60 / $20 = 3; $140 / $20 = 7\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "spending",
+   "budgeting",
+   "hourly pay",
+   "personal finance",
+   "money tips"
+  ]
+ }
+}

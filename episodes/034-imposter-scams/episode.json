@@ -1,0 +1,404 @@
+{
+ "id": "034-imposter-scams",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-16",
+ "title": "Hello, this is your *bank*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$3.5 billion. That's what people reported losing to fakes like me in 2025.",
+   "say": "three point five billion dollars. That's what people reported losing to fakes like me in twenty twenty-five.",
+   "visual": {
+    "type": "kit",
+    "bg": "callroom",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "call"
+       ],
+       [
+        0.6,
+        "rub"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "phone",
+      "x": 790,
+      "y": 910,
+      "s": 0.75,
+      "title": "YOUR BANK?",
+      "bad": true,
+      "rows": [
+       [
+        "ANSWER",
+        "",
+        "g"
+       ],
+       [
+        "DECLINE",
+        "",
+        "r"
+       ]
+      ],
+      "shake": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$3.5B",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "LOST TO IMPOSTER SCAMS, 2025",
+      "y": 635,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "note": "FTC, 2025 reports",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Hello, this is your bank. There's a problem with your account!",
+   "visual": {
+    "type": "kit",
+    "bg": "callroom",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "happy",
+      "p": "call",
+      "s": 0.76
+     },
+     {
+      "w": "dex",
+      "x": 850,
+      "m": "worried",
+      "p": "call",
+      "s": 0.62,
+      "look": [
+       -0.5,
+       0
+      ],
+      "sweat": true
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "THIS IS YOUR|BANK...",
+      "x": 400,
+      "y": 470,
+      "size": 76,
+      "tail": -30
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Then I rush you. Act now! Don't hang up! Don't tell anyone!",
+   "visual": {
+    "type": "kit",
+    "bg": "callroom",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": "up",
+      "s": 1.0,
+      "y": 1370,
+      "act": "shake"
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "ACT NOW!",
+      "y": 420,
+      "x": 300,
+      "r": -5
+     },
+     {
+      "k": "pill",
+      "t": "DON'T HANG UP!",
+      "y": 540,
+      "x": 740,
+      "at": 0.3,
+      "r": 4,
+      "bg": "#5B2C93"
+     },
+     {
+      "k": "pill",
+      "t": "TELL NO ONE!",
+      "y": 1080,
+      "at": 0.62,
+      "bg": "#3D7BE0"
+     }
+    ],
+    "fx": [],
+    "punch": [
+     0.05,
+     0.3,
+     0.62
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.3,
+      0.35
+     ],
+     [
+      "pop",
+      0.62,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Then I ask for gift cards, crypto, or a wire. Totally normal bank stuff!",
+   "visual": {
+    "type": "kit",
+    "bg": "callroom",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 260,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.72,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 740,
+      "y": 620,
+      "s": 0.8,
+      "t": "GIFT CARD",
+      "c": "#FF5C8A"
+     },
+     {
+      "p": "coin",
+      "x": 640,
+      "y": 900,
+      "s": 0.8,
+      "t": "₿",
+      "at": 0.35
+     },
+     {
+      "p": "envelope",
+      "x": 850,
+      "y": 1060,
+      "s": 0.65,
+      "t": "WIRE",
+      "at": 0.6
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.35,
+      0.35
+     ],
+     [
+      "pop",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "My bank wants... gift cards?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "call"
+       ],
+       [
+        0.5,
+        "hips"
+       ]
+      ],
+      "s": 1.0,
+      "y": 1360
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "HMMMM.",
+      "y": 465,
+      "size": 120
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "Hang up. Then call the number on the back of your card.",
+   "visual": {
+    "type": "tip",
+    "title": "DO THIS",
+    "rows": [
+     [
+      "Hang up",
+      "1",
+      "r"
+     ],
+     [
+      "Call the card",
+      "2",
+      "g"
+     ],
+     [
+      "Report it",
+      "3",
+      "g"
+     ]
+    ],
+    "shout": "NICE TRY!",
+    "note": "Report scams at ReportFraud.ftc.gov",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "He hung up. Nobody ever hangs up!",
+   "visual": {
+    "type": "kit",
+    "bg": "callroom",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "worried",
+      "p": "cheeks",
+      "s": 0.85,
+      "sweat": true,
+      "act": "shake"
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "CALL ENDED",
+      "y": 465,
+      "size": 120,
+      "c": "#EF3B4A"
+     }
+    ],
+    "fx": [
+     {
+      "k": "dark",
+      "o": 0.3
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What's the wildest scam call you've gotten? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WILDEST SCAM|CALL YOU GOT?",
+    "bg": "miami",
+    "gag": "cry",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "\"Hello, this is your bank...\" 📞 What's the wildest scam call you've gotten? 👇 #scamalert #scams #fraud #personalfinance #moneytok",
+ "sources": [
+  "FTC (June 2026): people reported losing $3.5 billion to imposter scams in 2025, the most reported fraud category, with more than 1 million reports. https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+  "Report fraud at https://reportfraud.ftc.gov"
+ ],
+ "youtube": {
+  "title": "\"Hello, this is your bank\" (it's not) #shorts",
+  "description": "How imposter scams work, and how to end the call.\n\nSources and math:\n- FTC (June 2026): people reported losing $3.5 billion to imposter scams in 2025, the most reported fraud category, with more than 1 million reports. https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025\n- Report fraud at https://reportfraud.ftc.gov\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "scam alert",
+   "imposter scam",
+   "fraud",
+   "bank scam",
+   "money tips"
+  ]
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "id": "033-social-security-age",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-15",
+ "title": "Grandma vs. *Slick*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$540 a month. That's the gap between claiming early and waiting.",
+   "say": "five hundred forty dollars a month. That's the gap between claiming early and waiting.",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 780,
+      "y": 960,
+      "s": 1.1,
+      "m": "AGE",
+      "t": "62"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$540",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "A MONTH: AGE 62 VS 70",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "note": "On a $1,000 full benefit at 67, born 1960 or later",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Psst, Grandma. You're 62. Grab that Social Security now!",
+   "say": "Psst, Grandma. You're sixty-two. Grab that Social Security now!",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "smirk",
+      "p": "give",
+      "s": 0.74,
+      "look": [
+       0.8,
+       0
+      ],
+      "hold": {
+       "p": "bill",
+       "n": 3,
+       "s": 0.6
+      }
+     },
+     {
+      "w": "dex",
+      "x": 790,
+      "m": "neutral",
+      "p": "hips",
+      "s": 0.72,
+      "fit": "gran",
+      "look": [
+       -0.7,
+       0
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "TAKE IT NOW!",
+      "x": 380,
+      "y": 460,
+      "size": 84,
+      "tail": -30
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Say your full benefit is $1,000 a month at 67. Claim at 62, and you get $700.",
+   "say": "Say your full benefit is one thousand dollars a month at sixty-seven. Claim at sixty-two, and you get seven hundred dollars.",
+   "visual": {
+    "type": "bars",
+    "bg": "home",
+    "bars": [
+     {
+      "l": "AGE 62",
+      "t": "$700",
+      "h": 300,
+      "c": "#EF3B4A",
+      "at": 0.6
+     },
+     {
+      "l": "AGE 67",
+      "t": "$1,000",
+      "h": 430,
+      "c": "#3D7BE0",
+      "at": 0.1
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "happy",
+      "p": "upL",
+      "s": 0.55
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "SSA: up to 30% less at 62 for people born 1960 or later",
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.4
+     ],
+     [
+      "pop",
+      0.6,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "dex",
+   "text": "And if I wait until 70?",
+   "say": "And if I wait until seventy?",
+   "voice": "bf_emma",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "neutral",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.5,
+        "hips"
+       ]
+      ],
+      "s": 1.0,
+      "y": 1350,
+      "fit": "gran"
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "AND AT 70?",
+      "y": 445,
+      "size": 100
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Then it's $1,240. But who wants more money? Yuck!",
+   "say": "Then it's one thousand two hundred forty dollars. But who wants more money? Yuck!",
+   "visual": {
+    "type": "bars",
+    "bg": "home",
+    "bars": [
+     {
+      "l": "62",
+      "t": "$700",
+      "h": 270,
+      "c": "#EF3B4A",
+      "at": 0
+     },
+     {
+      "l": "67",
+      "t": "$1,000",
+      "h": 386,
+      "c": "#3D7BE0",
+      "at": 0.0
+     },
+     {
+      "l": "70",
+      "t": "$1,240",
+      "h": 480,
+      "c": "#FFC93C",
+      "at": 0.15
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 930,
+      "m": "worried",
+      "p": "cheeks",
+      "s": 0.5,
+      "sweat": true
+     }
+    ],
+    "tx": [],
+    "cx": 390,
+    "note": "Delayed credits: 8% a year after 67, up to age 70",
+    "sfx": [
+     [
+      "pop",
+      0,
+      0.4
+     ],
+     [
+      "pop",
+      0.15,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "Young man, I was doing math before you had a hat.",
+   "voice": "bf_emma",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 620,
+      "m": "angry",
+      "p": "hips",
+      "s": 0.85,
+      "fit": "gran",
+      "look": [
+       -0.6,
+       0
+      ]
+     },
+     {
+      "w": "slick",
+      "x": 190,
+      "m": "shock",
+      "p": "cheeks",
+      "s": 0.55,
+      "look": [
+       0.8,
+       0
+      ],
+      "sweat": true
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "OOF.",
+      "y": 475,
+      "size": 130,
+      "at": 0.75,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.75,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "There's no perfect age. Health, work, and savings all matter. Check your own numbers free at SSA.gov.",
+   "say": "There's no perfect age. Health, work, and savings all matter. Check your own numbers free at S S A dot gov.",
+   "visual": {
+    "type": "tip",
+    "title": "SSA.GOV",
+    "rows": [
+     [
+      "Age 62",
+      "less",
+      ""
+     ],
+     [
+      "Age 67",
+      "full",
+      ""
+     ],
+     [
+      "Age 70",
+      "most",
+      "g"
+     ]
+    ],
+    "shout": "FREE CHECK!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "62, 67, or 70? Follow for more!",
+   "say": "sixty-two, sixty-seven, or seventy? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "62, 67|OR 70?",
+    "bg": "sunset",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "He tried to rush Grandma. Bad idea 👵 62, 67 or 70? 👇 #socialsecurity #retirement #grandma #personalfinance #financetok",
+ "sources": [
+  "SSA: benefits can start at 62 with up to a 30% cut for people whose full retirement age is 67 (born 1960 or later). https://www.ssa.gov/faqs/en/questions/KA-03391.html",
+  "Congressional Research Service R47151: delayed retirement credit of 8% a year up to age 70. https://sgp.fas.org/crs/misc/R47151.pdf",
+  "Math on a $1,000 full benefit: 62 = $700, 67 = $1,000, 70 = $1,240. $1,240 - $700 = $540. Before cost-of-living adjustments. Waiting means fewer checks, so more per month isn't always more in total."
+ ],
+ "youtube": {
+  "title": "Grandma vs. Slick: when to claim Social Security #shorts",
+  "description": "How claiming age changes a Social Security check.\n\nSources and math:\n- SSA: benefits can start at 62 with up to a 30% cut for people whose full retirement age is 67 (born 1960 or later). https://www.ssa.gov/faqs/en/questions/KA-03391.html\n- Congressional Research Service R47151: delayed retirement credit of 8% a year up to age 70. https://sgp.fas.org/crs/misc/R47151.pdf\n- Math on a $1,000 full benefit: 62 = $700, 67 = $1,000, 70 = $1,240. $1,240 - $700 = $540. Before cost-of-living adjustments. Waiting means fewer checks, so more per month isn't always more in total.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "social security",
+   "retirement",
+   "claiming age",
+   "personal finance",
+   "retirement planning"
+  ]
+ }
+}

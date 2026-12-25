@@ -1,0 +1,447 @@
+{
+ "id": "021-powerball-odds",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-03",
+ "title": "1 in *292 million*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "1 in 292 million. Those are your odds, and I still sold you the ticket.",
+   "say": "one in two hundred ninety-two million. Those are your odds, and I still sold you the ticket.",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "ticket",
+      "x": 750,
+      "y": 960,
+      "s": 0.85,
+      "wob": 1,
+      "t": "JACKPOT"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "1 IN 292M",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "JACKPOT ODDS",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Pick 5 numbers out of 69, then one out of 26. How hard could it be?",
+   "say": "Pick five numbers out of sixty-nine, then one out of twenty-six. How hard could it be?",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 240,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.68,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "slot",
+      "x": 720,
+      "y": 860,
+      "s": 1,
+      "res": [
+       "5",
+       "OF",
+       "69"
+      ]
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "5 OUT OF 69",
+      "y": 420,
+      "bg": "#3D7BE0",
+      "x": 380
+     },
+     {
+      "k": "pill",
+      "t": "1 OUT OF 26",
+      "y": 420,
+      "x": 780,
+      "at": 0.45
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.45,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "This hard. 292,201,338 different tickets. One hits the jackpot.",
+   "say": "This hard. two hundred ninety-two million two hundred one thousand three hundred thirty-eight different tickets. One hits the jackpot.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "5 of 69",
+      "11,238,513"
+     ],
+     [
+      "Power number",
+      "x 26"
+     ]
+    ],
+    "total": "292,201,338",
+    "sub": "POSSIBLE TICKETS",
+    "note": "Combinations: C(69,5) x 26",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "dex",
+   "text": "What if I bought one every second?",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 400,
+      "m": "happy",
+      "p": "up",
+      "act": "run",
+      "s": 0.75
+     }
+    ],
+    "items": [
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.0,
+      "r": 5
+     },
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 910,
+      "s": 0.5,
+      "at": 0.13,
+      "r": -5
+     },
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 820,
+      "s": 0.5,
+      "at": 0.26,
+      "r": 5
+     },
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 730,
+      "s": 0.5,
+      "at": 0.39,
+      "r": -5
+     },
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 640,
+      "s": 0.5,
+      "at": 0.52,
+      "r": 5
+     },
+     {
+      "p": "ticket",
+      "x": 860,
+      "y": 550,
+      "s": 0.5,
+      "at": 0.65,
+      "r": -5
+     },
+     {
+      "p": "clock",
+      "x": 850,
+      "y": 500,
+      "s": 0.7
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.13,
+      0.35
+     ],
+     [
+      "pop",
+      0.26,
+      0.35
+     ],
+     [
+      "pop",
+      0.39,
+      0.35
+     ],
+     [
+      "pop",
+      0.52,
+      0.35
+     ],
+     [
+      "pop",
+      0.65,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "It'd take you over 9 years to cover them all. I'll bring snacks.",
+   "say": "It'd take you over nine years to cover them all. I'll bring snacks.",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 280,
+      "m": "happy",
+      "p": "hold",
+      "s": 0.7,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 740,
+      "y": 850,
+      "s": 1.2,
+      "m": "YEAR 9",
+      "roll": true
+     },
+     {
+      "p": "fries",
+      "x": 280,
+      "y": 1010,
+      "s": 0.5,
+      "front": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "9+ YEARS",
+      "y": 535
+     }
+    ],
+    "fx": [],
+    "note": "292,201,338 seconds = 9.3 years",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Meanwhile, $10 a week is $520 a year. Every year. To me.",
+   "say": "Meanwhile, ten dollars a week is five hundred twenty dollars a year. Every year. To me.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ],
+      "y": 1150,
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "pile",
+      "x": 540,
+      "y": 1200,
+      "s": 1.05
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$520",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "A YEAR IN TICKETS",
+      "y": 610,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 12,
+      "at": 0.3
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Play for fun if you want. Just don't call it a plan.",
+   "visual": {
+    "type": "tip",
+    "title": "THE PLAN",
+    "rows": [
+     [
+      "Lottery",
+      "NO",
+      "r"
+     ],
+     [
+      "Budget",
+      "YES",
+      "g"
+     ],
+     [
+      "Savings",
+      "YES",
+      "g"
+     ]
+    ],
+    "shout": "REAL TALK!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What would you do first with the jackpot? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "FIRST THING|YOU'D BUY?",
+    "bg": "miami",
+    "gag": "float",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Buying one ticket every second would take 9 years to cover them all 🎟️ What would you do first with the jackpot? 👇 #powerball #lottery #odds #personalfinance #moneytok",
+ "sources": [
+  "Math: Powerball picks 5 of 69 numbers plus 1 of 26. C(69,5) = 11,238,513; x 26 = 292,201,338 combinations",
+  "Math: 292,201,338 seconds / 31,557,600 per year = 9.3 years; $10 x 52 weeks = $520",
+  "Not affiliated with any lottery. If gambling stops being fun, call 1-800-GAMBLER."
+ ],
+ "youtube": {
+  "title": "1 in 292 million #shorts",
+  "description": "The math behind Powerball-style jackpot odds.\n\nSources and math:\n- Math: Powerball picks 5 of 69 numbers plus 1 of 26. C(69,5) = 11,238,513; x 26 = 292,201,338 combinations\n- Math: 292,201,338 seconds / 31,557,600 per year = 9.3 years; $10 x 52 weeks = $520\n- Not affiliated with any lottery. If gambling stops being fun, call 1-800-GAMBLER.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "powerball",
+   "lottery odds",
+   "math",
+   "personal finance",
+   "money"
+  ]
+ }
+}

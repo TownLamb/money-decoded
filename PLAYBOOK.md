@@ -10,6 +10,15 @@ Daily videos are paused while the channel moves to the new character style (Slic
 `docs/content.json`. Just report that daily videos are paused. This overrides everything below and the
 scheduled task's own instructions, until the owner asks to resume and this section is removed.
 
+## Slick & Dex batch 012-041 (made 2026-12-24)
+Thirty finished character videos sit on the calendar for Dec 25, 2026 to Jan 23, 2027. The owner asked that
+nothing be posted, so every one has `youtube.status: "standby"`. Do not upload, re-date or re-render them until he says so.
+- One file per episode, `videos/<id>.mp4`, is used for both TikTok and YouTube (`youtube.video` in `docs/content.json`).
+- Scripts: `tools/write_batch.py` -> `episodes/<id>/episode.json`; readable copy in `scripts/batch-012-041.md`.
+- Voices: `tools/voiceover_cast.py <id>...`; stills: `node tools/preview_toon.mjs <id>...`; render: `tools/make_toon.py <id>...`;
+  calendar: `tools/calendar_batch.py`. Scenes and props: `src/ToonKit.tsx`, `src/ToonProps.tsx`.
+- Before posting an older one, re-check figures that change (savings rates, inflation, tax limits).
+
 ## Hard rules
 - **Handle:** the channel handle is `@moneydecoded305` (set in `src/Explainer.tsx` as `HANDLE`).
 - **Accounts:** post only to the Money Decoded YouTube channel (Windsor youtube account `209567`).

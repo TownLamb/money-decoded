@@ -1,0 +1,388 @@
+{
+ "id": "023-title-loan",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-05",
+ "title": "Nice car. *My* car.",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "1 in 5. That's how many title loan borrowers lose their car to a guy like me.",
+   "say": "one in five. That's how many title loan borrowers lose their car to a guy like me.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 740,
+      "y": 1130,
+      "s": 0.9,
+      "t": "SOLD",
+      "c": "#EF6A3B"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "1 IN 5",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "LOSE THE CAR",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "note": "CFPB, 2016: single-payment auto title loans",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Need $700 fast? Just hand me the title to your car.",
+   "say": "Need seven hundred dollars fast? Just hand me the title to your car.",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 800,
+      "m": "smirk",
+      "p": "give",
+      "flip": true,
+      "s": 0.74,
+      "look": [
+       -0.7,
+       0
+      ],
+      "hold": {
+       "p": "bill",
+       "n": 4,
+       "s": 0.6
+      }
+     },
+     {
+      "w": "dex",
+      "x": 280,
+      "m": "worried",
+      "p": "give",
+      "s": 0.7,
+      "hold": {
+       "p": "paper",
+       "s": 0.45,
+       "title": "CAR TITLE"
+      },
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "$700 CASH NOW!",
+      "y": 460,
+      "size": 100,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "I charge about 25% a month. Sounds small, doesn't it?",
+   "say": "I charge about twenty-five percent a month. Sounds small, doesn't it?",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "shrug"
+       ],
+       [
+        0.5,
+        "shh"
+       ]
+      ],
+      "s": 1.0,
+      "y": 1370
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "big",
+      "t": "25%",
+      "y": 535
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "That's $175 every month, just to borrow $700. About 300% a year!",
+   "say": "That's one hundred seventy-five dollars every month, just to borrow seven hundred dollars. About three hundred percent a year!",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "You borrow",
+      "$700"
+     ],
+     [
+      "Fee, 1 month",
+      "$175",
+      "r"
+     ],
+     [
+      "x 12 months",
+      ""
+     ]
+    ],
+    "total": "300%",
+    "sub": "APR",
+    "note": "CFPB: typical title loan about $700 at about 300% APR",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Can't pay it all back? Roll it over! Most people do.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 480,
+      "m": "worried",
+      "p": "hold",
+      "act": "run",
+      "s": 0.72,
+      "y": 1190,
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "treadmill",
+      "x": 540,
+      "y": 1200,
+      "s": 1.1,
+      "t": "+$175"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "AGAIN! AGAIN! AGAIN!",
+      "y": 440,
+      "size": 84,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "note": "CFPB: more than 4 in 5 loans aren't repaid in a single payment",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "And if I miss a payment?",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "worried",
+      "p": "shrug",
+      "s": 1.0,
+      "y": 1370
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "AND IF I MISS?",
+      "y": 441,
+      "size": 96
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Beep beep! Nice car. I mean, my nice car!",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 180,
+      "m": "shock",
+      "p": "up",
+      "s": 0.62,
+      "look": [
+       0.8,
+       0
+      ]
+     },
+     {
+      "w": "slick",
+      "x": 880,
+      "m": "evil",
+      "p": "up",
+      "s": 0.5,
+      "y": 1000,
+      "to": [
+       1400,
+       1000
+      ],
+      "t": [
+       0.5,
+       1
+      ],
+      "lin": true
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 420,
+      "y": 1120,
+      "s": 0.8,
+      "to": [
+       900,
+       1090
+      ],
+      "t": [
+       0.5,
+       1
+      ],
+      "lin": true,
+      "c": "#EF6A3B"
+     },
+     {
+      "p": "tow",
+      "x": 800,
+      "y": 1130,
+      "s": 0.85,
+      "to": [
+       1290,
+       1130
+      ],
+      "t": [
+       0.5,
+       1
+      ],
+      "lin": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "BEEP BEEP!",
+      "y": 465,
+      "size": 120,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "beep",
+      0.02,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Ask a credit union, or ask for a payment plan first. Would you risk your car for $700? Follow for more!",
+   "say": "Ask a credit union, or ask for a payment plan first. Would you risk your car for seven hundred dollars? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "RISK YOUR CAR|FOR $700?",
+    "bg": "street",
+    "gag": "cry",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Borrow $700. Lose the car. 🚗💨 Would you risk it? 👇 #titleloan #debt #carloan #personalfinance #moneytok",
+ "sources": [
+  "CFPB (May 2016): one in five single-payment auto title loan borrowers have their vehicle seized; typical loan about $700 at about 300% APR; more than four in five loans are not repaid in a single payment. Loans studied were from 2010-2013. https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-one-five-auto-title-loan-borrowers-have-vehicle-seized-failing-repay-debt/",
+  "Math: 300% / 12 = 25% a month; 25% x $700 = $175"
+ ],
+ "youtube": {
+  "title": "Nice car. My car. (title loans) #shorts",
+  "description": "How auto title loans work and what they cost.\n\nSources and math:\n- CFPB (May 2016): one in five single-payment auto title loan borrowers have their vehicle seized; typical loan about $700 at about 300% APR; more than four in five loans are not repaid in a single payment. Loans studied were from 2010-2013. https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-one-five-auto-title-loan-borrowers-have-vehicle-seized-failing-repay-debt/\n- Math: 300% / 12 = 25% a month; 25% x $700 = $175\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "title loan",
+   "auto title loan",
+   "debt",
+   "APR",
+   "personal finance"
+  ]
+ }
+}

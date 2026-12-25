@@ -33,7 +33,8 @@ export const pop = (f: number, s: number, len = 12) => interpolate(f, [s, s + le
 export const ramp = (f: number, a: number, b: number) => interpolate(f, [a, Math.max(a + 1, b)], [0, 1], { ...clamp, easing: ease });
 export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
-type Ctx = { frames: number; platform: PlatformName; voiceStart: number; mouth: number[]; who?: Who };
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Ctx = { frames: number; platform: PlatformName; voiceStart: number; mouth: number[]; who?: Who; visual?: { type: string; [k: string]: any } };
 const SceneCtx = React.createContext<Ctx>({ frames: 90, platform: "tiktok", voiceStart: 0, mouth: [] });
 export const useScene = () => React.useContext(SceneCtx);
 const useTalk = (who: Who) => {
@@ -44,14 +45,14 @@ const useTalk = (who: Who) => {
 };
 
 /* ================= character rig ================= */
-type Mood = "neutral" | "worried" | "shock" | "happy" | "evil" | "smirk" | "angry";
+export type Mood = "neutral" | "worried" | "shock" | "happy" | "evil" | "smirk" | "angry";
 export type Arm = { sh: number; el: number };
-type Hold = (x: number, y: number, ang: number) => React.ReactNode;
+export type Hold = (x: number, y: number, ang: number) => React.ReactNode;
 type CharProps = {
   id: string; who: Who; x: number; y?: number; s?: number; mood: Mood; look?: [number, number];
   armL?: Arm; armR?: Arm; flip?: boolean; lean?: number; bob?: number; sweat?: boolean;
   holdL?: Hold; holdR?: Hold; lid?: number;
-  outfit?: "santa" | "sweater" | "gran"; sq?: number; tilt?: number; hat?: boolean;
+  outfit?: "santa" | "sweater" | "gran"; sq?: number; tilt?: number; hat?: boolean; walk?: number;
 };
 export const DEG = Math.PI / 180;
 const limb = (side: -1 | 1, a: Arm, sx: number, sy: number, l1: number, l2: number) => {
@@ -130,7 +131,7 @@ const Mouth: React.FC<{ mood: Mood; talk: number; slick: boolean }> = ({ mood, t
   return <>{shapes[mood]}</>;
 };
 
-export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood, look = [0, 0], armL = { sh: 10, el: 6 }, armR = { sh: 10, el: 6 }, flip, lean = 0, bob = 1, sweat, holdL, holdR, lid = 0, outfit, sq = 0, tilt = 0, hat = true }) => {
+export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood, look = [0, 0], armL = { sh: 10, el: 6 }, armR = { sh: 10, el: 6 }, flip, lean = 0, bob = 1, sweat, holdL, holdR, lid = 0, outfit, sq = 0, tilt = 0, hat = true, walk = 0 }) => {
   const f = useCurrentFrame();
   const talk = useTalk(who);
   const slick = who === "slick";
@@ -165,7 +166,7 @@ export const Char: React.FC<CharProps> = ({ id, who, x, y = GROUND, s = 1, mood,
       <g transform={`rotate(${lean} 0 0)`}>
         {/* legs */}
         {[-1, 1].map((sd) => (
-          <g key={sd}>
+          <g key={sd} transform={walk ? `rotate(${Math.sin(f * walk + (sd > 0 ? Math.PI : 0)) * 24} ${sd * 34} ${hip})` : undefined}>
             <path d={`M${sd * 34} ${hip} L${sd * 42} -16`} stroke={INK} strokeWidth={52} strokeLinecap="round" />
             <path d={`M${sd * 34} ${hip} L${sd * 42} -16`} stroke={pants} strokeWidth={36} strokeLinecap="round" />
             {slick ? (
@@ -395,7 +396,7 @@ const Defs: React.FC = () => (
 );
 
 /* ================= environments ================= */
-const Lobby: React.FC<{ tint?: string; vaultSpin?: number }> = ({ tint = "#2B1250", vaultSpin = 0 }) => {
+export const Lobby: React.FC<{ tint?: string; vaultSpin?: number; sign?: boolean }> = ({ tint = "#2B1250", vaultSpin = 0, sign = true }) => {
   const f = useCurrentFrame();
   return (
     <g>
@@ -432,40 +433,40 @@ const Lobby: React.FC<{ tint?: string; vaultSpin?: number }> = ({ tint = "#2B125
       {[30, 90, 180, 320].map((d) => <line key={d} x1={0} y1={GROUND + d} x2={W} y2={GROUND + d} stroke="#7B5BAE" strokeWidth={3} opacity={0.5} />)}
       <line x1={0} y1={GROUND} x2={W} y2={GROUND} stroke={INK} strokeWidth={8} />
       {/* sign */}
-      <g transform="translate(540 370)">
+      {sign && <g transform="translate(540 370)">
         <rect x={-300} y={-40} width={600} height={80} rx={12} fill="#1A0B30" stroke={GOLD} strokeWidth={6} />
         <T x={0} y={18} size={46} color={GOLD} ls={6}>SLICK SAVINGS &amp; LOAN</T>
-      </g>
+      </g>}
     </g>
   );
 };
 
-const Spotlight: React.FC<{ x: number; w?: number; op?: number }> = ({ x, w = 340, op = 1 }) => (
+export const Spotlight: React.FC<{ x: number; w?: number; op?: number }> = ({ x, w = 340, op = 1 }) => (
   <g opacity={op}>
     <path d={`M${x - 60} 300 L${x + 60} 300 L${x + w} ${GROUND + 40} L${x - w} ${GROUND + 40} Z`} fill="url(#spot)" />
     <ellipse cx={x} cy={GROUND + 10} rx={w} ry={46} fill="#FFF3C4" opacity={0.22} />
   </g>
 );
 
-const Shop: React.FC = () => (
+export const Shop: React.FC<{ menu?: boolean }> = ({ menu = true }) => (
   <g>
     <defs><linearGradient id="shopw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#FF9F43" /><stop offset="1" stopColor="#FF6B3D" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#shopw)" />
     {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={i * 96} y={0} width={48} height={H} fill="#fff" opacity={0.06} />)}
-    <g transform="translate(540 470)">
+    {menu && <g transform="translate(540 470)">
       <rect x={-380} y={-130} width={760} height={260} rx={18} fill="#2B2B2B" stroke={INK} strokeWidth={10} />
       <T x={0} y={-72} size={46} color={GOLD} ls={4}>★ MENU ★</T>
       {[["BURGER COMBO", "$13.50"], ["LARGE FRIES", "$5.25"], ["SHAKE", "$5.25"]].map(([a, b], i) => (
         <g key={a}><T x={-330} y={-14 + i * 50} size={36} color="#fff" anchor="start" font="ProInter" weight={800}>{a}</T><T x={330} y={-14 + i * 50} size={38} color={GOLD} anchor="end">{b}</T></g>
       ))}
-    </g>
+    </g>}
     <rect x={0} y={1040} width={W} height={H - 1040} fill="#8A4B2A" />
     <rect x={0} y={1040} width={W} height={34} fill="#B8693D" stroke={INK} strokeWidth={8} />
     {Array.from({ length: 8 }).map((_, i) => <line key={i} x1={i * 150} y1={1074} x2={i * 150 + 40} y2={H} stroke="#6E3A1F" strokeWidth={6} />)}
   </g>
 );
 
-const Terminal: React.FC<{ x: number; y: number; s?: number; children: React.ReactNode }> = ({ x, y, s = 1, children }) => (
+export const Terminal: React.FC<{ x: number; y: number; s?: number; children: React.ReactNode }> = ({ x, y, s = 1, children }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M-150 -230 Q-150 -260 -120 -260 L120 -260 Q150 -260 150 -230 L160 210 Q160 240 130 240 L-130 240 Q-160 240 -160 210 Z" fill="#30343F" stroke={INK} strokeWidth={10} />
     <rect x={-118} y={-224} width={236} height={180} rx={12} fill="#CFF5E3" stroke={INK} strokeWidth={6} />
@@ -483,7 +484,7 @@ export const Phone: React.FC<{ x: number; y: number; s?: number; r?: number; chi
   </g>
 );
 
-const Chalkboard: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Chalkboard: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <g>
     <rect width={W} height={H} fill="#3A2A1C" />
     {Array.from({ length: 30 }).map((_, i) => <rect key={i} x={0} y={i * 64} width={W} height={2} fill="#000" opacity={0.15} />)}
@@ -502,7 +503,7 @@ export const Chalk: React.FC<{ x: number; y: number; size: number; text: string;
   return <T x={x} y={y} size={size} color={color} anchor={anchor} op={0.95}>{text.slice(0, n)}</T>;
 };
 
-const Sunset: React.FC = () => {
+export const Sunset: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <g>
@@ -803,7 +804,7 @@ const Captions: React.FC<{ text: string; who?: Who; mouth: number[] }> = ({ text
   starts.forEach((s, i) => { if (f >= s) cur = i; });
   const chunk = Math.floor(cur / 3) * 3;
   const hi = who === "dex" ? MINT : GOLD;
-  const size = Math.min(102, 2150 / words.slice(chunk, chunk + 3).join(" ").length); // keep three long words on one line
+  const size = Math.min(102, 1950 / words.slice(chunk, chunk + 3).join(" ").length); // keep three long words on one line
   return (
     <div style={{ position: "absolute", top: 1318, left: 40, right: 40, height: 200, display: "flex", justifyContent: "center", alignItems: "center", flexWrap: "wrap", gap: "0 24px" }}>
       {words.slice(chunk, chunk + 3).map((wd, j) => {
@@ -857,10 +858,10 @@ export const ToonPro: React.FC<ProProps> = ({ platform, episode, durations, mout
         return (
           <Sequence key={s.id} name={s.id} from={starts[i]} durationInFrames={frames[i]}>
             <Sequence from={vStart} layout="none"><Audio src={staticFile(`${base}/vo/${s.id}.wav`)} /></Sequence>
-            {(SFX[s.visual.type] ?? []).map(([name, at, vol], k) => (
+            {((s.visual.sfx as [string, number, number][] | undefined) ?? SFX[s.visual.type] ?? []).map(([name, at, vol], k) => (
               <Sequence key={k} from={Math.round(at * frames[i])} durationInFrames={30} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={vol} /></Sequence>
             ))}
-            <SceneCtx.Provider value={{ frames: frames[i], platform, voiceStart: vStart, mouth: m, who: s.who }}>
+            <SceneCtx.Provider value={{ frames: frames[i], platform, voiceStart: vStart, mouth: m, who: s.who, visual: s.visual }}>
               <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute", inset: 0 }}>
                 <Defs />
                 <V />

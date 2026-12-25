@@ -1,0 +1,399 @@
+{
+ "id": "035-loss-math",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-17",
+ "title": "Lose half, gain half. *Even?*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "100%. That's the gain you need after I take just half.",
+   "say": "one hundred percent. That's the gain you need after I take just half.",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 310,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "shrinkbill",
+      "x": 770,
+      "y": 920,
+      "s": 0.75,
+      "t": "HALF"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "100%",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "JUST TO GET BACK TO EVEN",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "You start with $1,000. I drop it 50%. Now you've got $500.",
+   "say": "You start with one thousand dollars. I drop it fifty percent. Now you've got five hundred dollars.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 300,
+      "m": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        0.5,
+        "shock"
+       ]
+      ],
+      "p": "hold",
+      "s": 0.72
+     },
+     {
+      "w": "slick",
+      "x": 860,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.6
+     }
+    ],
+    "items": [
+     {
+      "p": "balloon",
+      "x": 560,
+      "y": 780,
+      "s": 0.9,
+      "t": "$1,000",
+      "out": 0.5
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "$500",
+      "y": 640,
+      "size": 170,
+      "at": 0.52,
+      "c": "#EF3B4A"
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 560,
+      "y": 780,
+      "at": 0.5
+     }
+    ],
+    "punch": [
+     0.5
+    ],
+    "tint": "#5A0F2E",
+    "sfx": [
+     [
+      "coins",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "So it goes up 50%! We're even, right?",
+   "say": "So it goes up fifty percent! We're even, right?",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "happy",
+      "p": "shrug",
+      "s": 0.95,
+      "y": 1330
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "EVEN...",
+      "y": 445,
+      "size": 100,
+      "out": 0.6
+     },
+     {
+      "k": "big",
+      "t": "RIGHT?",
+      "y": 560,
+      "at": 0.6
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "ching",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "dex",
+   "text": "Right?",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "worried",
+      "p": "shrug",
+      "s": 1.1,
+      "y": 1430
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "...RIGHT?",
+      "y": 455,
+      "size": 110
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Wrong! 50% of $500 is only $250. You're at $750!",
+   "say": "Wrong! fifty percent of five hundred dollars is only two hundred fifty dollars. You're at seven hundred fifty dollars!",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "After the drop",
+      "$500",
+      "r"
+     ],
+     [
+      "Up 50%",
+      "+$250",
+      "g"
+     ]
+    ],
+    "total": "$750",
+    "sub": "NOT $1,000",
+    "m": "evil",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Lose 10%, you need 11%. Lose 20%, you need 25%. Lose 50%, you need 100%!",
+   "say": "Lose ten percent, you need eleven percent. Lose twenty percent, you need twenty-five percent. Lose fifty percent, you need one hundred percent!",
+   "visual": {
+    "type": "bars",
+    "bg": "lobby",
+    "bars": [
+     {
+      "l": "LOSE 10%",
+      "t": "+11%",
+      "h": 90,
+      "c": "#1FBF75",
+      "at": 0.05
+     },
+     {
+      "l": "LOSE 20%",
+      "t": "+25%",
+      "h": 170,
+      "c": "#FFC93C",
+      "at": 0.33
+     },
+     {
+      "l": "LOSE 50%",
+      "t": "+100%",
+      "h": 480,
+      "c": "#EF3B4A",
+      "at": 0.62
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 930,
+      "m": "evil",
+      "p": "up",
+      "s": 0.5
+     }
+    ],
+    "tx": [],
+    "cx": 400,
+    "note": "Gain needed to break even (11.1% rounded)",
+    "sfx": [
+     [
+      "pop",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      0.33,
+      0.4
+     ],
+     [
+      "pop",
+      0.62,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "The deeper the hole, the steeper the climb.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "happy",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ],
+      "y": 1100,
+      "s": 0.75
+     }
+    ],
+    "items": [
+     {
+      "p": "shovel",
+      "x": 830,
+      "y": 1080,
+      "s": 0.9
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "DEEPER HOLE,",
+      "y": 440,
+      "size": 90
+     },
+     {
+      "k": "t",
+      "t": "STEEPER CLIMB",
+      "y": 540,
+      "size": 90,
+      "c": "#FFC93C",
+      "at": 0.45
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.45,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Did you get it right? Be honest! Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DID YOU GET|IT RIGHT?",
+    "bg": "show",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Lose 50%, gain 50%... are you even? 🤔 Be honest, did you get it right? 👇 #investing #math #stockmarket #personalfinance #financetok",
+ "sources": [
+  "Math: gain needed = loss / (1 - loss). 10% -> 11.1%, 20% -> 25%, 50% -> 100%. $1,000 -> $500 -> $750."
+ ],
+ "youtube": {
+  "title": "Lose half, gain half. Even? #shorts",
+  "description": "Why losses need bigger gains to break even.\n\nSources and math:\n- Math: gain needed = loss / (1 - loss). 10% -> 11.1%, 20% -> 25%, 50% -> 100%. $1,000 -> $500 -> $750.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "investing math",
+   "percentages",
+   "stock market basics",
+   "personal finance",
+   "money math"
+  ]
+ }
+}

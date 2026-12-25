@@ -1,0 +1,373 @@
+{
+ "id": "027-mortgage-interest",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-09",
+ "title": "Welcome to *my* house",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$1,625. That's my cut of your first house payment. You keep $271.",
+   "say": "one thousand six hundred twenty-five dollars. That's my cut of your first house payment. You keep two hundred seventy-one dollars.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "house",
+      "x": 780,
+      "y": 1070,
+      "s": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$1,625",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "INTEREST, MONTH ONE",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Welcome home! Well, welcome to my home. You're visiting.",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 770,
+      "m": "happy",
+      "p": "shrug",
+      "s": 0.76,
+      "look": [
+       -0.5,
+       0
+      ]
+     },
+     {
+      "w": "dex",
+      "x": 280,
+      "m": "neutral",
+      "p": "hold",
+      "s": 0.7,
+      "look": [
+       0.6,
+       0
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "MI CASA!",
+      "x": 760,
+      "y": 450,
+      "size": 100,
+      "tail": 10
+     }
+    ],
+    "fx": [],
+    "a": "#6A5BC0",
+    "b": "#C9B8FF",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Borrow $300,000 at 6.5% for 30 years. You pay $1,896 a month.",
+   "say": "Borrow three hundred thousand dollars at six point five percent for thirty years. You pay one thousand eight hundred ninety-six dollars a month.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Loan",
+      "$300,000"
+     ],
+     [
+      "Rate",
+      "6.5%"
+     ],
+     [
+      "Years",
+      "30"
+     ]
+    ],
+    "total": "$1,896",
+    "sub": "A MONTH",
+    "note": "Example loan. Principal and interest only",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Month one, $1,625 goes to interest. Only $271 pays down the house.",
+   "say": "Month one, one thousand six hundred twenty-five dollars goes to interest. Only two hundred seventy-one dollars pays down the house.",
+   "visual": {
+    "type": "bars",
+    "bg": "lobby",
+    "bars": [
+     {
+      "l": "INTEREST",
+      "t": "$1,625",
+      "h": 480,
+      "c": "#EF3B4A",
+      "at": 0.12
+     },
+     {
+      "l": "THE HOUSE",
+      "t": "$271",
+      "h": 80,
+      "c": "#1FBF75",
+      "at": 0.55
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "evil",
+      "p": "rub",
+      "s": 0.6
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "tint": "#5A0F2E",
+    "sfx": [
+     [
+      "pop",
+      0.12,
+      0.4
+     ],
+     [
+      "pop",
+      0.55,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "By the end you've paid about $383,000 in interest. More than the loan!",
+   "say": "By the end you've paid about three hundred eighty-three thousand dollars in interest. More than the loan!",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "happy",
+      "p": "up",
+      "y": 1130,
+      "s": 0.6,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "pile",
+      "x": 540,
+      "y": 1200,
+      "s": 1.1,
+      "n": 30
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$383,000",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "IN INTEREST",
+      "y": 610,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 14
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "And if I pay an extra $100 a month?",
+   "say": "And if I pay an extra one hundred dollars a month?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "happy",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.4,
+        "right"
+       ]
+      ],
+      "look": [
+       0.6,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "jar",
+      "x": 780,
+      "y": 950,
+      "s": 1,
+      "fill": 0.5,
+      "t": "+$100",
+      "sub": "A MONTH"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "You'd save about $61,000 and finish 4 years early. Why are you like this?",
+   "say": "You'd save about sixty-one thousand dollars and finish four years early. Why are you like this?",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "worried",
+      "p": "cheeks",
+      "s": 0.78,
+      "sweat": true,
+      "act": "shake"
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 790,
+      "y": 900,
+      "s": 1.05,
+      "t": "-4",
+      "m": "YEARS"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$61,000",
+      "y": 535,
+      "fill": "url(#greeng)",
+      "side": "#0A4A2C"
+     },
+     {
+      "k": "sub",
+      "t": "SAVED",
+      "y": 600,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "note": "Extra $100 every month from month one",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Rent or own right now? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "RENT OR OWN|RIGHT NOW?",
+    "bg": "street",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "First house payment: $1,625 for him, $271 for you 🏠 Rent or own right now? 👇 #mortgage #homebuying #interest #personalfinance #financetok",
+ "sources": [
+  "Math, example loan: $300,000, 6.5% fixed, 30 years = $1,896.20 a month. Month 1 interest = $300,000 x 6.5% / 12 = $1,625.00; principal $271.20. Total interest $382,633.",
+  "Math: an extra $100 every month ends the loan in 312 months (4 years early) with $321,638 of interest, about $61,000 less. Taxes, insurance and fees not included."
+ ],
+ "youtube": {
+  "title": "Welcome to MY house (how mortgages work) #shorts",
+  "description": "Where your first mortgage payments really go.\n\nSources and math:\n- Math, example loan: $300,000, 6.5% fixed, 30 years = $1,896.20 a month. Month 1 interest = $300,000 x 6.5% / 12 = $1,625.00; principal $271.20. Total interest $382,633.\n- Math: an extra $100 every month ends the loan in 312 months (4 years early) with $321,638 of interest, about $61,000 less. Taxes, insurance and fees not included.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "mortgage",
+   "home buying",
+   "amortization",
+   "interest",
+   "personal finance"
+  ]
+ }
+}

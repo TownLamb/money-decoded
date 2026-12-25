@@ -1,0 +1,345 @@
+{
+ "id": "026-fund-fees",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-08",
+ "title": "The *1%* that bought my boat",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$30,000. I took it 1% at a time, and you said thank you.",
+   "say": "thirty thousand dollars. I took it one percent at a time, and you said thank you.",
+   "visual": {
+    "type": "kit",
+    "bg": "miami",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ],
+      "y": 1040,
+      "s": 0.48
+     }
+    ],
+    "items": [
+     {
+      "p": "boat",
+      "x": 540,
+      "y": 1130,
+      "s": 1.3
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$30,000",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "LOST TO A SMALL FEE",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "It's just 1% a year. One tiny percent. Who cares?",
+   "say": "It's just one percent a year. One tiny percent. Who cares?",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "smirk",
+      "p": "give",
+      "hold": {
+       "p": "coin",
+       "t": "1%",
+       "s": 0.5
+      }
+     }
+    ],
+    "items": [
+     {
+      "p": "paper",
+      "x": 780,
+      "y": 880,
+      "s": 1,
+      "title": "FINE PRINT"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Say $100,000 grows 4% a year for 20 years.",
+   "say": "Say one hundred thousand dollars grows four percent a year for twenty years.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 290,
+      "m": "happy",
+      "p": "right",
+      "s": 0.7,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "jar",
+      "x": 760,
+      "y": 920,
+      "s": 1.2,
+      "fill": 0.95,
+      "t": "$100,000",
+      "sub": "4% A YEAR · 20 YEARS"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "note": "SEC example. Hypothetical, not a prediction",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "With a 0.25% fee, you'd end up with about $208,000. With my 1% fee, about $179,000.",
+   "say": "With a zero point two five percent fee, you'd end up with about two hundred eight thousand dollars. With my one percent fee, about one hundred seventy-nine thousand dollars.",
+   "visual": {
+    "type": "bars",
+    "bg": "office",
+    "bars": [
+     {
+      "l": "0.25% FEE",
+      "t": "$208,000",
+      "h": 480,
+      "c": "#1FBF75",
+      "at": 0.12
+     },
+     {
+      "l": "1% FEE",
+      "t": "$179,000",
+      "h": 413,
+      "c": "#EF3B4A",
+      "at": 0.6
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "smirk",
+      "p": "hips",
+      "s": 0.55
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "SEC Office of Investor Education, investor.gov",
+    "sfx": [
+     [
+      "pop",
+      0.12,
+      0.4
+     ],
+     [
+      "pop",
+      0.6,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "That's almost $30,000! From a tiny fee?",
+   "say": "That's almost thirty thousand dollars! From a tiny fee?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "shock",
+      "p": "cheeks",
+      "s": 1.05,
+      "y": 1390
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "$29,000?!",
+      "y": 475,
+      "size": 130,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Oh look! A distraction!",
+   "visual": {
+    "type": "kit",
+    "bg": "miami",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "happy",
+      "p": "right",
+      "s": 0.75,
+      "to": [
+       1400
+      ],
+      "t": [
+       0.55,
+       1
+      ],
+      "lin": true,
+      "stride": true
+     }
+    ],
+    "items": [
+     {
+      "p": "plane",
+      "x": 780,
+      "y": 560,
+      "s": 0.7,
+      "to": [
+       200,
+       470
+      ],
+      "t": [
+       0,
+       1
+      ],
+      "lin": true
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Look up the expense ratio on your funds. It's listed right on the fund's page.",
+   "visual": {
+    "type": "tip",
+    "title": "CHECK IT",
+    "rows": [
+     [
+      "Expense ratio",
+      "?%",
+      ""
+     ],
+     [
+      "Advisor fee",
+      "?%",
+      ""
+     ],
+     [
+      "Both count",
+      "!",
+      "r"
+     ]
+    ],
+    "shout": "GOTCHA!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Do you know what you pay? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DO YOU KNOW|WHAT YOU PAY?",
+    "bg": "miami",
+    "gag": "float",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "A 1% fee doesn't sound like much. Then he bought a boat 🛥️ Do you know what your funds charge? 👇 #investing #fees #retirement #personalfinance #financetok",
+ "sources": [
+  "SEC Investor Bulletin, 'How Fees and Expenses Affect Your Investment Portfolio': $100,000 growing 4% a year for 20 years is about $208,000 with a 0.25% annual fee and about $179,000 with a 1% fee, a gap of nearly $30,000. Hypothetical. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated"
+ ],
+ "youtube": {
+  "title": "The 1% fee that bought his boat #shorts",
+  "description": "How small ongoing investment fees add up, using the SEC's own example.\n\nSources and math:\n- SEC Investor Bulletin, 'How Fees and Expenses Affect Your Investment Portfolio': $100,000 growing 4% a year for 20 years is about $208,000 with a 0.25% annual fee and about $179,000 with a 1% fee, a gap of nearly $30,000. Hypothetical. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "investment fees",
+   "expense ratio",
+   "investing basics",
+   "retirement",
+   "personal finance"
+  ]
+ }
+}

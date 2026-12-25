@@ -1,0 +1,358 @@
+{
+ "id": "015-inflation",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-28",
+ "title": "The thief who never *breaks in*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$37. I sneak that onto every $1,000 of stuff you buy.",
+   "say": "thirty-seven dollars. I sneak that onto every one thousand dollars of stuff you buy.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 340,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "shh"
+       ],
+       [
+        0.5,
+        "rub"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "sack",
+      "x": 780,
+      "y": 1100,
+      "s": 1,
+      "t": "$37"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "+$37",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "ON EVERY $1,000 YOU SPEND",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "My name? Inflation. I don't break in. I just move the price tags.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.45,
+        "right"
+       ]
+      ],
+      "look": [
+       0.8,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 760,
+      "y": 780,
+      "s": 1,
+      "t": "$1,000",
+      "out": 0.55
+     },
+     {
+      "p": "tag",
+      "x": 760,
+      "y": 780,
+      "s": 1.12,
+      "t": "$1,037",
+      "c": "#FFD0D5",
+      "c2": "#EF3B4A",
+      "at": 0.55,
+      "wob": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "HI, I'M INFLATION",
+      "x": 420,
+      "y": 440,
+      "size": 64,
+      "tail": -40
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Prices rose 3.7% in the last year. So a $1,000 shopping list now costs $1,037.",
+   "say": "Prices rose three point seven percent in the last year. So a one thousand dollars shopping list now costs one thousand thirty-seven dollars.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Last year's list",
+      "$1,000"
+     ],
+     [
+      "Prices rose",
+      "3.7%",
+      "r"
+     ]
+    ],
+    "total": "$1,037",
+    "sub": "SAME LIST TODAY",
+    "note": "BLS Consumer Price Index, 12 months to Nov 2026",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "And the cash under your mattress? Still says $1,000. It just buys less. Shrink, shrink, shrink!",
+   "say": "And the cash under your mattress? Still says one thousand dollars. It just buys less. Shrink, shrink, shrink!",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 230,
+      "m": "happy",
+      "p": "up",
+      "s": 0.6,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "shrinkbill",
+      "x": 660,
+      "y": 720,
+      "s": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "SAME NUMBER, LESS STUFF",
+      "y": 440,
+      "size": 70
+     }
+    ],
+    "fx": [],
+    "a": "#33407A",
+    "b": "#7C8BD0",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "So my savings has to earn more than prices rise, just to keep up?",
+   "visual": {
+    "type": "kit",
+    "bg": "gym",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 480,
+      "m": "worried",
+      "p": "hold",
+      "act": "run",
+      "s": 0.72,
+      "y": 1190,
+      "look": [
+       0.6,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "treadmill",
+      "x": 540,
+      "y": 1200,
+      "s": 1.1,
+      "t": "3.7%"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "RUNNING TO STAND STILL",
+      "y": 440,
+      "size": 70
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Who taught this kid subtraction?",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "angry",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.4,
+        "shrug"
+       ]
+      ],
+      "s": 1.15,
+      "y": 1490
+     }
+    ],
+    "items": [],
+    "tx": [],
+    "fx": [],
+    "tint": "#5A0F2E",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Compare your savings rate to inflation. If it's lower, your money buys less every year.",
+   "visual": {
+    "type": "tip",
+    "title": "THE CHECK",
+    "rows": [
+     [
+      "Savings rate",
+      "?%",
+      ""
+     ],
+     [
+      "Inflation",
+      "3.7%",
+      "r"
+     ],
+     [
+      "Winner?",
+      "?",
+      ""
+     ]
+    ],
+    "shout": "TRY THIS!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What price jump shocked you most? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WHAT PRICE|SHOCKED YOU?",
+    "bg": "mall",
+    "gag": "float",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "He adds $37 to every $1,000 you spend, and never breaks a window 🥷 What price jump shocked you most? 👇 #inflation #costofliving #personalfinance #moneytok #financetok",
+ "sources": [
+  "U.S. Bureau of Labor Statistics, CPI for November 2026 (released Dec 10, 2026): all items up 3.7% over 12 months. https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+  "Math: $1,000 x 1.037 = $1,037. This is an average; your own prices differ."
+ ],
+ "youtube": {
+  "title": "The thief who never breaks in #shorts",
+  "description": "How inflation shrinks what your money buys.\n\nSources and math:\n- U.S. Bureau of Labor Statistics, CPI for November 2026 (released Dec 10, 2026): all items up 3.7% over 12 months. https://www.bls.gov/news.release/archives/cpi_12102026.htm\n- Math: $1,000 x 1.037 = $1,037. This is an average; your own prices differ.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "inflation",
+   "cost of living",
+   "savings",
+   "personal finance",
+   "CPI"
+  ]
+ }
+}

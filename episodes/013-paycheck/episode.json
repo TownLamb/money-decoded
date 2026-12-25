@@ -1,0 +1,456 @@
+{
+ "id": "013-paycheck",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-26",
+ "title": "Who ate your *paycheck?*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$76.50. It vanishes from every $1,000 you earn, and I love watching your face.",
+   "say": "seventy-six dollars and fifty cents. It vanishes from every one thousand dollars you earn, and I love watching your face.",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 720,
+      "y": 960,
+      "s": 0.78,
+      "bites": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$76.50",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "GONE FROM EVERY $1,000",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": [
+     [
+      "splat",
+      0.3,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Payday! You were expecting a thousand bucks. How cute.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        0.6,
+        "worried"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.6,
+        "cheeks"
+       ]
+      ],
+      "act": "hop"
+     },
+     {
+      "w": "slick",
+      "x": 850,
+      "m": "smirk",
+      "p": "hips",
+      "s": 0.66,
+      "look": [
+       -0.8,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 540,
+      "y": 600,
+      "s": 0.75,
+      "bob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "First bite, Social Security, 6.2%. Second bite, Medicare, 1.45%.",
+   "say": "First bite, Social Security, six point two percent. Second bite, Medicare, one point four five percent.",
+   "visual": {
+    "type": "kit",
+    "bg": "kitchen",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 250,
+      "m": "happy",
+      "p": "rub",
+      "s": 0.7,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 690,
+      "y": 860,
+      "s": 0.95,
+      "bites": 2,
+      "wob": 0.4
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "SOCIAL SECURITY 6.2%",
+      "y": 430,
+      "at": 0.18
+     },
+     {
+      "k": "pill",
+      "t": "MEDICARE 1.45%",
+      "y": 550,
+      "at": 0.6,
+      "bg": "#5B2C93"
+     }
+    ],
+    "fx": [],
+    "note": "Employee share · Social Security applies up to $184,500 in 2026",
+    "sfx": [
+     [
+      "pop",
+      0.18,
+      0.35
+     ],
+     [
+      "splat",
+      0.3,
+      0.25
+     ],
+     [
+      "pop",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Then federal income tax. Maybe state tax. Maybe health insurance. Chomp, chomp, chomp!",
+   "visual": {
+    "type": "kit",
+    "bg": "kitchen",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": "up",
+      "s": 0.8,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 540,
+      "y": 1010,
+      "s": 0.8,
+      "bites": 5,
+      "front": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "FEDERAL TAX",
+      "y": 420,
+      "x": 300,
+      "at": 0.08,
+      "r": -4
+     },
+     {
+      "k": "pill",
+      "t": "STATE TAX",
+      "y": 420,
+      "x": 790,
+      "at": 0.3,
+      "bg": "#3D7BE0",
+      "r": 3
+     },
+     {
+      "k": "pill",
+      "t": "INSURANCE",
+      "y": 540,
+      "x": 540,
+      "at": 0.52,
+      "bg": "#1FBF75"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.08,
+      0.35
+     ],
+     [
+      "splat",
+      0.3,
+      0.25
+     ],
+     [
+      "pop",
+      0.52,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "Who invited all these people to my paycheck?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "angry",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.4,
+        "shrug"
+       ]
+      ],
+      "s": 0.85
+     },
+     {
+      "w": "slick",
+      "x": 60,
+      "m": "smirk",
+      "p": "hat",
+      "s": 0.5,
+      "y": 1300,
+      "look": [
+       0.8,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 540,
+      "y": 520,
+      "s": 0.7,
+      "t": "???",
+      "bites": 4
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "a": "#F28C5E",
+    "b": "#FFD3A8",
+    "sfx": [
+     [
+      "splat",
+      0.3,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Here's the secret. Your boss pays another 7.65% on top, and most people never notice.",
+   "say": "Here's the secret. Your boss pays another seven point six five percent on top, and most people never notice.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Your share",
+      "7.65%",
+      "r"
+     ],
+     [
+      "Boss's share",
+      "7.65%",
+      "g"
+     ],
+     [
+      "Per $1,000",
+      "$76.50 x 2"
+     ]
+    ],
+    "total": "$153",
+    "sub": "PAYROLL TAX PER $1,000",
+    "note": "IRS Topic 751 / SSA payroll tax rates",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "So read your pay stub. Every line has a name, and mistakes happen.",
+   "visual": {
+    "type": "tip",
+    "title": "PAY STUB",
+    "rows": [
+     [
+      "Gross pay",
+      "✓",
+      "g"
+     ],
+     [
+      "Taxes",
+      "✓",
+      "g"
+     ],
+     [
+      "Benefits",
+      "✓",
+      "g"
+     ],
+     [
+      "Take-home",
+      "✓",
+      "g"
+     ]
+    ],
+    "shout": "HEY!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ],
+     [
+      "pop",
+      0.57,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What takes the biggest bite out of your check? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WHAT TAKES YOUR|BIGGEST BITE?",
+    "bg": "miami",
+    "gag": "sneak",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "$76.50 of every $1,000 is gone before you see it 🧾 What takes the biggest bite out of your check? 👇 #paycheck #taxes #fica #personalfinance #moneytok",
+ "sources": [
+  "IRS Topic no. 751: Social Security 6.2% and Medicare 1.45%, paid by the employee and matched by the employer. https://www.irs.gov/taxtopics/tc751",
+  "SSA: Social Security tax applies up to $184,500 of wages in 2026 and $192,300 in 2027. https://www.ssa.gov/oact/cola/cbb.html",
+  "Math: $1,000 x 7.65% = $76.50; x 2 = $153"
+ ],
+ "youtube": {
+  "title": "Who ate your paycheck? #shorts",
+  "description": "Where your paycheck goes before you get it.\n\nSources and math:\n- IRS Topic no. 751: Social Security 6.2% and Medicare 1.45%, paid by the employee and matched by the employer. https://www.irs.gov/taxtopics/tc751\n- SSA: Social Security tax applies up to $184,500 of wages in 2026 and $192,300 in 2027. https://www.ssa.gov/oact/cola/cbb.html\n- Math: $1,000 x 7.65% = $76.50; x 2 = $153\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "paycheck",
+   "payroll tax",
+   "FICA",
+   "taxes",
+   "personal finance"
+  ]
+ }
+}

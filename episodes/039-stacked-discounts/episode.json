@@ -1,0 +1,367 @@
+{
+ "id": "039-stacked-discounts",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-21",
+ "title": "50% + 20% is *not* 70%",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "70% off? Nope. It's 60%. And you didn't even check.",
+   "say": "seventy percent off? Nope. It's sixty percent. And you didn't even check.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": "rub"
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 770,
+      "y": 960,
+      "s": 1.05,
+      "t": "70%?",
+      "c": "#FFD0D5",
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "70% OFF?",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "NICE TRY",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Half off! Plus an extra 20% off! I love this sign.",
+   "say": "Half off! Plus an extra twenty percent off! I love this sign.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 270,
+      "m": "happy",
+      "p": "right",
+      "s": 0.72,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "sign",
+      "x": 700,
+      "y": 700,
+      "s": 1.15,
+      "t": "50% OFF"
+     },
+     {
+      "p": "sign",
+      "x": 730,
+      "y": 920,
+      "s": 1.05,
+      "t": "+ EXTRA 20%",
+      "c": "#3D7BE0",
+      "at": 0.4,
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.4,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "dex",
+   "text": "50 plus 20... that's 70% off!",
+   "say": "fifty plus twenty... that's seventy percent off!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "happy",
+      "p": "up",
+      "s": 0.85,
+      "act": "hop"
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "50 + 20 = 70!!!",
+      "y": 460,
+      "size": 110,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Watch closely. A $100 jacket. Half off makes it $50.",
+   "say": "Watch closely. A one hundred dollars jacket. Half off makes it fifty dollars.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 240,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.64
+     }
+    ],
+    "items": [
+     {
+      "p": "jacket",
+      "x": 640,
+      "y": 930,
+      "s": 1.1
+     },
+     {
+      "p": "tag",
+      "x": 880,
+      "y": 660,
+      "s": 0.8,
+      "t": "$100",
+      "out": 0.6
+     },
+     {
+      "p": "tag",
+      "x": 880,
+      "y": 660,
+      "s": 0.95,
+      "t": "$50",
+      "at": 0.6
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Then it's 20% off the $50, not the $100. That's $10. You pay $40.",
+   "say": "Then it's twenty percent off the fifty dollars, not the one hundred dollars. That's ten dollars. You pay forty dollars.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Jacket",
+      "$100"
+     ],
+     [
+      "50% off",
+      "$50",
+      "g"
+     ],
+     [
+      "20% off $50",
+      "-$10",
+      "g"
+     ]
+    ],
+    "total": "$40",
+    "sub": "THAT'S 60% OFF",
+    "good": true,
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "And buy one, get one half off is just 25% off two!",
+   "say": "And buy one, get one half off is just twenty-five percent off two!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "happy",
+      "p": "reach",
+      "s": 0.78
+     }
+    ],
+    "items": [
+     {
+      "p": "shoe",
+      "x": 210,
+      "y": 1000,
+      "s": 0.85
+     },
+     {
+      "p": "shoe",
+      "x": 880,
+      "y": 1000,
+      "s": 0.85,
+      "c": "#3D7BE0"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "BOGO HALF OFF",
+      "y": 440,
+      "size": 90,
+      "out": 0.55
+     },
+     {
+      "k": "big",
+      "t": "25%",
+      "y": 570,
+      "at": 0.55
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "ching",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Close the store! Close the store! He can count!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "shock",
+      "p": "up",
+      "s": 0.72,
+      "to": [
+       1300
+      ],
+      "t": [
+       0.3,
+       1
+      ],
+      "lin": true,
+      "stride": true,
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "sign",
+      "x": 540,
+      "y": 560,
+      "s": 1.2,
+      "t": "CLOSED",
+      "at": 0.45,
+      "in": "top"
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "thud",
+      0.45,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Did you say 70 too? Follow for more!",
+   "say": "Did you say seventy too? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DID YOU|SAY 70 TOO?",
+    "bg": "mall",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "50% off + extra 20% off = ??? 🏷️ Did you say 70 too? 👇 #sale #shopping #mathtok #personalfinance #moneytok",
+ "sources": [
+  "Math: $100 x 50% = $50; $50 x 80% = $40, which is 60% off. Buy one get one half off, same price: $200 -> $150 = 25% off."
+ ],
+ "youtube": {
+  "title": "50% off plus 20% off is NOT 70% off #shorts",
+  "description": "The math behind stacked discounts.\n\nSources and math:\n- Math: $100 x 50% = $50; $50 x 80% = $40, which is 60% off. Buy one get one half off, same price: $200 -> $150 = 25% off.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "discount math",
+   "shopping",
+   "sales",
+   "personal finance",
+   "math"
+  ]
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "id": "038-how-visa-makes-money",
+ "kind": "company",
+ "theme": "toonpro",
+ "date": "2027-01-20",
+ "title": "Visa never lent you a *penny*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$45.9 billion. And Visa didn't lend you a penny of it.",
+   "say": "forty-five point nine billion dollars. And Visa didn't lend you a penny of it.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 770,
+      "y": 950,
+      "s": 0.95,
+      "wob": 1,
+      "t": "SWIPE"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$45.9B",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "VISA REVENUE, FISCAL 2026",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "You swipe, and you think I loaned you the money? That's your bank!",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 280,
+      "m": "smirk",
+      "p": "shrug",
+      "s": 0.72
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 680,
+      "y": 740,
+      "s": 0.8,
+      "t": "YOUR CARD"
+     },
+     {
+      "p": "sign",
+      "x": 720,
+      "y": 960,
+      "s": 1,
+      "t": "YOUR BANK",
+      "c": "#3D7BE0",
+      "at": 0.55
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Me? I own the road. Every swipe drives on it.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 230,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.6,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tollbooth",
+      "x": 600,
+      "y": 1120,
+      "s": 1
+     },
+     {
+      "p": "car",
+      "x": -300,
+      "y": 1160,
+      "s": 0.5,
+      "to": [
+       1400,
+       1160
+      ],
+      "t": [
+       0,
+       1
+      ],
+      "lin": true,
+      "drive": true,
+      "t0": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "SLICK'S SWIPE HIGHWAY",
+      "y": 440,
+      "size": 76
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "281 billion transactions in one year. The banks pay me a small fee to use the road.",
+   "say": "two hundred eighty-one billion transactions in one year. The banks pay me a small fee to use the road.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 280,
+      "m": "happy",
+      "p": "up",
+      "s": 0.7,
+      "act": "laugh"
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 700,
+      "s": 0.4,
+      "to": [
+       -300,
+       700
+      ],
+      "t": [
+       0.0,
+       0.55
+      ],
+      "lin": true,
+      "c": "#FFC93C",
+      "t2": ""
+     },
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 870,
+      "s": 0.4,
+      "to": [
+       -300,
+       870
+      ],
+      "t": [
+       0.1,
+       0.65
+      ],
+      "lin": true,
+      "c": "#FF8FB1",
+      "t2": ""
+     },
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 1040,
+      "s": 0.4,
+      "to": [
+       -300,
+       1040
+      ],
+      "t": [
+       0.2,
+       0.75
+      ],
+      "lin": true,
+      "c": "#8FD3FF",
+      "t2": ""
+     },
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 700,
+      "s": 0.4,
+      "to": [
+       -300,
+       700
+      ],
+      "t": [
+       0.30000000000000004,
+       0.8500000000000001
+      ],
+      "lin": true,
+      "c": "#FFC93C",
+      "t2": ""
+     },
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 870,
+      "s": 0.4,
+      "to": [
+       -300,
+       870
+      ],
+      "t": [
+       0.4,
+       0.9500000000000001
+      ],
+      "lin": true,
+      "c": "#FF8FB1",
+      "t2": ""
+     },
+     {
+      "p": "card",
+      "x": 1300,
+      "y": 1040,
+      "s": 0.4,
+      "to": [
+       -300,
+       1040
+      ],
+      "t": [
+       0.5,
+       1.05
+      ],
+      "lin": true,
+      "c": "#8FD3FF",
+      "t2": ""
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "281 BILLION",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "TRANSACTIONS",
+      "y": 600,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "note": "Visa fiscal 2026 results",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Small fees, giant pile. And over half of it was profit!",
+   "visual": {
+    "type": "bars",
+    "bg": "lobby",
+    "bars": [
+     {
+      "l": "REVENUE",
+      "t": "$45.9B",
+      "h": 480,
+      "c": "#FFC93C",
+      "at": 0.08
+     },
+     {
+      "l": "PROFIT",
+      "t": "$23.5B",
+      "h": 246,
+      "c": "#1FBF75",
+      "at": 0.45
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "evil",
+      "p": "rub",
+      "s": 0.6
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "Visa fiscal 2026: GAAP net income $23.5 billion",
+    "sfx": [
+     [
+      "pop",
+      0.08,
+      0.4
+     ],
+     [
+      "pop",
+      0.45,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So if I don't pay my card, that's not your problem?",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "neutral",
+      "p": "think",
+      "s": 0.78
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 770,
+      "y": 850,
+      "s": 0.9,
+      "t": "UNPAID",
+      "c": "#FFD0D5",
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Not my loan, not my problem! Beep beep!",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 420,
+      "m": "happy",
+      "p": "hold",
+      "s": 0.62,
+      "y": 1080,
+      "to": [
+       1500,
+       1080
+      ],
+      "t": [
+       0.35,
+       1
+      ],
+      "lin": true
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 420,
+      "y": 1130,
+      "s": 1,
+      "to": [
+       1500,
+       1130
+      ],
+      "t": [
+       0.35,
+       1
+      ],
+      "lin": true,
+      "drive": true,
+      "front": true,
+      "c": "#5B2C93"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "BEEP BEEP!",
+      "y": 465,
+      "size": 120,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Which company should we decode next? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DECODE WHO|NEXT?",
+    "bg": "miami",
+    "gag": "hop",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Visa made $45.9 BILLION without lending you a cent 💳 Which company next? 👇 #visa #creditcards #business #howcompaniesmakemoney #moneytok",
+ "sources": [
+  "Visa fiscal 2026 results (Oct 27, 2026): net revenue $45.9 billion, GAAP net income $23.5 billion (51%). https://last10k.com/sec-filings/v/0001403161-26-000126.htm",
+  "281 billion processed transactions in fiscal 2026: Visa Q4 2026 earnings summary, https://www.alpha-sense.com/earnings/v/",
+  "Visa is a payments network; banks issue the cards and make the loans. Not affiliated with Visa."
+ ],
+ "youtube": {
+  "title": "Visa never lent you a penny #shorts",
+  "description": "How Visa makes money without lending any.\n\nSources and math:\n- Visa fiscal 2026 results (Oct 27, 2026): net revenue $45.9 billion, GAAP net income $23.5 billion (51%). https://last10k.com/sec-filings/v/0001403161-26-000126.htm\n- 281 billion processed transactions in fiscal 2026: Visa Q4 2026 earnings summary, https://www.alpha-sense.com/earnings/v/\n- Visa is a payments network; banks issue the cards and make the loans. Not affiliated with Visa.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "visa",
+   "credit cards",
+   "business model",
+   "payments",
+   "how companies make money"
+  ]
+ }
+}

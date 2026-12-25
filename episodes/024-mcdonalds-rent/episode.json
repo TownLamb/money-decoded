@@ -1,0 +1,401 @@
+{
+ "id": "024-mcdonalds-rent",
+ "kind": "company",
+ "theme": "toonpro",
+ "date": "2027-01-06",
+ "title": "McDonald's biggest *secret* isn't food",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$10.4 billion. That's not burgers. That's rent.",
+   "say": "ten point four billion dollars. That's not burgers. That's rent.",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 310,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "house",
+      "x": 770,
+      "y": 1080,
+      "s": 0.95,
+      "t": "RENT"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$10.4B",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "MCDONALD'S RENT INCOME, 2025",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "You thought this was about the fries? Cute.",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "smirk",
+      "p": "hips"
+     }
+    ],
+    "items": [
+     {
+      "p": "fries",
+      "x": 760,
+      "y": 950,
+      "s": 1.1,
+      "bob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Most McDonald's are run by franchise owners. And a lot of them pay McDonald's rent.",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 300,
+      "m": "neutral",
+      "p": "giveL",
+      "s": 0.7,
+      "hold": {
+       "p": "bill",
+       "n": 3,
+       "s": 0.6
+      },
+      "look": [
+       0.7,
+       0
+      ]
+     },
+     {
+      "w": "slick",
+      "x": 820,
+      "m": "happy",
+      "p": "reach",
+      "s": 0.7,
+      "look": [
+       -0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "burger",
+      "x": 300,
+      "y": 580,
+      "s": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "FRANCHISE OWNER",
+      "y": 440,
+      "x": 300,
+      "bg": "#1FBF75",
+      "size": 40
+     },
+     {
+      "k": "pill",
+      "t": "LANDLORD",
+      "y": 440,
+      "x": 810,
+      "bg": "#5B2C93"
+     }
+    ],
+    "fx": [
+     {
+      "k": "suck",
+      "a": [
+       380,
+       900
+      ],
+      "b": [
+       800,
+       850
+      ],
+      "at": 0.35
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "They sell the burgers. They pay the rent. Plus a cut of every sale.",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 250,
+      "m": "happy",
+      "p": "right",
+      "s": 0.68,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "burger",
+      "x": 720,
+      "y": 880,
+      "s": 1.2,
+      "wob": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "RENT",
+      "y": 470,
+      "x": 480,
+      "at": 0.4,
+      "r": -5
+     },
+     {
+      "k": "pill",
+      "t": "+ ROYALTIES",
+      "y": 470,
+      "x": 790,
+      "at": 0.65,
+      "bg": "#1FBF75",
+      "r": 4
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.4,
+      0.35
+     ],
+     [
+      "pop",
+      0.65,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "In 2025, that was $10.4 billion in rent, and $6 billion in royalties.",
+   "say": "In twenty twenty-five, that was ten point four billion dollars in rent, and six billion dollars in royalties.",
+   "visual": {
+    "type": "bars",
+    "bg": "office",
+    "bars": [
+     {
+      "l": "RENT",
+      "t": "$10.4B",
+      "h": 480,
+      "c": "#FFC93C",
+      "at": 0.08
+     },
+     {
+      "l": "ROYALTIES",
+      "t": "$6B",
+      "h": 278,
+      "c": "#1FBF75",
+      "at": 0.5
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.6
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "McDonald's 2025 annual report (10-K)",
+    "sfx": [
+     [
+      "pop",
+      0.08,
+      0.4
+     ],
+     [
+      "pop",
+      0.5,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So the restaurant is the tenant?",
+   "visual": {
+    "type": "kit",
+    "bg": "street",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "shock",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "house",
+      "x": 770,
+      "y": 1070,
+      "s": 1,
+      "t": "LEASE",
+      "c": "#FFB08A"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "WAIT...",
+      "y": 455,
+      "size": 110
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Would you like fries with that lease?",
+   "visual": {
+    "type": "kit",
+    "bg": "shop",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": "hold",
+      "s": 1.0,
+      "y": 1370,
+      "hold": {
+       "p": "paper",
+       "s": 0.55,
+       "title": "LEASE",
+       "dy": -60
+      }
+     }
+    ],
+    "items": [
+     {
+      "p": "fries",
+      "x": 230,
+      "y": 930,
+      "s": 0.8,
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Which company should we decode next? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WHO SHOULD WE|DECODE NEXT?",
+    "bg": "miami",
+    "gag": "peek",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "McDonald's made $10.4 BILLION in rent 🍔🏠 Which company should we decode next? 👇 #mcdonalds #business #howcompaniesmakemoney #realestate #moneytok",
+ "sources": [
+  "McDonald's Corporation FY2025 Form 10-K, Franchise Arrangements note: rents $10,442 million, royalties $6,018 million, as compiled at https://www.crowdfundedwealth.com/articles/how-mcdonalds-makes-money-real-estate-10-k; franchised revenue $16,548 million matches https://app.edgar.tools/companies/MCD",
+  "Not every franchise pays rent: 22,570 of 45,356 restaurants were conventional franchises at the end of 2025; the other franchised restaurants pay royalties only. Not affiliated with McDonald's."
+ ],
+ "youtube": {
+  "title": "McDonald's biggest secret isn't food #shorts",
+  "description": "How McDonald's makes money from rent and royalties.\n\nSources and math:\n- McDonald's Corporation FY2025 Form 10-K, Franchise Arrangements note: rents $10,442 million, royalties $6,018 million, as compiled at https://www.crowdfundedwealth.com/articles/how-mcdonalds-makes-money-real-estate-10-k; franchised revenue $16,548 million matches https://app.edgar.tools/companies/MCD\n- Not every franchise pays rent: 22,570 of 45,356 restaurants were conventional franchises at the end of 2025; the other franchised restaurants pay royalties only. Not affiliated with McDonald's.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "mcdonalds",
+   "business model",
+   "franchise",
+   "real estate",
+   "how companies make money"
+  ]
+ }
+}

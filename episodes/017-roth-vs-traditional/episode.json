@@ -1,0 +1,415 @@
+{
+ "id": "017-roth-vs-traditional",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-30",
+ "title": "Pay me now or pay me *later*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$7,500 says you can't answer this. Pay me now, or pay me later?",
+   "say": "seven thousand five hundred dollars says you can't answer this. Pay me now, or pay me later?",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.4,
+        "shrug"
+       ]
+      ],
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "door",
+      "x": 190,
+      "y": 1010,
+      "s": 0.8,
+      "t": "1",
+      "c": "#3D7BE0"
+     },
+     {
+      "p": "door",
+      "x": 890,
+      "y": 1010,
+      "s": 0.8,
+      "t": "2",
+      "c": "#EF3B4A"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$7,500",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "THE IRA GAME SHOW",
+      "y": 625,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Door one, the traditional IRA. You may get a tax break today!",
+   "say": "Door one, the traditional I R A. You may get a tax break today!",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "happy",
+      "p": "right",
+      "s": 0.72,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "door",
+      "x": 760,
+      "y": 930,
+      "s": 1,
+      "t": "1",
+      "c": "#3D7BE0",
+      "open": 0.35,
+      "inside": "TAX BREAK",
+      "in2": "MAYBE TODAY"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "TRADITIONAL",
+      "y": 441,
+      "size": 96
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 760,
+      "y": 800,
+      "at": 0.4
+     }
+    ],
+    "sfx": [
+     [
+      "coins",
+      0.4,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "But when you retire and take it out? Ta-da! I'm waiting, with a tax bill.",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 700,
+      "m": "evil",
+      "p": "give",
+      "s": 0.72,
+      "at": 0.4,
+      "in": "up",
+      "flip": true,
+      "hold": {
+       "p": "paper",
+       "s": 0.5,
+       "title": "TAX BILL"
+      },
+      "look": [
+       -0.7,
+       0
+      ]
+     },
+     {
+      "w": "dex",
+      "x": 270,
+      "m": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        0.45,
+        "shock"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.45,
+        "up"
+       ]
+      ],
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "egg",
+      "x": 270,
+      "y": 560,
+      "s": 0.7,
+      "t": "IRA",
+      "bob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "punch": [
+     0.42
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Door two, the Roth IRA. You pay the tax first. No break today.",
+   "say": "Door two, the Roth I R A. You pay the tax first. No break today.",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.72,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "door",
+      "x": 760,
+      "y": 930,
+      "s": 1,
+      "t": "2",
+      "c": "#EF3B4A",
+      "open": 0.35,
+      "inside": "PAY NOW",
+      "in2": "NO BREAK TODAY"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "ROTH",
+      "y": 455,
+      "size": 110
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "And later?",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "neutral",
+      "p": "think",
+      "s": 1.0,
+      "y": 1360,
+      "look": [
+       0.4,
+       -0.3
+      ]
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "AND LATER?",
+      "y": 445,
+      "size": 100
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Later, qualified withdrawals are tax-free. I get nothing. I hate door two!",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 400,
+      "m": "angry",
+      "p": "cheeks",
+      "s": 0.8,
+      "act": "shake",
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "egg",
+      "x": 820,
+      "y": 960,
+      "s": 0.95,
+      "t": "$0 TAX",
+      "bob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "TAX-FREE LATER",
+      "y": 450,
+      "size": 90,
+      "c": "#8CFFC1"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "For 2027, most people under 50 can put in up to $7,500 total, and Roth has income limits.",
+   "say": "For twenty twenty-seven, most people under fifty can put in up to seven thousand five hundred dollars total, and Roth has income limits.",
+   "visual": {
+    "type": "tip",
+    "title": "IRA 2027",
+    "rows": [
+     [
+      "Under 50",
+      "$7,500",
+      "g"
+     ],
+     [
+      "Roth",
+      "limits",
+      ""
+     ],
+     [
+      "Both?",
+      "1 total",
+      ""
+     ]
+    ],
+    "shout": "RULES!",
+    "note": "IRS IR-2026-136, Nov 12, 2026",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Door one or door two? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DOOR 1 OR|DOOR 2?",
+    "bg": "show",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Pay taxes now or pay taxes later? 🚪🚪 Door 1 or door 2? 👇 #rothira #ira #retirement #personalfinance #financetok",
+ "sources": [
+  "IRS IR-2026-136 (Nov 12, 2026): IRA limit stays $7,500 for 2027; Roth contributions phase out by income. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+  "Traditional contributions may be deductible (depends on income and workplace plans) and withdrawals are generally taxed. Roth contributions are after tax and qualified withdrawals are tax-free (generally age 59 1/2 and 5 years). The limit is shared across all your IRAs and can't be more than your earned income."
+ ],
+ "youtube": {
+  "title": "Roth or traditional: pay me now or later? #shorts",
+  "description": "Roth vs traditional IRA, explained as a game show.\n\nSources and math:\n- IRS IR-2026-136 (Nov 12, 2026): IRA limit stays $7,500 for 2027; Roth contributions phase out by income. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500\n- Traditional contributions may be deductible (depends on income and workplace plans) and withdrawals are generally taxed. Roth contributions are after tax and qualified withdrawals are tax-free (generally age 59 1/2 and 5 years). The limit is shared across all your IRAs and can't be more than your earned income.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "roth ira",
+   "traditional ira",
+   "retirement",
+   "personal finance",
+   "taxes"
+  ]
+ }
+}

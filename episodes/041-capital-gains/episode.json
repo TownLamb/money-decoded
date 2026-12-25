@@ -1,0 +1,369 @@
+{
+ "id": "041-capital-gains",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-23",
+ "title": "One day costs you *$350*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$350. That's the tax bonus I get when you sell one day too early.",
+   "say": "three hundred fifty dollars. That's the tax bonus I get when you sell one day too early.",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 780,
+      "y": 960,
+      "s": 1.1,
+      "t": "365",
+      "m": "DAY"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$350",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "FOR SELLING TOO EARLY",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Your stock is up $5,000! Sell! Sell now! Don't look at the date!",
+   "say": "Your stock is up five thousand dollars! Sell! Sell now! Don't look at the date!",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 780,
+      "m": "happy",
+      "p": "up",
+      "s": 0.76,
+      "act": "laugh"
+     },
+     {
+      "w": "dex",
+      "x": 260,
+      "m": "happy",
+      "p": "hold",
+      "s": 0.68
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "big",
+      "t": "+$5,000",
+      "y": 535,
+      "fill": "url(#greeng)",
+      "side": "#0A4A2C"
+     },
+     {
+      "k": "pill",
+      "t": "SELL! SELL! SELL!",
+      "y": 630,
+      "at": 0.4
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.4,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Held it one year or less? That's short-term. It's taxed like your paycheck.",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "smirk",
+      "p": "right",
+      "s": 0.74,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "paper",
+      "x": 780,
+      "y": 890,
+      "s": 1.1,
+      "title": "SHORT-TERM",
+      "rows": [
+       [
+        "Held",
+        "1 yr or less"
+       ],
+       [
+        "Taxed like",
+        "wages",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "In the 22% bracket, I get $1,100. But hold it more than a year, and most people pay 15% or less.",
+   "say": "In the twenty-two percent bracket, I get one thousand one hundred dollars. But hold it more than a year, and most people pay fifteen percent or less.",
+   "visual": {
+    "type": "bars",
+    "bg": "tax",
+    "bars": [
+     {
+      "l": "22%",
+      "t": "$1,100",
+      "h": 480,
+      "c": "#EF3B4A",
+      "at": 0.08
+     },
+     {
+      "l": "15%",
+      "t": "$750",
+      "h": 327,
+      "c": "#1FBF75",
+      "at": 0.6
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "worried",
+      "p": "shh",
+      "s": 0.58
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "Federal tax on a $5,000 gain. IRS Topic 409",
+    "sfx": [
+     [
+      "pop",
+      0.08,
+      0.4
+     ],
+     [
+      "pop",
+      0.6,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "So the calendar is worth $350?",
+   "say": "So the calendar is worth three hundred fifty dollars?",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "happy",
+      "p": "right",
+      "s": 0.78,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "calendar",
+      "x": 780,
+      "y": 860,
+      "s": 1.25,
+      "t": "366",
+      "m": "DAY",
+      "wob": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "$1,100 - $750 = $350",
+      "y": 460,
+      "size": 80,
+      "c": "#8CFFC1"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Who gave him a calendar?",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "angry",
+      "p": [
+       [
+        0,
+        "shrug"
+       ],
+       [
+        0.5,
+        "up"
+       ]
+      ],
+      "s": 1.05,
+      "y": 1410,
+      "act": "shake"
+     }
+    ],
+    "items": [],
+    "tx": [],
+    "fx": [],
+    "z1": 1.12,
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Taxes aren't the only reason to sell or hold. Just know your date before you click.",
+   "visual": {
+    "type": "tip",
+    "title": "KNOW THE DATE",
+    "rows": [
+     [
+      "1 year or less",
+      "short",
+      "r"
+     ],
+     [
+      "Over 1 year",
+      "long",
+      "g"
+     ],
+     [
+      "Rates",
+      "0/15/20",
+      ""
+     ]
+    ],
+    "shout": "CHECK IT!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Did you know about the one-year line? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "DID YOU KNOW THE|1-YEAR LINE?",
+    "bg": "sunset",
+    "gag": "peek",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "One day on the calendar = $350 in taxes 📅 Did you know about the one-year line? 👇 #capitalgains #taxes #investing #personalfinance #financetok",
+ "sources": [
+  "IRS Topic no. 409: assets held more than one year are long-term, one year or less short-term; the rate on most net capital gain is no higher than 15% for most individuals (0% and 20% also exist). Short-term gains are taxed as ordinary income. https://www.irs.gov/taxtopics/tc409",
+  "Example math: $5,000 x 22% = $1,100; $5,000 x 15% = $750; difference $350. Federal only, assuming the whole gain is taxed at those rates. Not advice to buy, sell or hold anything."
+ ],
+ "youtube": {
+  "title": "One day can cost you $350 in tax #shorts",
+  "description": "Short-term vs long-term capital gains.\n\nSources and math:\n- IRS Topic no. 409: assets held more than one year are long-term, one year or less short-term; the rate on most net capital gain is no higher than 15% for most individuals (0% and 20% also exist). Short-term gains are taxed as ordinary income. https://www.irs.gov/taxtopics/tc409\n- Example math: $5,000 x 22% = $1,100; $5,000 x 15% = $750; difference $350. Federal only, assuming the whole gain is taxed at those rates. Not advice to buy, sell or hold anything.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "capital gains",
+   "taxes",
+   "investing basics",
+   "stocks",
+   "personal finance"
+  ]
+ }
+}

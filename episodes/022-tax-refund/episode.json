@@ -1,0 +1,396 @@
+{
+ "id": "022-tax-refund",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-04",
+ "title": "Thanks for the *free* loan",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$3,366. That's the average tax refund, and people thank me for it!",
+   "say": "three thousand three hundred sixty-six dollars. That's the average tax refund, and people thank me for it!",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 320,
+      "m": "happy",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "give"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "envelope",
+      "x": 780,
+      "y": 930,
+      "s": 0.95,
+      "t": "REFUND",
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$3,366",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "AVERAGE REFUND, 2026",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Here's my trick. All year long, I hold a little extra from every paycheck.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 800,
+      "m": "evil",
+      "p": "reach",
+      "s": 0.72,
+      "look": [
+       -0.7,
+       0
+      ]
+     },
+     {
+      "w": "dex",
+      "x": 240,
+      "m": "neutral",
+      "p": "giveL",
+      "s": 0.62
+     }
+    ],
+    "items": [
+     {
+      "p": "check",
+      "x": 260,
+      "y": 560,
+      "s": 0.5,
+      "bites": 1
+     }
+    ],
+    "tx": [],
+    "fx": [
+     {
+      "k": "suck",
+      "a": [
+       260,
+       620
+      ],
+      "b": [
+       800,
+       850
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      "splat",
+      0.3,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "I keep it for months, and I usually pay you zero interest.",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "smirk",
+      "p": "hips",
+      "s": 0.75
+     }
+    ],
+    "items": [
+     {
+      "p": "sack",
+      "x": 780,
+      "y": 1090,
+      "s": 1.05,
+      "t": "YOURS"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "0%",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "INTEREST TO YOU",
+      "y": 610,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Then in spring I hand it back, and you throw a party!",
+   "visual": {
+    "type": "kit",
+    "bg": "miami",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "happy",
+      "p": "up",
+      "act": "hop",
+      "s": 0.75
+     },
+     {
+      "w": "slick",
+      "x": 820,
+      "m": "smirk",
+      "p": "give",
+      "s": 0.7,
+      "flip": true,
+      "look": [
+       -0.7,
+       0
+      ],
+      "hold": {
+       "p": "bill",
+       "n": 4,
+       "s": 0.6
+      }
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "FREE MONEY!!!",
+      "y": 455,
+      "size": 110,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 16
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "Wait... that was my money?",
+   "visual": {
+    "type": "kit",
+    "bg": "miami",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        0.4,
+        "shock"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "up"
+       ],
+       [
+        0.4,
+        "cheeks"
+       ]
+      ],
+      "s": 1.05,
+      "y": 1390
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "HOLD ON...",
+      "y": 445,
+      "size": 100,
+      "at": 0.4
+     }
+    ],
+    "fx": [],
+    "punch": [
+     0.4
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.4,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Shhh. $3,366 is about $280 a month you could've had all year.",
+   "say": "Shhh. three thousand three hundred sixty-six dollars is about two hundred eighty dollars a month you could've had all year.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Refund",
+      "$3,366"
+     ],
+     [
+      "Months",
+      "÷ 12"
+     ]
+    ],
+    "total": "$280",
+    "sub": "A MONTH",
+    "good": true,
+    "m": "worried",
+    "char": {
+     "p": "shh"
+    },
+    "note": "IRS filing season statistics through Oct 16, 2026",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Too big a refund? You can update your W-4 at work. Some people like the forced savings, and that's fine too.",
+   "say": "Too big a refund? You can update your W four at work. Some people like the forced savings, and that's fine too.",
+   "visual": {
+    "type": "tip",
+    "title": "YOUR CALL",
+    "rows": [
+     [
+      "Big refund",
+      "later",
+      ""
+     ],
+     [
+      "Bigger checks",
+      "now",
+      "g"
+     ],
+     [
+      "Form",
+      "W-4",
+      ""
+     ]
+    ],
+    "shout": "IT'S YOURS!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Big refund, or bigger paychecks? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "BIG REFUND OR|BIGGER CHECKS?",
+    "bg": "tax",
+    "gag": "sneak",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "You threw a party for your own money 🎉 Big refund or bigger paychecks? 👇 #taxrefund #taxes #paycheck #personalfinance #financetok",
+ "sources": [
+  "IRS filing season statistics, week ending Oct 16, 2026: average refund $3,366. https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026",
+  "Math: $3,366 / 12 = $280.50 a month",
+  "Some refunds include refundable credits, not just extra withholding. The IRS can owe interest when it pays a refund late."
+ ],
+ "youtube": {
+  "title": "Thanks for the free loan (your tax refund) #shorts",
+  "description": "What a tax refund really is.\n\nSources and math:\n- IRS filing season statistics, week ending Oct 16, 2026: average refund $3,366. https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026\n- Math: $3,366 / 12 = $280.50 a month\n- Some refunds include refundable credits, not just extra withholding. The IRS can owe interest when it pays a refund late.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "tax refund",
+   "taxes",
+   "W-4",
+   "paycheck",
+   "personal finance"
+  ]
+ }
+}

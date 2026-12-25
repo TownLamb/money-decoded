@@ -5,6 +5,7 @@ import { ExplainerComposition } from "./Explainer";
 import { ToonComposition } from "./Toon";
 import { ToonProComposition } from "./ToonPro";
 import "./ToonXmas";
+import "./ToonKit";
 
 export const RemotionRoot: React.FC = () => {
   return (

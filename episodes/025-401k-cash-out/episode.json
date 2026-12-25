@@ -1,0 +1,451 @@
+{
+ "id": "025-401k-cash-out",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-07",
+ "title": "Congrats on the new *job!*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$3,200. That's what cashing out a $10,000 401(k) can cost you.",
+   "say": "three thousand two hundred dollars. That's what cashing out a ten thousand dollars four oh one kay can cost you.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 310,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "rub"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "egg",
+      "x": 770,
+      "y": 1000,
+      "s": 0.95,
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$3,200",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "GONE FROM $10,000",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "New job? Congrats! Forget the boring paperwork. Take the cash!",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 780,
+      "m": "happy",
+      "p": "up",
+      "s": 0.74,
+      "look": [
+       -0.6,
+       0
+      ],
+      "act": "laugh"
+     },
+     {
+      "w": "dex",
+      "x": 290,
+      "m": "happy",
+      "p": "hold",
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "briefcase",
+      "x": 300,
+      "y": 1010,
+      "s": 0.6,
+      "front": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "TAKE THE CASH!",
+      "x": 640,
+      "y": 460,
+      "size": 84,
+      "c": "#1FBF75",
+      "tail": 40
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Under 59 and a half? That's usually an extra 10% tax. $1,000. Poof!",
+   "say": "Under fifty-nine and a half? That's usually an extra ten percent tax. one thousand dollars. Poof!",
+   "visual": {
+    "type": "kit",
+    "bg": "show",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 280,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "right"
+       ],
+       [
+        0.55,
+        "up"
+       ]
+      ],
+      "s": 0.72
+     }
+    ],
+    "items": [
+     {
+      "p": "bill",
+      "x": 760,
+      "y": 900,
+      "s": 2,
+      "n": 5,
+      "out": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "-$1,000",
+      "y": 535,
+      "at": 0.6,
+      "fill": "url(#redg)",
+      "side": "#5A0714"
+     },
+     {
+      "k": "pill",
+      "t": "10% EXTRA TAX",
+      "y": 640,
+      "at": 0.2
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 760,
+      "y": 900,
+      "at": 0.6,
+      "n": 22
+     }
+    ],
+    "punch": [
+     0.6
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.2,
+      0.35
+     ],
+     [
+      "ching",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Then regular income tax. In the 22% bracket, that's $2,200. Poof!",
+   "say": "Then regular income tax. In the twenty-two percent bracket, that's two thousand two hundred dollars. Poof!",
+   "visual": {
+    "type": "kit",
+    "bg": "tax",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 800,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "left"
+       ],
+       [
+        0.6,
+        "up"
+       ]
+      ],
+      "s": 0.7
+     }
+    ],
+    "items": [
+     {
+      "p": "bill",
+      "x": 320,
+      "y": 940,
+      "s": 2.1,
+      "n": 6,
+      "out": 0.65
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "-$2,200",
+      "y": 535,
+      "at": 0.65,
+      "fill": "url(#redg)",
+      "side": "#5A0714"
+     },
+     {
+      "k": "pill",
+      "t": "INCOME TAX",
+      "y": 640,
+      "at": 0.1,
+      "bg": "#3D7BE0"
+     }
+    ],
+    "fx": [
+     {
+      "k": "coins",
+      "x": 320,
+      "y": 940,
+      "at": 0.65,
+      "n": 22
+     }
+    ],
+    "punch": [
+     0.65
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.35
+     ],
+     [
+      "ching",
+      0.65,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "What if I move it straight into my new plan, or an IRA?",
+   "say": "What if I move it straight into my new plan, or an I R A?",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 280,
+      "m": "happy",
+      "p": "right",
+      "s": 0.72,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "egg",
+      "x": 420,
+      "y": 640,
+      "s": 0.6,
+      "to": [
+       860,
+       900
+      ],
+      "t": [
+       0.35,
+       0.8
+      ],
+      "arc": 220,
+      "spin": 360
+     },
+     {
+      "p": "jar",
+      "x": 860,
+      "y": 1010,
+      "s": 0.85,
+      "fill": 0.1,
+      "t": "NEW PLAN"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "DIRECT ROLLOVER",
+      "y": 440,
+      "size": 84
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "A direct rollover? No tax today? Get out of my office!",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "angry",
+      "p": "up",
+      "s": 1.0,
+      "y": 1370,
+      "act": "shake",
+      "sweat": true
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "OUT! OUT! OUT!",
+      "y": 455,
+      "size": 110,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "z1": 1.12,
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Ask the new plan how to do a direct rollover.",
+   "visual": {
+    "type": "tip",
+    "title": "LEAVING A JOB",
+    "rows": [
+     [
+      "Cash out",
+      "-32%",
+      "r"
+     ],
+     [
+      "Leave it",
+      "maybe",
+      ""
+     ],
+     [
+      "Roll over",
+      "0%",
+      "g"
+     ]
+    ],
+    "shout": "WAIT!",
+    "note": "Example: under 59½, 22% bracket, traditional 401(k)",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Ever cashed one out? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "EVER CASHED|ONE OUT?",
+    "bg": "sunset",
+    "gag": "fall",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ],
+     [
+      "slide",
+      0.55,
+      0.5
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "New job? Don't let him near your old 401(k) 🥚 Ever cashed one out? 👇 #401k #newjob #retirement #personalfinance #financetok",
+ "sources": [
+  "IRS Topic no. 413 and 558: early distributions before age 59 1/2 generally face a 10% additional tax (exceptions apply, including some for people who leave a job at 55 or later); cash paid to you is subject to 20% mandatory withholding; a direct rollover avoids that withholding. https://www.irs.gov/taxtopics/tc413",
+  "Example math: $10,000, 22% bracket: $1,000 + $2,200 = $3,200. State tax not included. Rolling a traditional 401(k) into a Roth account is taxable."
+ ],
+ "youtube": {
+  "title": "New job? Don't cash out your 401(k) yet #shorts",
+  "description": "What cashing out a 401(k) early can cost, and what a direct rollover does.\n\nSources and math:\n- IRS Topic no. 413 and 558: early distributions before age 59 1/2 generally face a 10% additional tax (exceptions apply, including some for people who leave a job at 55 or later); cash paid to you is subject to 20% mandatory withholding; a direct rollover avoids that withholding. https://www.irs.gov/taxtopics/tc413\n- Example math: $10,000, 22% bracket: $1,000 + $2,200 = $3,200. State tax not included. Rolling a traditional 401(k) into a Roth account is taxable.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "401k",
+   "rollover",
+   "new job",
+   "retirement",
+   "taxes"
+  ]
+ }
+}

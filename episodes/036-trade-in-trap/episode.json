@@ -1,0 +1,336 @@
+{
+ "id": "036-trade-in-trap",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-18",
+ "title": "Paying for a car you don't *have*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$5,000. You still owe it, on a car you don't even have anymore.",
+   "say": "five thousand dollars. You still owe it, on a car you don't even have anymore.",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": "rub"
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 750,
+      "y": 1130,
+      "s": 0.85,
+      "c": "#9AA3B8",
+      "t": "GONE"
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$5,000",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "FOR A CAR THAT'S GONE",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Trade it in! Who cares what you still owe?",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 760,
+      "m": "happy",
+      "p": "up",
+      "s": 0.76,
+      "act": "laugh"
+     },
+     {
+      "w": "dex",
+      "x": 260,
+      "m": "neutral",
+      "p": "think",
+      "s": 0.68
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "bubble",
+      "t": "WHO CARES?!",
+      "x": 620,
+      "y": 460,
+      "size": 96,
+      "tail": 40
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "You owe $22,000. The car's worth $17,000. You're $5,000 underwater!",
+   "say": "You owe twenty-two thousand dollars. The car's worth seventeen thousand dollars. You're five thousand dollars underwater!",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "You owe",
+      "$22,000",
+      "r"
+     ],
+     [
+      "Car's worth",
+      "$17,000",
+      "g"
+     ]
+    ],
+    "total": "$5,000",
+    "sub": "UNDERWATER",
+    "note": "Example numbers",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "No problem. I'll just hide the $5,000 inside your new loan. Shhh.",
+   "say": "No problem. I'll just hide the five thousand dollars inside your new loan. Shhh.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "smirk",
+      "p": "shh",
+      "s": 0.76
+     }
+    ],
+    "items": [
+     {
+      "p": "paper",
+      "x": 780,
+      "y": 880,
+      "s": 1.15,
+      "title": "NEW LOAN",
+      "rows": [
+       [
+        "New car",
+        "$30,000"
+       ],
+       [
+        "psst...",
+        "+$5,000",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Now you owe $35,000, on a $30,000 car. You're sinking before you leave the lot!",
+   "say": "Now you owe thirty-five thousand dollars, on a thirty thousand dollars car. You're sinking before you leave the lot!",
+   "visual": {
+    "type": "kit",
+    "bg": "miami",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "shock",
+      "p": "up",
+      "y": 1010,
+      "s": 0.55,
+      "sweat": true
+     }
+    ],
+    "items": [
+     {
+      "p": "boat",
+      "x": 540,
+      "y": 1130,
+      "s": 1.15,
+      "t": "$35,000"
+     },
+     {
+      "p": "bucket",
+      "x": 890,
+      "y": 1080,
+      "s": 0.7
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "GLUB GLUB...",
+      "y": 460,
+      "size": 110,
+      "c": "#BEE8FF"
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So I'm paying for two cars, and driving one?",
+   "visual": {
+    "type": "kit",
+    "bg": "lot",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": "angry",
+      "p": "shrug",
+      "s": 0.82
+     }
+    ],
+    "items": [
+     {
+      "p": "car",
+      "x": 200,
+      "y": 1150,
+      "s": 0.55,
+      "c": "#9AA3B8"
+     },
+     {
+      "p": "car",
+      "x": 880,
+      "y": 1150,
+      "s": 0.55
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "2 CARS. 1 DRIVEWAY.",
+      "y": 450,
+      "size": 84
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Get your loan payoff and the car's value before you trade.",
+   "visual": {
+    "type": "tip",
+    "title": "BEFORE YOU GO",
+    "rows": [
+     [
+      "Payoff amount",
+      "?",
+      ""
+     ],
+     [
+      "Trade value",
+      "?",
+      ""
+     ],
+     [
+      "Gap",
+      "$0",
+      "g"
+     ]
+    ],
+    "shout": "STOP!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Ever been underwater on a car? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "EVER BEEN|UNDERWATER?",
+    "bg": "miami",
+    "gag": "float",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Paying for two cars, driving one 🚗🚗 Ever been underwater on a loan? 👇 #carloan #tradein #carbuying #personalfinance #moneytok",
+ "sources": [
+  "Example math: owe $22,000, car worth $17,000 = $5,000 negative equity. Rolled into a $30,000 purchase = $35,000 borrowed (before tax, fees and any down payment)."
+ ],
+ "youtube": {
+  "title": "Paying for a car you don't have #shorts",
+  "description": "How negative equity gets rolled into a new car loan.\n\nSources and math:\n- Example math: owe $22,000, car worth $17,000 = $5,000 negative equity. Rolled into a $30,000 purchase = $35,000 borrowed (before tax, fees and any down payment).\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "trade in",
+   "negative equity",
+   "car loan",
+   "car buying",
+   "personal finance"
+  ]
+ }
+}

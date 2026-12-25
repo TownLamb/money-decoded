@@ -1,0 +1,398 @@
+{
+ "id": "019-gym-membership",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-01",
+ "title": "The gym loves it when you *don't* go",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$17 a visit. For a gym you could've used for $10.",
+   "say": "seventeen dollars a visit. For a gym you could've used for ten dollars.",
+   "visual": {
+    "type": "kit",
+    "bg": "gym",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 320,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "dumbbell",
+      "x": 770,
+      "y": 1020,
+      "s": 0.95,
+      "bob": 0.8
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$17",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "PER VISIT · INSTEAD OF $10",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "Happy New Year! Sign here. You're coming every day, right?",
+   "visual": {
+    "type": "kit",
+    "bg": "gym",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 800,
+      "m": "happy",
+      "p": "give",
+      "s": 0.74,
+      "flip": true,
+      "look": [
+       -0.7,
+       0
+      ],
+      "hold": {
+       "p": "paper",
+       "s": 0.5,
+       "title": "SIGN UP"
+      }
+     },
+     {
+      "w": "dex",
+      "x": 300,
+      "m": "happy",
+      "p": "up",
+      "s": 0.72,
+      "act": "hop"
+     }
+    ],
+    "items": [],
+    "tx": [
+     {
+      "k": "t",
+      "t": "NEW YEAR, NEW YOU!",
+      "y": 440,
+      "size": 84,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "dex",
+   "text": "Every single day!",
+   "visual": {
+    "type": "kit",
+    "bg": "gym",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 480,
+      "m": "happy",
+      "p": "hold",
+      "act": "run",
+      "s": 0.75,
+      "y": 1190
+     }
+    ],
+    "items": [
+     {
+      "p": "treadmill",
+      "x": 540,
+      "y": 1200,
+      "s": 1.1,
+      "t": "DAY 1"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "EVERY. SINGLE. DAY.",
+      "y": 440,
+      "size": 84
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Economists tracked thousands of gym members. The monthly ones showed up about 4 times a month.",
+   "say": "Economists tracked thousands of gym members. The monthly ones showed up about four times a month.",
+   "visual": {
+    "type": "grid",
+    "bg": "gym",
+    "n": 30,
+    "hot": 4,
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "smirk",
+      "p": "upL",
+      "s": 0.52,
+      "y": 1280
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "4 VISITS A MONTH",
+      "y": 433,
+      "size": 88
+     },
+     {
+      "k": "sub",
+      "t": "OUT OF 30 DAYS",
+      "y": 495,
+      "size": 44,
+      "c": "#FFC93C"
+     }
+    ],
+    "cols": 10,
+    "gs": 0.72,
+    "gy": 640,
+    "rg": 130,
+    "gx": 460,
+    "hc": "#1FBF75",
+    "note": "DellaVigna & Malmendier, American Economic Review, 2006",
+    "sfx": [
+     [
+      "jingle",
+      0.2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "On a plan over $70 a month, that's more than $17 a visit. The ten-visit pass? $10 each.",
+   "say": "On a plan over seventy dollars a month, that's more than seventeen dollars a visit. The ten-visit pass? ten dollars each.",
+   "visual": {
+    "type": "bars",
+    "bg": "gym",
+    "bars": [
+     {
+      "l": "MONTHLY",
+      "t": "$17+",
+      "h": 470,
+      "c": "#EF3B4A",
+      "at": 0.12
+     },
+     {
+      "l": "PASS",
+      "t": "$10",
+      "h": 270,
+      "c": "#1FBF75",
+      "at": 0.62
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 890,
+      "m": "worried",
+      "p": "shh",
+      "s": 0.6
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "Study of 3 U.S. health clubs",
+    "sfx": [
+     [
+      "pop",
+      0.12,
+      0.4
+     ],
+     [
+      "pop",
+      0.62,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "My best customer? The one I never see.",
+   "visual": {
+    "type": "kit",
+    "bg": "roof",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.4,
+        "up"
+       ]
+      ],
+      "s": 0.8,
+      "y": 1130
+     }
+    ],
+    "items": [
+     {
+      "p": "pile",
+      "x": 540,
+      "y": 1190,
+      "s": 1.1,
+      "front": false
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "ZZZ...",
+      "y": 460,
+      "size": 100,
+      "at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "n": 10
+     }
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.4,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Divide the monthly fee by the visits you really make. That's your price.",
+   "visual": {
+    "type": "tip",
+    "title": "REAL PRICE",
+    "rows": [
+     [
+      "Fee",
+      "$70",
+      ""
+     ],
+     [
+      "Visits",
+      "4",
+      ""
+     ],
+     [
+      "Each visit",
+      "$17.50",
+      "r"
+     ]
+    ],
+    "shout": "DO THE MATH!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "How many times did you go last month? Be honest! Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "HOW MANY TIMES|LAST MONTH?",
+    "bg": "gym",
+    "gag": "hop",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "The gym's favorite customer is the one who never shows up 🏋️ How many times did you go last month? Be honest 👇 #gym #newyear #gymmembership #personalfinance #moneytok",
+ "sources": [
+  "DellaVigna & Malmendier, 'Paying Not to Go to the Gym', American Economic Review 96(3), 2006: members on monthly contracts over $70 went 4.3 times a month on average and paid more than $17 per expected visit, when a 10-visit pass cost $10 per visit. Three U.S. clubs. https://eml.berkeley.edu/~ulrike/Papers/gym.pdf",
+  "Example math: $70 / 4 visits = $17.50"
+ ],
+ "youtube": {
+  "title": "The gym loves it when you don't go #shorts",
+  "description": "What economists found about monthly gym memberships.\n\nSources and math:\n- DellaVigna & Malmendier, 'Paying Not to Go to the Gym', American Economic Review 96(3), 2006: members on monthly contracts over $70 went 4.3 times a month on average and paid more than $17 per expected visit, when a 10-visit pass cost $10 per visit. Three U.S. clubs. https://eml.berkeley.edu/~ulrike/Papers/gym.pdf\n- Example math: $70 / 4 visits = $17.50\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "gym membership",
+   "new year",
+   "personal finance",
+   "money tips",
+   "behavioral economics"
+  ]
+ }
+}

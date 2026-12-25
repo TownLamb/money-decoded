@@ -1,0 +1,537 @@
+{
+ "id": "031-airline-points",
+ "kind": "company",
+ "theme": "toonpro",
+ "date": "2027-01-13",
+ "title": "Airlines sell *more* than seats",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$8.2 billion. One credit card company paid an airline that. In one year.",
+   "say": "eight point two billion dollars. One credit card company paid an airline that. In one year.",
+   "visual": {
+    "type": "kit",
+    "bg": "airport",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 290,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "hat"
+       ],
+       [
+        0.5,
+        "right"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "plane",
+      "x": 740,
+      "y": 900,
+      "s": 0.85,
+      "bob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$8.2B",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "DELTA, FROM AMERICAN EXPRESS, 2025",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "You thought I just fly planes? Adorable.",
+   "visual": {
+    "type": "kit",
+    "bg": "airport",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "smirk",
+      "p": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.5,
+        "fly"
+       ]
+      ],
+      "s": 0.95,
+      "y": 1330,
+      "act": "float"
+     }
+    ],
+    "items": [],
+    "tx": [],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "I print points. The card company buys them from me, and gives them to you when you swipe.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 200,
+      "m": "happy",
+      "p": "up",
+      "s": 0.6
+     },
+     {
+      "w": "dex",
+      "x": 890,
+      "m": "happy",
+      "p": "up",
+      "s": 0.6,
+      "at": 0.65
+     }
+    ],
+    "items": [
+     {
+      "p": "card",
+      "x": 540,
+      "y": 900,
+      "s": 0.9,
+      "t": "POINTS CARD"
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.1,
+       0.5
+      ],
+      "at": 0.1,
+      "arc": 160,
+      "lin": true,
+      "out": 0.5
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.2,
+       0.6000000000000001
+      ],
+      "at": 0.2,
+      "arc": 160,
+      "lin": true,
+      "out": 0.6000000000000001
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.30000000000000004,
+       0.7000000000000001
+      ],
+      "at": 0.30000000000000004,
+      "arc": 160,
+      "lin": true,
+      "out": 0.7000000000000001
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.4,
+       0.8
+      ],
+      "at": 0.4,
+      "arc": 160,
+      "lin": true,
+      "out": 0.8
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.5,
+       0.9
+      ],
+      "at": 0.5,
+      "arc": 160,
+      "lin": true,
+      "out": 0.9
+     },
+     {
+      "p": "coin",
+      "x": 260,
+      "y": 700,
+      "s": 0.35,
+      "t": "PT",
+      "to": [
+       840,
+       760
+      ],
+      "tw": [
+       0.6000000000000001,
+       1.0
+      ],
+      "at": 0.6000000000000001,
+      "arc": 160,
+      "lin": true,
+      "out": 0.99
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "AIRLINE",
+      "y": 480,
+      "x": 200,
+      "size": 60
+     },
+     {
+      "k": "t",
+      "t": "CARD",
+      "y": 720,
+      "size": 60
+     },
+     {
+      "k": "t",
+      "t": "YOU",
+      "y": 640,
+      "x": 890,
+      "size": 60,
+      "at": 0.65
+     }
+    ],
+    "fx": [],
+    "tint": "#123A5A",
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.35
+     ],
+     [
+      "pop",
+      0.2,
+      0.35
+     ],
+     [
+      "pop",
+      0.3,
+      0.35
+     ],
+     [
+      "pop",
+      0.4,
+      0.35
+     ],
+     [
+      "pop",
+      0.5,
+      0.35
+     ],
+     [
+      "pop",
+      0.6,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "In 2025, American Express paid Delta $8.2 billion. Delta's operating profit that year? $5.8 billion.",
+   "say": "In twenty twenty-five, American Express paid Delta eight point two billion dollars. Delta's operating profit that year? five point eight billion dollars.",
+   "visual": {
+    "type": "bars",
+    "bg": "airport",
+    "bars": [
+     {
+      "l": "CARD MONEY",
+      "t": "$8.2B",
+      "h": 480,
+      "c": "#FFC93C",
+      "at": 0.1
+     },
+     {
+      "l": "OP. PROFIT",
+      "t": "$5.8B",
+      "h": 340,
+      "c": "#1FBF75",
+      "at": 0.62
+     }
+    ],
+    "chars": [
+     {
+      "w": "slick",
+      "x": 900,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.55
+     }
+    ],
+    "tx": [],
+    "cx": 380,
+    "note": "Delta Air Lines 2025 results, Jan 13, 2026",
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.4
+     ],
+     [
+      "pop",
+      0.62,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "who": "dex",
+   "text": "So my groceries are helping pay for an airplane?",
+   "visual": {
+    "type": "kit",
+    "bg": "kitchen",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "shock",
+      "p": "right",
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "cart",
+      "x": 760,
+      "y": 1030,
+      "s": 1.1,
+      "t": "$84"
+     },
+     {
+      "p": "plane",
+      "x": 760,
+      "y": 600,
+      "s": 0.55,
+      "at": 0.5,
+      "bob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "And I decide what a point is worth. Now boarding, group nine!",
+   "visual": {
+    "type": "kit",
+    "bg": "airport",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 330,
+      "m": "evil",
+      "p": "call",
+      "s": 0.76
+     }
+    ],
+    "items": [
+     {
+      "p": "megaphone",
+      "x": 720,
+      "y": 800,
+      "s": 0.9
+     },
+     {
+      "p": "tag",
+      "x": 800,
+      "y": 1030,
+      "s": 0.8,
+      "t": "1 PT = ?",
+      "at": 0.45,
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "GROUP NINE!",
+      "y": 455,
+      "size": 110,
+      "at": 0.55,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.45,
+      0.35
+     ],
+     [
+      "pop",
+      0.55,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Points can be great if you pay the card in full. Interest eats them fast.",
+   "visual": {
+    "type": "tip",
+    "title": "POINTS RULE",
+    "rows": [
+     [
+      "Pay in full",
+      "✓",
+      "g"
+     ],
+     [
+      "Carry debt",
+      "✗",
+      "r"
+     ],
+     [
+      "Check value",
+      "✓",
+      "g"
+     ]
+    ],
+    "shout": "REMEMBER!",
+    "sfx": [
+     [
+      "scratch",
+      0,
+      0.5
+     ],
+     [
+      "pop",
+      0.12,
+      0.3
+     ],
+     [
+      "pop",
+      0.27,
+      0.3
+     ],
+     [
+      "pop",
+      0.42,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "Points or cash back? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "POINTS OR|CASH BACK?",
+    "bg": "airport",
+    "gag": "float",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "An airline made $8.2 BILLION from a credit card ✈️💳 Points or cash back? 👇 #airlines #delta #creditcardpoints #business #moneytok",
+ "sources": [
+  "Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): American Express remuneration up 11% to $8.2 billion; full-year operating income $5.8 billion. Card payments are revenue and operating income is after all costs, so the two aren't the same kind of number. https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+  "Not affiliated with Delta or American Express."
+ ],
+ "youtube": {
+  "title": "Airlines sell more than seats #shorts",
+  "description": "How airlines make money from credit card points.\n\nSources and math:\n- Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): American Express remuneration up 11% to $8.2 billion; full-year operating income $5.8 billion. Card payments are revenue and operating income is after all costs, so the two aren't the same kind of number. https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx\n- Not affiliated with Delta or American Express.\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "airlines",
+   "credit card points",
+   "delta",
+   "business model",
+   "how companies make money"
+  ]
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "012-savings-account",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2026-12-25",
+ "title": "The bank's $40 *thank-you*",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$40. That's my thank-you gift for borrowing your $10,000 all year.",
+   "say": "forty dollars. That's my thank-you gift for borrowing your ten thousand dollars all year.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 400,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "give"
+       ],
+       [
+        0.5,
+        "hat"
+       ]
+      ],
+      "look": [
+       0.6,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "coin",
+      "x": 790,
+      "y": 900,
+      "s": 1,
+      "bob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$40",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "A YEAR · ON $10,000",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [
+     {
+      "k": "spark"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "The average savings account pays about 0.4%. Adorable, right?",
+   "say": "The average savings account pays about zero point four percent. Adorable, right?",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 300,
+      "m": "smirk",
+      "p": "right",
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "pig",
+      "x": 760,
+      "y": 960,
+      "s": 1.15,
+      "t": "0.4%",
+      "bob": 0.6
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "NATIONAL AVERAGE",
+      "y": 470,
+      "size": 70
+     },
+     {
+      "k": "sub",
+      "t": "SAVINGS RATE: ABOUT 0.4%",
+      "y": 550,
+      "size": 44,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "note": "FDIC national rate, savings: 0.38% (July 2026)",
+    "tint": "#123A5A",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "I take your money, lend it out for way more, and hand you the crumbs.",
+   "visual": {
+    "type": "kit",
+    "bg": "office",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": [
+       [
+        0,
+        "evil"
+       ],
+       [
+        0.6,
+        "happy"
+       ]
+      ],
+      "p": [
+       [
+        0,
+        "reach"
+       ],
+       [
+        0.55,
+        "up"
+       ]
+      ]
+     },
+     {
+      "w": "dex",
+      "x": 170,
+      "m": "neutral",
+      "p": "giveL",
+      "s": 0.55,
+      "y": 1270,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "sack",
+      "x": 940,
+      "y": 1110,
+      "s": 0.9,
+      "t": "$$$"
+     },
+     {
+      "p": "coin",
+      "x": 230,
+      "y": 830,
+      "s": 0.35,
+      "at": 0.62
+     }
+    ],
+    "tx": [
+     {
+      "k": "pill",
+      "t": "LOANS: BIG MONEY",
+      "y": 430,
+      "x": 700,
+      "bg": "#1FBF75",
+      "at": 0.25
+     },
+     {
+      "k": "pill",
+      "t": "YOU: CRUMBS",
+      "y": 560,
+      "x": 300,
+      "at": 0.62
+     }
+    ],
+    "fx": [
+     {
+      "k": "suck",
+      "a": [
+       250,
+       950
+      ],
+      "b": [
+       900,
+       1000
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.25,
+      0.35
+     ],
+     [
+      "pop",
+      0.62,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "dex",
+   "text": "Wait. Some insured accounts are paying around 4%?",
+   "say": "Wait. Some insured accounts are paying around four percent?",
+   "visual": {
+    "type": "kit",
+    "bg": "home",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "shock",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.4,
+        "up"
+       ]
+      ],
+      "look": [
+       0.6,
+       -0.2
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "phone",
+      "x": 760,
+      "y": 820,
+      "s": 0.95,
+      "r": 5,
+      "title": "COMPARE RATES",
+      "rows": [
+       [
+        "Big bank",
+        "0.4%",
+        "r"
+       ],
+       [
+        "Online A",
+        "4%",
+        "g"
+       ],
+       [
+        "Online B",
+        "4%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "note": "Rates change daily · example rates, Dec 2026",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "Shhh! At 4%, that same $10,000 makes $400 a year.",
+   "say": "Shhh! At four percent, that same ten thousand dollars makes four hundred dollars a year.",
+   "visual": {
+    "type": "board",
+    "lines": [
+     [
+      "Your money",
+      "$10,000"
+     ],
+     [
+      "At 0.4%",
+      "$40",
+      "r"
+     ],
+     [
+      "At 4%",
+      "$400",
+      "g"
+     ]
+    ],
+    "total": "10X",
+    "sub": "THE INTEREST",
+    "m": "worried",
+    "char": {
+     "p": "shh"
+    },
+    "note": "Simple yearly interest, example rates",
+    "sfx": [
+     [
+      "ching",
+      0.64,
+      0.45
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "slick",
+   "text": "Same money. Ten times the interest. Please stop telling people!",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "worried",
+      "p": "cheeks",
+      "sweat": true,
+      "act": "shake",
+      "s": 0.85
+     }
+    ],
+    "items": [
+     {
+      "p": "megaphone",
+      "x": 200,
+      "y": 800,
+      "s": 0.9,
+      "at": 0.3
+     },
+     {
+      "p": "megaphone",
+      "x": 890,
+      "y": 760,
+      "s": 0.8,
+      "at": 0.45,
+      "flip": true
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "SAME MONEY",
+      "y": 440,
+      "size": 84
+     },
+     {
+      "k": "t",
+      "t": "10X THE INTEREST",
+      "y": 540,
+      "size": 84,
+      "c": "#FFC93C",
+      "at": 0.25
+     }
+    ],
+    "fx": [],
+    "tint": "#5A0F2E",
+    "sfx": [
+     [
+      "pop",
+      0.25,
+      0.35
+     ],
+     [
+      "pop",
+      0.3,
+      0.35
+     ],
+     [
+      "pop",
+      0.45,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "dex",
+   "text": "Rates move, so compare before you switch. What does your savings pay? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "WHAT DOES YOUR|SAVINGS PAY?",
+    "bg": "sunset",
+    "gag": "peek",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Your bank might be paying you $40 a year on $10,000 😳 What rate is your savings getting? 👇 #savingsaccount #highyieldsavings #personalfinance #moneytips #financetok",
+ "sources": [
+  "FDIC National Rates and Rate Caps via FRED (SNDR): national savings rate 0.38% in July 2026, shown as about 0.4%. https://fred.stlouisfed.org/series/SNDR",
+  "Visbanking rate table, Dec 9, 2026: highest listed high-yield savings rate 4.40% (4% used as a round example; rates change). https://visbanking.com/rates",
+  "Math: $10,000 x 0.4% = $40; $10,000 x 4% = $400 a year"
+ ],
+ "youtube": {
+  "title": "The bank's $40 thank-you gift #shorts",
+  "description": "Why the same $10,000 can earn $40 or $400 a year.\n\nSources and math:\n- FDIC National Rates and Rate Caps via FRED (SNDR): national savings rate 0.38% in July 2026, shown as about 0.4%. https://fred.stlouisfed.org/series/SNDR\n- Visbanking rate table, Dec 9, 2026: highest listed high-yield savings rate 4.40% (4% used as a round example; rates change). https://visbanking.com/rates\n- Math: $10,000 x 0.4% = $40; $10,000 x 4% = $400 a year\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "savings account",
+   "high yield savings",
+   "personal finance",
+   "interest rates",
+   "money tips"
+  ]
+ }
+}

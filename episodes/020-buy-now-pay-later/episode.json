@@ -1,0 +1,451 @@
+{
+ "id": "020-buy-now-pay-later",
+ "kind": "money",
+ "theme": "toonpro",
+ "date": "2027-01-02",
+ "title": "Four *tiny* payments",
+ "scenes": [
+  {
+   "id": "s1",
+   "who": "slick",
+   "text": "$25. Who can't afford $25? That's how I got you.",
+   "say": "twenty-five dollars. Who can't afford twenty-five dollars? That's how I got you.",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 320,
+      "m": "evil",
+      "p": [
+       [
+        0,
+        "give"
+       ],
+       [
+        0.5,
+        "rub"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 770,
+      "y": 920,
+      "s": 1,
+      "t": "$25",
+      "sub": "TODAY ONLY",
+      "wob": 1
+     }
+    ],
+    "tx": [
+     {
+      "k": "big",
+      "t": "$25",
+      "y": 535
+     },
+     {
+      "k": "sub",
+      "t": "JUST FOUR TINY PAYMENTS",
+      "y": 640,
+      "size": 44
+     }
+    ],
+    "fx": [],
+    "sfx": []
+   }
+  },
+  {
+   "id": "s2",
+   "who": "slick",
+   "text": "A $100 jacket? No, no, no. Four tiny payments of $25!",
+   "say": "A one hundred dollars jacket? No, no, no. Four tiny payments of twenty-five dollars!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 260,
+      "m": "happy",
+      "p": "right",
+      "s": 0.7,
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "jacket",
+      "x": 740,
+      "y": 990,
+      "s": 1.05
+     },
+     {
+      "p": "tag",
+      "x": 260,
+      "y": 520,
+      "s": 0.5,
+      "t": "$25",
+      "at": 0.35,
+      "wob": 1
+     },
+     {
+      "p": "tag",
+      "x": 450,
+      "y": 520,
+      "s": 0.5,
+      "t": "$25",
+      "at": 0.48,
+      "wob": 1
+     },
+     {
+      "p": "tag",
+      "x": 640,
+      "y": 520,
+      "s": 0.5,
+      "t": "$25",
+      "at": 0.61,
+      "wob": 1
+     },
+     {
+      "p": "tag",
+      "x": 830,
+      "y": 520,
+      "s": 0.5,
+      "t": "$25",
+      "at": 0.74,
+      "wob": 1
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.35,
+      0.35
+     ],
+     [
+      "pop",
+      0.48,
+      0.35
+     ],
+     [
+      "pop",
+      0.61,
+      0.35
+     ],
+     [
+      "pop",
+      0.74,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "who": "slick",
+   "text": "Then shoes. Then headphones. Then a blender. All tiny!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 540,
+      "m": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        0.6,
+        "worried"
+       ]
+      ],
+      "p": "hold",
+      "s": 0.75
+     }
+    ],
+    "items": [
+     {
+      "p": "jacket",
+      "x": 200,
+      "y": 1060,
+      "s": 0.6
+     },
+     {
+      "p": "shoe",
+      "x": 850,
+      "y": 1090,
+      "s": 0.75,
+      "at": 0.12,
+      "in": "top"
+     },
+     {
+      "p": "headphones",
+      "x": 210,
+      "y": 720,
+      "s": 0.75,
+      "at": 0.4,
+      "in": "top"
+     },
+     {
+      "p": "blender",
+      "x": 870,
+      "y": 740,
+      "s": 0.8,
+      "at": 0.7,
+      "in": "top"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "TINY! TINY! TINY!",
+      "y": 440,
+      "size": 90,
+      "c": "#FFC93C"
+     }
+    ],
+    "fx": [],
+    "sfx": [
+     [
+      "thud",
+      0.12,
+      0.35
+     ],
+     [
+      "thud",
+      0.4,
+      0.35
+     ],
+     [
+      "thud",
+      0.7,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "who": "slick",
+   "text": "Now four plans come due in the same week. That's $100 anyway.",
+   "say": "Now four plans come due in the same week. That's one hundred dollars anyway.",
+   "visual": {
+    "type": "kit",
+    "bg": "lobby",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "shock",
+      "p": "cheeks",
+      "s": 0.72,
+      "sweat": true
+     },
+     {
+      "w": "slick",
+      "x": 860,
+      "m": "evil",
+      "p": "upL",
+      "s": 0.62
+     }
+    ],
+    "items": [
+     {
+      "p": "boulder",
+      "x": 560,
+      "y": 640,
+      "s": 0.75,
+      "t": "$100"
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "4 x $25",
+      "y": 445,
+      "size": 100
+     }
+    ],
+    "fx": [],
+    "tint": "#5A0F2E",
+    "sfx": []
+   }
+  },
+  {
+   "id": "s5",
+   "who": "slick",
+   "text": "The Consumer Bureau found 63% of borrowers stacked more than one loan at the same time.",
+   "say": "The Consumer Bureau found sixty-three percent of borrowers stacked more than one loan at the same time.",
+   "visual": {
+    "type": "grid",
+    "bg": "office",
+    "n": 20,
+    "hot": 13,
+    "chars": [
+     {
+      "w": "slick",
+      "x": 910,
+      "m": "evil",
+      "p": "rub",
+      "s": 0.5,
+      "y": 1280
+     }
+    ],
+    "tx": [
+     {
+      "k": "t",
+      "t": "63% STACKED LOANS",
+      "y": 429,
+      "size": 84
+     },
+     {
+      "k": "sub",
+      "t": "AT SOME POINT IN THE YEAR",
+      "y": 495,
+      "size": 44,
+      "c": "#FFC93C"
+     }
+    ],
+    "cols": 10,
+    "gs": 0.75,
+    "gy": 640,
+    "note": "CFPB, January 2025 report (2022 data)",
+    "sfx": [
+     [
+      "jingle",
+      0.2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "who": "dex",
+   "text": "So I should count the whole price, not the tiny one?",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "dex",
+      "x": 330,
+      "m": "happy",
+      "p": [
+       [
+        0,
+        "think"
+       ],
+       [
+        0.4,
+        "right"
+       ]
+      ],
+      "look": [
+       0.7,
+       0
+      ]
+     }
+    ],
+    "items": [
+     {
+      "p": "tag",
+      "x": 760,
+      "y": 800,
+      "s": 1,
+      "t": "$25",
+      "old": true,
+      "out": 0.5
+     },
+     {
+      "p": "tag",
+      "x": 760,
+      "y": 800,
+      "s": 1.2,
+      "t": "$100",
+      "at": 0.5
+     }
+    ],
+    "tx": [],
+    "fx": [],
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "who": "slick",
+   "text": "Stop doing math in my store!",
+   "visual": {
+    "type": "kit",
+    "bg": "mall",
+    "chars": [
+     {
+      "w": "slick",
+      "x": 540,
+      "m": "angry",
+      "p": "up",
+      "s": 1.05,
+      "y": 1410,
+      "act": "shake"
+     }
+    ],
+    "items": [],
+    "tx": [],
+    "fx": [],
+    "z1": 1.12,
+    "sfx": []
+   }
+  },
+  {
+   "id": "s8",
+   "who": "dex",
+   "text": "What's the most plans you've had at once? Follow for more!",
+   "visual": {
+    "type": "kcta",
+    "q": "MOST PLANS YOU|HAD AT ONCE?",
+    "bg": "mall",
+    "gag": "peek",
+    "sfx": [
+     [
+      "pop",
+      0.5,
+      0.45
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "\"It's only $25\" 🛍️ What's the most pay-later plans you've had at once? 👇 #buynowpaylater #bnpl #shopping #personalfinance #moneytok",
+ "sources": [
+  "CFPB, 'Consumer Use of Buy Now, Pay Later and Other Unsecured Debt' (Jan 2025): about 63% of BNPL borrowers had multiple simultaneous loans at some point during 2022. https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf",
+  "Example math: 4 x $25 = $100 per item; 4 plans x $25 due the same week = $100"
+ ],
+ "youtube": {
+  "title": "Four tiny payments #shorts",
+  "description": "How buy now, pay later plans stack up.\n\nSources and math:\n- CFPB, 'Consumer Use of Buy Now, Pay Later and Other Unsecured Debt' (Jan 2025): about 63% of BNPL borrowers had multiple simultaneous loans at some point during 2022. https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf\n- Example math: 4 x $25 = $100 per item; 4 plans x $25 due the same week = $100\n\nEducational content, not financial advice. Voice is AI-generated.",
+  "tags": [
+   "buy now pay later",
+   "BNPL",
+   "shopping",
+   "budgeting",
+   "personal finance"
+  ]
+ }
+}
