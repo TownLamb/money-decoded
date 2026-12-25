@@ -352,11 +352,549 @@
       ]
     },
     {
-      "id": "plan-2026-12-30",
+      "id": "017-roth-vs-traditional",
       "date": "2026-12-30",
-      "title": "Roth vs traditional: what's the difference?",
+      "title": "Pay me now or pay me later",
       "kind": "money",
-      "status": "planned"
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/017-roth-vs-traditional.mp4",
+        "caption": "Pay taxes now or pay taxes later? 🚪🚪 Door 1 or door 2? 👇 #rothira #ira #retirement #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/017-roth-vs-traditional.mp4"
+      },
+      "sources": [
+        "IRS IR-2026-136 (Nov 12, 2026): IRA limit stays $7,500 for 2027; Roth contributions phase out by income. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "Traditional contributions may be deductible (depends on income and workplace plans) and withdrawals are generally taxed. Roth contributions are after tax and qualified withdrawals are tax-free (generally age 59 1/2 and 5 years). The limit is shared across all your IRAs and can't be more than your earned income."
+      ]
+    },
+    {
+      "id": "018-subscriptions",
+      "date": "2026-12-31",
+      "title": "The free trial trap",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/018-subscriptions.mp4",
+        "caption": "Free trial. Day 8. Ka-ching. 💸 How many subscriptions are you paying for? 👇 #subscriptions #freetrial #budgeting #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/018-subscriptions.mp4"
+      },
+      "sources": [
+        "Math with example prices: 5 subscriptions x $16 = $80 a month; $80 x 12 = $960 a year. The apps shown are made up."
+      ]
+    },
+    {
+      "id": "019-gym-membership",
+      "date": "2027-01-01",
+      "title": "The gym loves it when you don't go",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/019-gym-membership.mp4",
+        "caption": "The gym's favorite customer is the one who never shows up 🏋️ How many times did you go last month? Be honest 👇 #gym #newyear #gymmembership #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/019-gym-membership.mp4"
+      },
+      "sources": [
+        "DellaVigna & Malmendier, 'Paying Not to Go to the Gym', American Economic Review 96(3), 2006: members on monthly contracts over $70 went 4.3 times a month on average and paid more than $17 per expected visit, when a 10-visit pass cost $10 per visit. Three U.S. clubs. https://eml.berkeley.edu/~ulrike/Papers/gym.pdf",
+        "Example math: $70 / 4 visits = $17.50"
+      ]
+    },
+    {
+      "id": "020-buy-now-pay-later",
+      "date": "2027-01-02",
+      "title": "Four tiny payments",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/020-buy-now-pay-later.mp4",
+        "caption": "\"It's only $25\" 🛍️ What's the most pay-later plans you've had at once? 👇 #buynowpaylater #bnpl #shopping #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/020-buy-now-pay-later.mp4"
+      },
+      "sources": [
+        "CFPB, 'Consumer Use of Buy Now, Pay Later and Other Unsecured Debt' (Jan 2025): about 63% of BNPL borrowers had multiple simultaneous loans at some point during 2022. https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf",
+        "Example math: 4 x $25 = $100 per item; 4 plans x $25 due the same week = $100"
+      ]
+    },
+    {
+      "id": "021-powerball-odds",
+      "date": "2027-01-03",
+      "title": "1 in 292 million",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/021-powerball-odds.mp4",
+        "caption": "Buying one ticket every second would take 9 years to cover them all 🎟️ What would you do first with the jackpot? 👇 #powerball #lottery #odds #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/021-powerball-odds.mp4"
+      },
+      "sources": [
+        "Math: Powerball picks 5 of 69 numbers plus 1 of 26. C(69,5) = 11,238,513; x 26 = 292,201,338 combinations",
+        "Math: 292,201,338 seconds / 31,557,600 per year = 9.3 years; $10 x 52 weeks = $520",
+        "Not affiliated with any lottery. If gambling stops being fun, call 1-800-GAMBLER."
+      ]
+    },
+    {
+      "id": "022-tax-refund",
+      "date": "2027-01-04",
+      "title": "Thanks for the free loan",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/022-tax-refund.mp4",
+        "caption": "You threw a party for your own money 🎉 Big refund or bigger paychecks? 👇 #taxrefund #taxes #paycheck #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/022-tax-refund.mp4"
+      },
+      "sources": [
+        "IRS filing season statistics, week ending Oct 16, 2026: average refund $3,366. https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026",
+        "Math: $3,366 / 12 = $280.50 a month",
+        "Some refunds include refundable credits, not just extra withholding. The IRS can owe interest when it pays a refund late."
+      ]
+    },
+    {
+      "id": "023-title-loan",
+      "date": "2027-01-05",
+      "title": "Nice car. My car.",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/023-title-loan.mp4",
+        "caption": "Borrow $700. Lose the car. 🚗💨 Would you risk it? 👇 #titleloan #debt #carloan #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/023-title-loan.mp4"
+      },
+      "sources": [
+        "CFPB (May 2016): one in five single-payment auto title loan borrowers have their vehicle seized; typical loan about $700 at about 300% APR; more than four in five loans are not repaid in a single payment. Loans studied were from 2010-2013. https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-one-five-auto-title-loan-borrowers-have-vehicle-seized-failing-repay-debt/",
+        "Math: 300% / 12 = 25% a month; 25% x $700 = $175"
+      ]
+    },
+    {
+      "id": "024-mcdonalds-rent",
+      "date": "2027-01-06",
+      "title": "McDonald's biggest secret isn't food",
+      "kind": "company",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/024-mcdonalds-rent.mp4",
+        "caption": "McDonald's made $10.4 BILLION in rent 🍔🏠 Which company should we decode next? 👇 #mcdonalds #business #howcompaniesmakemoney #realestate #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/024-mcdonalds-rent.mp4"
+      },
+      "sources": [
+        "McDonald's Corporation FY2025 Form 10-K, Franchise Arrangements note: rents $10,442 million, royalties $6,018 million, as compiled at https://www.crowdfundedwealth.com/articles/how-mcdonalds-makes-money-real-estate-10-k; franchised revenue $16,548 million matches https://app.edgar.tools/companies/MCD",
+        "Not every franchise pays rent: 22,570 of 45,356 restaurants were conventional franchises at the end of 2025; the other franchised restaurants pay royalties only. Not affiliated with McDonald's."
+      ]
+    },
+    {
+      "id": "025-401k-cash-out",
+      "date": "2027-01-07",
+      "title": "Congrats on the new job!",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/025-401k-cash-out.mp4",
+        "caption": "New job? Don't let him near your old 401(k) 🥚 Ever cashed one out? 👇 #401k #newjob #retirement #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/025-401k-cash-out.mp4"
+      },
+      "sources": [
+        "IRS Topic no. 413 and 558: early distributions before age 59 1/2 generally face a 10% additional tax (exceptions apply, including some for people who leave a job at 55 or later); cash paid to you is subject to 20% mandatory withholding; a direct rollover avoids that withholding. https://www.irs.gov/taxtopics/tc413",
+        "Example math: $10,000, 22% bracket: $1,000 + $2,200 = $3,200. State tax not included. Rolling a traditional 401(k) into a Roth account is taxable."
+      ]
+    },
+    {
+      "id": "026-fund-fees",
+      "date": "2027-01-08",
+      "title": "The 1% that bought my boat",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/026-fund-fees.mp4",
+        "caption": "A 1% fee doesn't sound like much. Then he bought a boat 🛥️ Do you know what your funds charge? 👇 #investing #fees #retirement #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/026-fund-fees.mp4"
+      },
+      "sources": [
+        "SEC Investor Bulletin, 'How Fees and Expenses Affect Your Investment Portfolio': $100,000 growing 4% a year for 20 years is about $208,000 with a 0.25% annual fee and about $179,000 with a 1% fee, a gap of nearly $30,000. Hypothetical. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated"
+      ]
+    },
+    {
+      "id": "027-mortgage-interest",
+      "date": "2027-01-09",
+      "title": "Welcome to my house",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/027-mortgage-interest.mp4",
+        "caption": "First house payment: $1,625 for him, $271 for you 🏠 Rent or own right now? 👇 #mortgage #homebuying #interest #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/027-mortgage-interest.mp4"
+      },
+      "sources": [
+        "Math, example loan: $300,000, 6.5% fixed, 30 years = $1,896.20 a month. Month 1 interest = $300,000 x 6.5% / 12 = $1,625.00; principal $271.20. Total interest $382,633.",
+        "Math: an extra $100 every month ends the loan in 312 months (4 years early) with $321,638 of interest, about $61,000 less. Taxes, insurance and fees not included."
+      ]
+    },
+    {
+      "id": "028-only-4-a-day",
+      "date": "2027-01-10",
+      "title": "Only $4 a day",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/028-only-4-a-day.mp4",
+        "caption": "\"Only $4 a day\" = $1,460 a year ☕ Which only-dollars-a-day deal got you? 👇 #marketing #shopping #budgeting #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/028-only-4-a-day.mp4"
+      },
+      "sources": [
+        "Math: $4 x 365 = $1,460; x 5 = $7,300; $9 x 52 = $468. The gadget is made up."
+      ]
+    },
+    {
+      "id": "029-price-in-hours",
+      "date": "2027-01-11",
+      "title": "That phone costs 50 hours",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/029-price-in-hours.mp4",
+        "caption": "Stop looking at the price. Look at the hours ⏰ What did you buy that was totally worth it? 👇 #spending #mindfulspending #budgeting #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/029-price-in-hours.mp4"
+      },
+      "sources": [
+        "Math at an example wage of $20 an hour, before taxes: $1,000 / $20 = 50 hours; $60 / $20 = 3; $140 / $20 = 7"
+      ]
+    },
+    {
+      "id": "030-snowball-vs-avalanche",
+      "date": "2027-01-12",
+      "title": "Which debt do you attack first?",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/030-snowball-vs-avalanche.mp4",
+        "caption": "Snowball ❄️ or avalanche 🏔️? One feels better, one costs less. Which team are you? 👇 #debtfree #debtsnowball #debtavalanche #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/030-snowball-vs-avalanche.mp4"
+      },
+      "sources": [
+        "Math, example debts: $2,000 at 10% (minimum $50) and $8,000 at 28% (minimum $200), paying $450 a month in total, interest compounded monthly.",
+        "Smallest first: first debt gone in month 9, all paid in 32 months, $3,987 interest. Highest rate first: all paid in 30 months, $3,263 interest. Difference $724."
+      ]
+    },
+    {
+      "id": "031-airline-points",
+      "date": "2027-01-13",
+      "title": "Airlines sell more than seats",
+      "kind": "company",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/031-airline-points.mp4",
+        "caption": "An airline made $8.2 BILLION from a credit card ✈️💳 Points or cash back? 👇 #airlines #delta #creditcardpoints #business #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/031-airline-points.mp4"
+      },
+      "sources": [
+        "Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): American Express remuneration up 11% to $8.2 billion; full-year operating income $5.8 billion. Card payments are revenue and operating income is after all costs, so the two aren't the same kind of number. https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+        "Not affiliated with Delta or American Express."
+      ]
+    },
+    {
+      "id": "032-store-credit-card",
+      "date": "2027-01-14",
+      "title": "Save 15% today only!",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/032-store-credit-card.mp4",
+        "caption": "\"Want to save 15% today?\" 🎣 Ever said yes at the register? 👇 #storecard #creditcard #shopping #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/032-store-credit-card.mp4"
+      },
+      "sources": [
+        "CFPB Consumer Credit Card Market Report (Dec 2025): average APR in 2024 was 31.3% for private label (store) cards and 25.2% for general purpose cards. https://files.consumerfinance.gov/f/documents/cfpb_consumer-credit-card-market-report_2025-12.pdf",
+        "Math: 15% of $200 = $30; $170 x 31.3% = $53.21 simple interest over one year, a little more with compounding"
+      ]
+    },
+    {
+      "id": "033-social-security-age",
+      "date": "2027-01-15",
+      "title": "Grandma vs. Slick",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/033-social-security-age.mp4",
+        "caption": "He tried to rush Grandma. Bad idea 👵 62, 67 or 70? 👇 #socialsecurity #retirement #grandma #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/033-social-security-age.mp4"
+      },
+      "sources": [
+        "SSA: benefits can start at 62 with up to a 30% cut for people whose full retirement age is 67 (born 1960 or later). https://www.ssa.gov/faqs/en/questions/KA-03391.html",
+        "Congressional Research Service R47151: delayed retirement credit of 8% a year up to age 70. https://sgp.fas.org/crs/misc/R47151.pdf",
+        "Math on a $1,000 full benefit: 62 = $700, 67 = $1,000, 70 = $1,240. $1,240 - $700 = $540. Before cost-of-living adjustments. Waiting means fewer checks, so more per month isn't always more in total."
+      ]
+    },
+    {
+      "id": "034-imposter-scams",
+      "date": "2027-01-16",
+      "title": "Hello, this is your bank",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/034-imposter-scams.mp4",
+        "caption": "\"Hello, this is your bank...\" 📞 What's the wildest scam call you've gotten? 👇 #scamalert #scams #fraud #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/034-imposter-scams.mp4"
+      },
+      "sources": [
+        "FTC (June 2026): people reported losing $3.5 billion to imposter scams in 2025, the most reported fraud category, with more than 1 million reports. https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+        "Report fraud at https://reportfraud.ftc.gov"
+      ]
+    },
+    {
+      "id": "035-loss-math",
+      "date": "2027-01-17",
+      "title": "Lose half, gain half. Even?",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/035-loss-math.mp4",
+        "caption": "Lose 50%, gain 50%... are you even? 🤔 Be honest, did you get it right? 👇 #investing #math #stockmarket #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/035-loss-math.mp4"
+      },
+      "sources": [
+        "Math: gain needed = loss / (1 - loss). 10% -> 11.1%, 20% -> 25%, 50% -> 100%. $1,000 -> $500 -> $750."
+      ]
+    },
+    {
+      "id": "036-trade-in-trap",
+      "date": "2027-01-18",
+      "title": "Paying for a car you don't have",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/036-trade-in-trap.mp4",
+        "caption": "Paying for two cars, driving one 🚗🚗 Ever been underwater on a loan? 👇 #carloan #tradein #carbuying #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/036-trade-in-trap.mp4"
+      },
+      "sources": [
+        "Example math: owe $22,000, car worth $17,000 = $5,000 negative equity. Rolled into a $30,000 purchase = $35,000 borrowed (before tax, fees and any down payment)."
+      ]
+    },
+    {
+      "id": "037-rent-to-own",
+      "date": "2027-01-19",
+      "title": "The $3,120 TV",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/037-rent-to-own.mp4",
+        "caption": "Only $30 a week... for 104 weeks 📺 Rent it now or wait 40 weeks? 👇 #renttoown #tv #budgeting #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/037-rent-to-own.mp4"
+      },
+      "sources": [
+        "Example math: $30 x 104 weeks = $3,120; minus a $1,200 cash price = $1,920 extra. $1,200 / $30 = 40 weeks. Real contracts vary, and many let you return the item."
+      ]
+    },
+    {
+      "id": "038-how-visa-makes-money",
+      "date": "2027-01-20",
+      "title": "Visa never lent you a penny",
+      "kind": "company",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/038-how-visa-makes-money.mp4",
+        "caption": "Visa made $45.9 BILLION without lending you a cent 💳 Which company next? 👇 #visa #creditcards #business #howcompaniesmakemoney #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/038-how-visa-makes-money.mp4"
+      },
+      "sources": [
+        "Visa fiscal 2026 results (Oct 27, 2026): net revenue $45.9 billion, GAAP net income $23.5 billion (51%). https://last10k.com/sec-filings/v/0001403161-26-000126.htm",
+        "281 billion processed transactions in fiscal 2026: Visa Q4 2026 earnings summary, https://www.alpha-sense.com/earnings/v/",
+        "Visa is a payments network; banks issue the cards and make the loans. Not affiliated with Visa."
+      ]
+    },
+    {
+      "id": "039-stacked-discounts",
+      "date": "2027-01-21",
+      "title": "50% + 20% is not 70%",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/039-stacked-discounts.mp4",
+        "caption": "50% off + extra 20% off = ??? 🏷️ Did you say 70 too? 👇 #sale #shopping #mathtok #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/039-stacked-discounts.mp4"
+      },
+      "sources": [
+        "Math: $100 x 50% = $50; $50 x 80% = $40, which is 60% off. Buy one get one half off, same price: $200 -> $150 = 25% off."
+      ]
+    },
+    {
+      "id": "040-free-shipping",
+      "date": "2027-01-22",
+      "title": "I spent $12 to save $6",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/040-free-shipping.mp4",
+        "caption": "He bought a foot candle to get free shipping 🦶🕯️ What did YOU add just to hit the minimum? 👇 #onlineshopping #freeshipping #shopping #personalfinance #moneytok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/040-free-shipping.mp4"
+      },
+      "sources": [
+        "Example math: $38 + $6 shipping = $44; $38 + $12 = $50 with free shipping; $50 - $44 = $6 more spent"
+      ]
+    },
+    {
+      "id": "041-capital-gains",
+      "date": "2027-01-23",
+      "title": "One day costs you $350",
+      "kind": "money",
+      "status": "ready",
+      "tiktok": {
+        "time": "7:00 PM",
+        "video": "videos/041-capital-gains.mp4",
+        "caption": "One day on the calendar = $350 in taxes 📅 Did you know about the one-year line? 👇 #capitalgains #taxes #investing #personalfinance #financetok",
+        "status": "ready"
+      },
+      "youtube": {
+        "time": "On standby",
+        "status": "standby",
+        "video": "videos/041-capital-gains.mp4"
+      },
+      "sources": [
+        "IRS Topic no. 409: assets held more than one year are long-term, one year or less short-term; the rate on most net capital gain is no higher than 15% for most individuals (0% and 20% also exist). Short-term gains are taxed as ordinary income. https://www.irs.gov/taxtopics/tc409",
+        "Example math: $5,000 x 22% = $1,100; $5,000 x 15% = $750; difference $350. Federal only, assuming the whole gain is taxed at those rates. Not advice to buy, sell or hold anything."
+      ]
     }
   ],
   "mix": "6 personal-money videos + 1 company video (Wednesdays) per week"
