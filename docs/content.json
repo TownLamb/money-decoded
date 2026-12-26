@@ -251,9 +251,11 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/012-savings-account.mp4"
+        "time": "Posted",
+        "status": "posted",
+        "video": "videos/012-savings-account.mp4",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=Vh6Pmn05ePs"
       },
       "sources": [
         "FDIC National Rates and Rate Caps via FRED (SNDR): national savings rate 0.38% in July 2026, shown as about 0.4%. https://fred.stlouisfed.org/series/SNDR",
