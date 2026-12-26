@@ -276,9 +276,11 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/013-paycheck.mp4"
+        "time": "Posted",
+        "status": "posted",
+        "video": "videos/013-paycheck.mp4",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=4rflIV3ZAzs"
       },
       "sources": [
         "IRS Topic no. 751: Social Security 6.2% and Medicare 1.45%, paid by the employee and matched by the employer. https://www.irs.gov/taxtopics/tc751",
