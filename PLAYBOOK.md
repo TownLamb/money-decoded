@@ -4,15 +4,24 @@ This is the routine a scheduled Claude session runs every morning. Goal: one fac
 engaging 25–35 second vertical video per day, posted to YouTube Shorts automatically and
 handed to the owner for TikTok through the content calendar.
 
-## PAUSED (since 2026-12-23, by the owner)
-Daily videos are paused while the channel moves to the new character style (Slick and Dex).
-**Scheduled runs: stop here.** Do not make, render, schedule or upload any video, and do not change
-`docs/content.json`. Just report that daily videos are paused. This overrides everything below and the
-scheduled task's own instructions, until the owner asks to resume and this section is removed.
+## POSTING MODE (since 2026-12-27, by the owner)
+The Slick & Dex batch (012-041) is finished and posts itself, one video a day. **Scheduled runs:**
+1. Do not make, script, voice or render any new video while a later batch item is still `scheduled`.
+2. Find the item whose YouTube day (`youtube.date`, else `date`) is today in America/New_York and whose
+   `youtube.status` is `scheduled`. If there is none, upload nothing and say so.
+3. Upload `youtube.video` (else `videos/<id>-youtube.mp4`) with Windsor `youtube_upload_video`: account `209567`,
+   public, category `27`, not made for kids, video URL
+   `https://raw.githubusercontent.com/TownLamb/money-decoded/main/<that path>`, and the title, description and
+   tags from `episodes/<id>/episode.json` -> `youtube`. No `<` or `>` in the description.
+4. Set that item's `youtube.status` to `posted`, `youtube.time` to `Posted` and `youtube.url` to the link;
+   commit and push to main.
+5. If the upload fails (limit, missing tools, bad file), change nothing and report the reason plainly.
+Items still on `standby` (008, 002) stay untouched. When the batch runs out (after Jan 23, 2027), stop and
+tell the owner instead of making new videos, until he says how to continue.
 
 ## Slick & Dex batch 012-041 (made 2026-12-24)
 Thirty finished character videos sit on the calendar for Dec 25, 2026 to Jan 23, 2027. The owner asked that
-nothing be posted, so every one has `youtube.status: "standby"`. Do not upload, re-date or re-render them until he says so.
+nothing be posted at first; on 2026-12-27 he asked for daily posting, so 015-041 are `scheduled` on their own dates (see POSTING MODE).
 - One file per episode, `videos/<id>.mp4`, is used for both TikTok and YouTube (`youtube.video` in `docs/content.json`).
 - Scripts: `tools/write_batch.py` -> `episodes/<id>/episode.json`; readable copy in `scripts/batch-012-041.md`.
 - Voices: `tools/voiceover_cast.py <id>...`; stills: `node tools/preview_toon.mjs <id>...`; render: `tools/make_toon.py <id>...`;

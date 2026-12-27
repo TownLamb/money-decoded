@@ -301,9 +301,11 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/014-emergency-fund.mp4"
+        "time": "Posted",
+        "status": "posted",
+        "video": "videos/014-emergency-fund.mp4",
+        "date": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=N7sOmkdkaCw"
       },
       "sources": [
         "Federal Reserve, Economic Well-Being of U.S. Households in 2025 (May 2026): 63% would cover a $400 emergency expense using cash or its equivalent, so 37% would not. Some of them could still pay another way. https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm",
@@ -323,9 +325,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/015-inflation.mp4"
+        "time": "Dec 28",
+        "status": "scheduled",
+        "video": "videos/015-inflation.mp4",
+        "date": "2026-12-28"
       },
       "sources": [
         "U.S. Bureau of Labor Statistics, CPI for November 2026 (released Dec 10, 2026): all items up 3.7% over 12 months. https://www.bls.gov/news.release/archives/cpi_12102026.htm",
@@ -345,9 +348,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/016-car-loan.mp4"
+        "time": "Dec 29",
+        "status": "scheduled",
+        "video": "videos/016-car-loan.mp4",
+        "date": "2026-12-29"
       },
       "sources": [
         "Math: $30,000 at 7.5% fixed. 48 months = $725.37/mo, $4,818 interest. 84 months = $460.15/mo, $8,652 interest. Difference $3,834.",
@@ -368,9 +372,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/017-roth-vs-traditional.mp4"
+        "time": "Dec 30",
+        "status": "scheduled",
+        "video": "videos/017-roth-vs-traditional.mp4",
+        "date": "2026-12-30"
       },
       "sources": [
         "IRS IR-2026-136 (Nov 12, 2026): IRA limit stays $7,500 for 2027; Roth contributions phase out by income. https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
@@ -390,9 +395,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/018-subscriptions.mp4"
+        "time": "Dec 31",
+        "status": "scheduled",
+        "video": "videos/018-subscriptions.mp4",
+        "date": "2026-12-31"
       },
       "sources": [
         "Math with example prices: 5 subscriptions x $16 = $80 a month; $80 x 12 = $960 a year. The apps shown are made up."
@@ -411,9 +417,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/019-gym-membership.mp4"
+        "time": "Jan 1",
+        "status": "scheduled",
+        "video": "videos/019-gym-membership.mp4",
+        "date": "2027-01-01"
       },
       "sources": [
         "DellaVigna & Malmendier, 'Paying Not to Go to the Gym', American Economic Review 96(3), 2006: members on monthly contracts over $70 went 4.3 times a month on average and paid more than $17 per expected visit, when a 10-visit pass cost $10 per visit. Three U.S. clubs. https://eml.berkeley.edu/~ulrike/Papers/gym.pdf",
@@ -433,9 +440,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/020-buy-now-pay-later.mp4"
+        "time": "Jan 2",
+        "status": "scheduled",
+        "video": "videos/020-buy-now-pay-later.mp4",
+        "date": "2027-01-02"
       },
       "sources": [
         "CFPB, 'Consumer Use of Buy Now, Pay Later and Other Unsecured Debt' (Jan 2025): about 63% of BNPL borrowers had multiple simultaneous loans at some point during 2022. https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf",
@@ -455,9 +463,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/021-powerball-odds.mp4"
+        "time": "Jan 3",
+        "status": "scheduled",
+        "video": "videos/021-powerball-odds.mp4",
+        "date": "2027-01-03"
       },
       "sources": [
         "Math: Powerball picks 5 of 69 numbers plus 1 of 26. C(69,5) = 11,238,513; x 26 = 292,201,338 combinations",
@@ -478,9 +487,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/022-tax-refund.mp4"
+        "time": "Jan 4",
+        "status": "scheduled",
+        "video": "videos/022-tax-refund.mp4",
+        "date": "2027-01-04"
       },
       "sources": [
         "IRS filing season statistics, week ending Oct 16, 2026: average refund $3,366. https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026",
@@ -501,9 +511,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/023-title-loan.mp4"
+        "time": "Jan 5",
+        "status": "scheduled",
+        "video": "videos/023-title-loan.mp4",
+        "date": "2027-01-05"
       },
       "sources": [
         "CFPB (May 2016): one in five single-payment auto title loan borrowers have their vehicle seized; typical loan about $700 at about 300% APR; more than four in five loans are not repaid in a single payment. Loans studied were from 2010-2013. https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-one-five-auto-title-loan-borrowers-have-vehicle-seized-failing-repay-debt/",
@@ -523,9 +534,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/024-mcdonalds-rent.mp4"
+        "time": "Jan 6",
+        "status": "scheduled",
+        "video": "videos/024-mcdonalds-rent.mp4",
+        "date": "2027-01-06"
       },
       "sources": [
         "McDonald's Corporation FY2025 Form 10-K, Franchise Arrangements note: rents $10,442 million, royalties $6,018 million, as compiled at https://www.crowdfundedwealth.com/articles/how-mcdonalds-makes-money-real-estate-10-k; franchised revenue $16,548 million matches https://app.edgar.tools/companies/MCD",
@@ -545,9 +557,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/025-401k-cash-out.mp4"
+        "time": "Jan 7",
+        "status": "scheduled",
+        "video": "videos/025-401k-cash-out.mp4",
+        "date": "2027-01-07"
       },
       "sources": [
         "IRS Topic no. 413 and 558: early distributions before age 59 1/2 generally face a 10% additional tax (exceptions apply, including some for people who leave a job at 55 or later); cash paid to you is subject to 20% mandatory withholding; a direct rollover avoids that withholding. https://www.irs.gov/taxtopics/tc413",
@@ -567,9 +580,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/026-fund-fees.mp4"
+        "time": "Jan 8",
+        "status": "scheduled",
+        "video": "videos/026-fund-fees.mp4",
+        "date": "2027-01-08"
       },
       "sources": [
         "SEC Investor Bulletin, 'How Fees and Expenses Affect Your Investment Portfolio': $100,000 growing 4% a year for 20 years is about $208,000 with a 0.25% annual fee and about $179,000 with a 1% fee, a gap of nearly $30,000. Hypothetical. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated"
@@ -588,9 +602,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/027-mortgage-interest.mp4"
+        "time": "Jan 9",
+        "status": "scheduled",
+        "video": "videos/027-mortgage-interest.mp4",
+        "date": "2027-01-09"
       },
       "sources": [
         "Math, example loan: $300,000, 6.5% fixed, 30 years = $1,896.20 a month. Month 1 interest = $300,000 x 6.5% / 12 = $1,625.00; principal $271.20. Total interest $382,633.",
@@ -610,9 +625,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/028-only-4-a-day.mp4"
+        "time": "Jan 10",
+        "status": "scheduled",
+        "video": "videos/028-only-4-a-day.mp4",
+        "date": "2027-01-10"
       },
       "sources": [
         "Math: $4 x 365 = $1,460; x 5 = $7,300; $9 x 52 = $468. The gadget is made up."
@@ -631,9 +647,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/029-price-in-hours.mp4"
+        "time": "Jan 11",
+        "status": "scheduled",
+        "video": "videos/029-price-in-hours.mp4",
+        "date": "2027-01-11"
       },
       "sources": [
         "Math at an example wage of $20 an hour, before taxes: $1,000 / $20 = 50 hours; $60 / $20 = 3; $140 / $20 = 7"
@@ -652,9 +669,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/030-snowball-vs-avalanche.mp4"
+        "time": "Jan 12",
+        "status": "scheduled",
+        "video": "videos/030-snowball-vs-avalanche.mp4",
+        "date": "2027-01-12"
       },
       "sources": [
         "Math, example debts: $2,000 at 10% (minimum $50) and $8,000 at 28% (minimum $200), paying $450 a month in total, interest compounded monthly.",
@@ -674,9 +692,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/031-airline-points.mp4"
+        "time": "Jan 13",
+        "status": "scheduled",
+        "video": "videos/031-airline-points.mp4",
+        "date": "2027-01-13"
       },
       "sources": [
         "Delta Air Lines, December quarter and full-year 2025 results (Jan 13, 2026): American Express remuneration up 11% to $8.2 billion; full-year operating income $5.8 billion. Card payments are revenue and operating income is after all costs, so the two aren't the same kind of number. https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
@@ -696,9 +715,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/032-store-credit-card.mp4"
+        "time": "Jan 14",
+        "status": "scheduled",
+        "video": "videos/032-store-credit-card.mp4",
+        "date": "2027-01-14"
       },
       "sources": [
         "CFPB Consumer Credit Card Market Report (Dec 2025): average APR in 2024 was 31.3% for private label (store) cards and 25.2% for general purpose cards. https://files.consumerfinance.gov/f/documents/cfpb_consumer-credit-card-market-report_2025-12.pdf",
@@ -718,9 +738,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/033-social-security-age.mp4"
+        "time": "Jan 15",
+        "status": "scheduled",
+        "video": "videos/033-social-security-age.mp4",
+        "date": "2027-01-15"
       },
       "sources": [
         "SSA: benefits can start at 62 with up to a 30% cut for people whose full retirement age is 67 (born 1960 or later). https://www.ssa.gov/faqs/en/questions/KA-03391.html",
@@ -741,9 +762,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/034-imposter-scams.mp4"
+        "time": "Jan 16",
+        "status": "scheduled",
+        "video": "videos/034-imposter-scams.mp4",
+        "date": "2027-01-16"
       },
       "sources": [
         "FTC (June 2026): people reported losing $3.5 billion to imposter scams in 2025, the most reported fraud category, with more than 1 million reports. https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
@@ -763,9 +785,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/035-loss-math.mp4"
+        "time": "Jan 17",
+        "status": "scheduled",
+        "video": "videos/035-loss-math.mp4",
+        "date": "2027-01-17"
       },
       "sources": [
         "Math: gain needed = loss / (1 - loss). 10% -> 11.1%, 20% -> 25%, 50% -> 100%. $1,000 -> $500 -> $750."
@@ -784,9 +807,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/036-trade-in-trap.mp4"
+        "time": "Jan 18",
+        "status": "scheduled",
+        "video": "videos/036-trade-in-trap.mp4",
+        "date": "2027-01-18"
       },
       "sources": [
         "Example math: owe $22,000, car worth $17,000 = $5,000 negative equity. Rolled into a $30,000 purchase = $35,000 borrowed (before tax, fees and any down payment)."
@@ -805,9 +829,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/037-rent-to-own.mp4"
+        "time": "Jan 19",
+        "status": "scheduled",
+        "video": "videos/037-rent-to-own.mp4",
+        "date": "2027-01-19"
       },
       "sources": [
         "Example math: $30 x 104 weeks = $3,120; minus a $1,200 cash price = $1,920 extra. $1,200 / $30 = 40 weeks. Real contracts vary, and many let you return the item."
@@ -826,9 +851,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/038-how-visa-makes-money.mp4"
+        "time": "Jan 20",
+        "status": "scheduled",
+        "video": "videos/038-how-visa-makes-money.mp4",
+        "date": "2027-01-20"
       },
       "sources": [
         "Visa fiscal 2026 results (Oct 27, 2026): net revenue $45.9 billion, GAAP net income $23.5 billion (51%). https://last10k.com/sec-filings/v/0001403161-26-000126.htm",
@@ -849,9 +875,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/039-stacked-discounts.mp4"
+        "time": "Jan 21",
+        "status": "scheduled",
+        "video": "videos/039-stacked-discounts.mp4",
+        "date": "2027-01-21"
       },
       "sources": [
         "Math: $100 x 50% = $50; $50 x 80% = $40, which is 60% off. Buy one get one half off, same price: $200 -> $150 = 25% off."
@@ -870,9 +897,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/040-free-shipping.mp4"
+        "time": "Jan 22",
+        "status": "scheduled",
+        "video": "videos/040-free-shipping.mp4",
+        "date": "2027-01-22"
       },
       "sources": [
         "Example math: $38 + $6 shipping = $44; $38 + $12 = $50 with free shipping; $50 - $44 = $6 more spent"
@@ -891,9 +919,10 @@
         "status": "ready"
       },
       "youtube": {
-        "time": "On standby",
-        "status": "standby",
-        "video": "videos/041-capital-gains.mp4"
+        "time": "Jan 23",
+        "status": "scheduled",
+        "video": "videos/041-capital-gains.mp4",
+        "date": "2027-01-23"
       },
       "sources": [
         "IRS Topic no. 409: assets held more than one year are long-term, one year or less short-term; the rate on most net capital gain is no higher than 15% for most individuals (0% and 20% also exist). Short-term gains are taxed as ordinary income. https://www.irs.gov/taxtopics/tc409",
