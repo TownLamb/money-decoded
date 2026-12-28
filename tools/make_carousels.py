@@ -37,7 +37,7 @@ CSS = """
 body{width:1080px;height:1920px;overflow:hidden;font-family:I;color:#111;background:#FFF6E6;position:relative}
 .dots{position:absolute;inset:0;background-image:radial-gradient(#0000000f 3px,transparent 3px);background-size:44px 44px}
 .blob{position:absolute;width:1500px;height:1500px;border-radius:50%%;left:-210px;top:-980px;background:var(--c)}
-.handle{position:absolute;top:150px;left:0;right:0;text-align:center}
+.handle{position:absolute;top:1560px;left:0;right:0;text-align:center}
 .handle span{font:900 34px I;background:#fff;border:5px solid #111;border-radius:40px;padding:6px 26px;box-shadow:6px 7px 0 #111}
 .tag{position:absolute;top:300px;left:90px;font:900 30px I;letter-spacing:4px;color:#fff;text-transform:uppercase}
 .count{position:absolute;top:300px;right:90px;font:900 30px I;color:#fff}
@@ -45,17 +45,17 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:I;color:#111;backgro
 .txt{font:900 90px/1.12 I;letter-spacing:-1.5px}
 .hl{color:var(--c);font-family:A;font-weight:400;font-size:1.32em;letter-spacing:0;line-height:1;white-space:nowrap}
 .icon{position:absolute;right:70px;top:-170px;width:260px;height:260px;transform:rotate(6deg)}
-.bar{position:absolute;bottom:430px;left:120px;right:120px;display:flex;gap:14px}
+.bar{position:absolute;top:1430px;left:120px;right:120px;display:flex;gap:14px}
 .bar i{flex:1;height:14px;border-radius:7px;background:#11111122}.bar i.on{background:#111}
-.swipe{position:absolute;bottom:330px;left:0;right:0;text-align:center;font:900 34px I;color:#111}
+.swipe{position:absolute;top:1478px;left:0;right:0;text-align:center;font:900 34px I;color:#111}
 /* hook */
 body.hook{background:var(--c)}
 .hook .big{position:absolute;top:520px;left:0;right:0;text-align:center;font:400 var(--bs)/1 A;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke;text-shadow:14px 16px 0 #111}
 .hook .unit{position:absolute;top:840px;left:0;right:0;text-align:center;font:400 120px/1 A;color:#FFE14D;-webkit-text-stroke:8px #111;paint-order:stroke;text-shadow:10px 12px 0 #111}
 .hook .sub{position:absolute;top:1010px;left:110px;right:110px;text-align:center;font:900 62px/1.18 I;color:#fff}
 .hook .hl{color:#FFE14D}
-.hook .swipe{bottom:250px}
-.hook .icon{right:auto;left:400px;top:1260px;width:280px;height:280px;transform:rotate(-4deg)}
+.hook .swipe{top:1478px}
+.hook .icon{right:auto;left:430px;top:1215px;width:220px;height:220px;transform:rotate(-4deg)}
 .hook .ribbon{position:absolute;top:330px;left:0;right:0;text-align:center}
 .hook .ribbon span{font:900 36px I;letter-spacing:5px;background:#111;color:#fff;padding:12px 30px;border-radius:10px}
 /* end */
