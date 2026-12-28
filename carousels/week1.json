@@ -1,0 +1,240 @@
+[
+ {
+  "n": 1,
+  "slug": "car",
+  "name": "Your car",
+  "icon": "car",
+  "color": "#2D7FF9",
+  "emoji": "🚗💸⛽",
+  "slides": [
+   {
+    "big": "$1,071",
+    "unit": "A MONTH",
+    "sub": "What the average new car **really** costs you."
+   },
+   {
+    "text": "It's not just the payment. AAA adds up everything: **$12,863** a year."
+   },
+   {
+    "text": "The biggest cost isn't gas. It's the car losing value: **$4,422** a year."
+   },
+   {
+    "text": "Then insurance, gas, repairs, tires, registration and loan interest."
+   },
+   {
+    "text": "That's money you never see leave, because it's hiding in the car's **value.**"
+   },
+   {
+    "text": "The move: a 2–3 year old car lets someone else take the **biggest drop.**"
+   },
+   {
+    "text": "What does your car really cost you each month? 👇",
+    "note": "AAA Your Driving Costs, 2026. Average new car."
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "minimum-payment",
+  "name": "Credit card minimums",
+  "icon": "card",
+  "color": "#E63946",
+  "emoji": "💳🔥😬",
+  "slides": [
+   {
+    "big": "19 YEARS",
+    "unit": "TO PAY OFF $5,000",
+    "sub": "if you only pay the **minimum.**"
+   },
+   {
+    "text": "The average card charging interest is at about **22%** APR."
+   },
+   {
+    "text": "Pay just the minimum on $5,000 and you pay about **$8,100** in interest."
+   },
+   {
+    "text": "That's more in interest than you **borrowed.**"
+   },
+   {
+    "text": "Pay a flat **$200** a month instead."
+   },
+   {
+    "text": "Done in about **3 years.** Interest: about $1,750."
+   },
+   {
+    "text": "Did you know minimums take this long? 👇",
+    "note": "Example: 22% APR, minimum = 1% + interest. Federal Reserve G.19."
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "subscriptions",
+  "name": "Subscriptions",
+  "icon": "phone",
+  "color": "#6C4CF1",
+  "emoji": "📺🎵📦",
+  "slides": [
+   {
+    "big": "$219",
+    "unit": "A MONTH",
+    "sub": "on subscriptions. Most people guess **$86.**"
+   },
+   {
+    "text": "People were asked to guess their monthly total. Average guess: **$86.**"
+   },
+   {
+    "text": "When they added it up for real: **$219.**"
+   },
+   {
+    "text": "That's **$133** a month they didn't know about."
+   },
+   {
+    "text": "Or **$1,596** a year."
+   },
+   {
+    "text": "The move: open your bank app, search \"monthly\" and cancel **one** today."
+   },
+   {
+    "text": "How many subscriptions do you pay for? 👇",
+    "note": "C+R Research subscription survey."
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "tax-refund",
+  "name": "Your tax refund",
+  "icon": "receipt",
+  "color": "#1FBF75",
+  "emoji": "💵🏛️🎁",
+  "slides": [
+   {
+    "big": "$3,167",
+    "unit": "REFUND",
+    "sub": "That's not a bonus. It's **your** money, back."
+   },
+   {
+    "text": "In 2025, the average tax refund was **$3,167.**"
+   },
+   {
+    "text": "That's about **$264** a month taken from your paychecks."
+   },
+   {
+    "text": "The government held it all year and paid you **0%** interest."
+   },
+   {
+    "text": "A refund means too much tax came out of each check. Your W-4 controls that."
+   },
+   {
+    "text": "Some people like the forced savings. Just know what it **is.**"
+   },
+   {
+    "text": "Do you spend your refund or save it? 👇",
+    "note": "IRS 2025 filing season statistics."
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "overdraft",
+  "name": "Overdraft fees",
+  "icon": "bank",
+  "color": "#FF7A1A",
+  "emoji": "🏦💸😤",
+  "slides": [
+   {
+    "big": "17,000%",
+    "unit": "INTEREST",
+    "sub": "from one small card **swipe.**"
+   },
+   {
+    "text": "Your balance is low. You swipe your debit card for **$24.**"
+   },
+   {
+    "text": "The bank lets it go through and charges a **$34** overdraft fee."
+   },
+   {
+    "text": "You pay it back in 3 days. As a loan, that's about **17,000%** APR."
+   },
+   {
+    "text": "The average overdraft fee today is still about **$27.**"
+   },
+   {
+    "text": "The move: turn off overdraft coverage for debit. The swipe just gets **declined.**"
+   },
+   {
+    "text": "Has a bank ever hit you with one? 👇",
+    "note": "CFPB study (2014); Bankrate 2025 fee survey."
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "coffee-habit",
+  "name": "The coffee habit",
+  "icon": "coffee",
+  "color": "#8B5A2B",
+  "emoji": "☕💸📈",
+  "slides": [
+   {
+    "big": "$185,537",
+    "unit": "",
+    "sub": "What a **$5** a day coffee habit could become."
+   },
+   {
+    "text": "$5 a day is **$1,825** a year."
+   },
+   {
+    "text": "Over 30 years you'd spend **$54,750** on coffee."
+   },
+   {
+    "text": "Invest that $5 a day at a 7% average return instead…"
+   },
+   {
+    "text": "…and it could grow to about **$185,537.**"
+   },
+   {
+    "text": "Not saying never buy coffee. Just know what it **costs.**"
+   },
+   {
+    "text": "Would you give up coffee for $185K? 👇",
+    "note": "Example math. 7% average yearly return, not guaranteed."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "rent",
+  "name": "The 30% rule",
+  "icon": "house",
+  "color": "#00A3D9",
+  "emoji": "🏠🔑💰",
+  "slides": [
+   {
+    "big": "30%",
+    "unit": "OF YOUR PAY",
+    "sub": "The most you should spend on rent. Here's the **math.**"
+   },
+   {
+    "text": "The rule of thumb: keep rent under **30%** of your gross pay."
+   },
+   {
+    "text": "Make $40,000 a year? Aim for under **$1,000** a month."
+   },
+   {
+    "text": "$50,000 a year? Under **$1,250.**"
+   },
+   {
+    "text": "$60,000 a year? Under **$1,500.**"
+   },
+   {
+    "text": "Over 30%? You're \"cost burdened.\" Everything else gets **squeezed.**"
+   },
+   {
+    "text": "What % of your pay goes to rent? 👇",
+    "note": "30% of gross income, a common housing benchmark."
+   }
+  ]
+ }
+]

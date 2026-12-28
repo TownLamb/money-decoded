@@ -19,6 +19,11 @@ The Slick & Dex batch (012-041) is finished and posts itself, one video a day. *
 Items still on `standby` (008, 002) stay untouched. When the batch runs out (after Jan 23, 2027), stop and
 tell the owner instead of making new videos, until he says how to continue.
 
+## TikTok: still carousels (since 2026-12-28, by the owner)
+TikTok now gets the "What It Really Costs" photo carousels (`carousels/`, made by `tools/make_carousels.py`
+from `carousels/week1.json`), posted by hand from the calendar page. The Slick & Dex videos go to YouTube only:
+their TikTok entries were moved to `tiktok_off`. Never post Money Decoded to TikTok via Windsor.
+
 ## Slick & Dex batch 012-041 (made 2026-12-24)
 Thirty finished character videos sit on the calendar for Dec 25, 2026 to Jan 23, 2027. The owner asked that
 nothing be posted at first; on 2026-12-27 he asked for daily posting, so 015-041 are `scheduled` on their own dates (see POSTING MODE).
