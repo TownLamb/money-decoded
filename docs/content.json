@@ -331,7 +331,8 @@
           "carousels/day1-car/05.png",
           "carousels/day1-car/06.png",
           "carousels/day1-car/07.png"
-        ]
+        ],
+        "title": "What your car REALLY costs you every month 🚗"
       },
       "sources": [
         "AAA Your Driving Costs 2026"
@@ -379,7 +380,8 @@
           "carousels/day2-minimum-payment/05.png",
           "carousels/day2-minimum-payment/06.png",
           "carousels/day2-minimum-payment/07.png"
-        ]
+        ],
+        "title": "19 years to pay off $5,000?! 💳"
       },
       "sources": [
         "Federal Reserve G.19 (July 2026); payoff math by Claude"
@@ -428,7 +430,8 @@
           "carousels/day3-subscriptions/05.png",
           "carousels/day3-subscriptions/06.png",
           "carousels/day3-subscriptions/07.png"
-        ]
+        ],
+        "title": "You're spending $133 more than you think 📺"
       },
       "sources": [
         "C+R Research subscription survey"
@@ -476,7 +479,8 @@
           "carousels/day4-tax-refund/05.png",
           "carousels/day4-tax-refund/06.png",
           "carousels/day4-tax-refund/07.png"
-        ]
+        ],
+        "title": "Your tax refund is NOT a bonus 💵"
       },
       "sources": [
         "IRS 2025 filing season statistics"
@@ -523,7 +527,8 @@
           "carousels/day5-overdraft/05.png",
           "carousels/day5-overdraft/06.png",
           "carousels/day5-overdraft/07.png"
-        ]
+        ],
+        "title": "The 17,000% fee your bank hopes you miss 🏦"
       },
       "sources": [
         "CFPB (2014)",
@@ -572,7 +577,8 @@
           "carousels/day6-coffee-habit/05.png",
           "carousels/day6-coffee-habit/06.png",
           "carousels/day6-coffee-habit/07.png"
-        ]
+        ],
+        "title": "The $185,000 coffee habit ☕"
       },
       "sources": [
         "Example math: $5/day invested monthly at 7% for 30 years"
@@ -620,7 +626,8 @@
           "carousels/day7-rent/05.png",
           "carousels/day7-rent/06.png",
           "carousels/day7-rent/07.png"
-        ]
+        ],
+        "title": "How much rent can you REALLY afford? 🏠"
       },
       "sources": [
         "30% of gross income housing benchmark; math by Claude"

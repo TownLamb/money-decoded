@@ -18,7 +18,7 @@ main{max-width:900px;padding:28px 16px}
 <div class="legend"><span><span class="dot planned"></span>Planned</span><span><span class="dot ready"></span>Ready to post</span><span><span class="dot posted"></span>Posted</span></div>
 <div class="grid" id="grid"></div>
 <div id="detail"></div>
-<p class="small">Money Decoded content calendar · TikTok carousels: tap Save all slides → Save Images, Copy caption, then TikTok + → pick the slides in order, add a trending sound, Post, and tap "Mark TikTok as posted" here.</p>
+<p class="small">Money Decoded content calendar · TikTok carousels: tap Save all slides → Save Images, Copy title and caption, then TikTok + → pick the slides in order, add a trending sound, Post, and tap "Mark TikTok as posted" here.</p>
 <script>
 const RAW='https://raw.githubusercontent.com/TownLamb/money-decoded/main/';
 const pad=n=>String(n).padStart(2,'0');const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -41,13 +41,13 @@ function render(){
   list.forEach(it=>{const s=st(it);const c=document.createElement('div');c.className='card';
     c.innerHTML='<span class="pill '+s+'">'+LBL[s]+'</span>'+(it.kind?' <span class="pill" style="background:#fff">'+(it.kind==='company'?'🏢 Company of the week':'💵 Personal money')+'</span>':'')+'<h3 style="margin:8px 0 0;font-size:20px"></h3>';c.querySelector('h3').textContent=it.title;
     if(it.tiktok&&it.tiktok.images){const t=it.tiktok,done=t.status==='posted'||mine(it.id);const p=document.createElement('div');p.className='plat';
-      p.innerHTML='<h3>TikTok carousel · '+(t.time||'')+' <span class="pill '+(done?'posted':'ready')+'">'+(done?'Posted':'Post manually')+'</span></h3><div class="strip"></div><button class="btn sv">Save all '+t.images.length+' slides</button><button class="btn ghost cp">Copy caption</button><div class="cap"></div><p class="small">TikTok + → pick the slides in order (slide 1 first) → Add sound: a trending instrumental → paste the caption → Post. Leave the AI label off.</p><button class="btn ghost mk"></button>';
+      p.innerHTML='<h3>TikTok carousel · '+(t.time||'')+' <span class="pill '+(done?'posted':'ready')+'">'+(done?'Posted':'Post manually')+'</span></h3><div class="strip"></div><button class="btn sv">Save all '+t.images.length+' slides</button><button class="btn ghost ct">Copy title</button><div class="cap tt"></div><button class="btn ghost cp">Copy caption</button><div class="cap"></div><p class="small">TikTok + → pick the slides in order (slide 1 first) → Add sound: a trending instrumental → paste the title and the caption → Post. Leave the AI label off.</p><button class="btn ghost mk"></button>';
       const strip=p.querySelector('.strip');t.images.forEach((u,i)=>{const im=document.createElement('img');im.src=RAW+u;im.loading='lazy';im.alt='Slide '+(i+1);strip.appendChild(im);});
       let files=null;Promise.all(t.images.map((u,i)=>fetch(RAW+u).then(r=>r.blob()).then(b=>new File([b],it.id+'-'+pad(i+1)+'.png',{type:'image/png'})))).then(f=>{files=f;}).catch(()=>{});
       const sv=p.querySelector('.sv');sv.onclick=async()=>{if(!files){sv.textContent='Loading slides… tap again';return;}
         if(navigator.canShare&&navigator.canShare({files})){try{await navigator.share({files});}catch(e){}return;}
         files.forEach(f=>{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();a.remove();});};
-      p.querySelector('.cap').textContent=t.caption;
+      p.querySelector('.cap:not(.tt)').textContent=t.caption;const tt=p.querySelector('.tt'),ct=p.querySelector('.ct');if(t.title){tt.textContent=t.title;ct.onclick=function(){navigator.clipboard.writeText(t.title).then(()=>{this.textContent='Copied ✓';setTimeout(()=>this.textContent='Copy title',2000)})};}else{tt.remove();ct.remove();}
       p.querySelector('.cp').onclick=function(){navigator.clipboard.writeText(t.caption).then(()=>{this.textContent='Copied ✓';setTimeout(()=>this.textContent='Copy caption',2000)})};
       const mk=p.querySelector('.mk');mk.textContent=done?'Posted ✓ (tap to undo)':'Mark TikTok as posted';mk.onclick=()=>{localStorage.setItem('posted_tiktok_'+it.id,done?'0':'1');render();};
       c.appendChild(p);} else
